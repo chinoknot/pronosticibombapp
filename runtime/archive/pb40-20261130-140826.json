@@ -1,0 +1,2258 @@
+{
+  "ok": true,
+  "source": "API-Football live + PronosticiBomba Supabase + OddAlerts public pages",
+  "generated_at_dublin": "2026-11-30T14:08:17.901435+00:00",
+  "match_date": "2026-11-30",
+  "selection_window": "fixed_next_hour_00_45",
+  "target_block_start_dublin": "2026-11-30T15:00:00+00:00",
+  "target_block_end_dublin": "2026-11-30T15:45:00+00:00",
+  "target_block_matches": 13,
+  "block_verified": true,
+  "fixtures_today_total": 170,
+  "fixtures_target_date_total": 170,
+  "fixtures_in_next_75m": 15,
+  "relevant_fixtures_in_next_75m": 8,
+  "fixtures_in_target_block": 13,
+  "relevant_fixtures_in_target_block": 6,
+  "excluded_in_target_block": 7,
+  "excluded_breakdown": {
+    "excluded_country": 2,
+    "africa": 1,
+    "youth": 4
+  },
+  "fixtures_analyzed_before_ranking": 6,
+  "analysis_truncated": false,
+  "analysis_hard_cap": 1000,
+  "technical_coverage_count": 6,
+  "odds_coverage_count": 6,
+  "prematchstats_coverage_count": 0,
+  "prematchstats_status": {
+    "ok": false,
+    "rows": 0,
+    "error": "disabled: public sites return 403 from server hosts"
+  },
+  "oddalerts_ai_coverage_count": 0,
+  "oddalerts_public_value_coverage_count": 0,
+  "oddalerts_corner_trend_coverage_count": 0,
+  "oddalerts_confirmed_value_count": 0,
+  "model_disagreement_count": 0,
+  "oddalerts_status": {
+    "enabled": true,
+    "ai": {
+      "ok": false,
+      "status_code": null,
+      "cache_hit": false,
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.oddalerts.com/ai-football-predictions"
+    },
+    "value": {
+      "ok": false,
+      "status_code": null,
+      "cache_hit": false,
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.oddalerts.com/value-bets"
+    },
+    "corner_trend": {
+      "ok": false,
+      "status_code": null,
+      "cache_hit": false,
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.oddalerts.com/trends/over-8-corners"
+    }
+  },
+  "external_signal_policy": {
+    "oddalerts": "enabled_public_best_effort_second_model",
+    "footystats": "disabled",
+    "failure_policy": "OddAlerts failure never invalidates PB40; fall back to PB + API-Football"
+  },
+  "actionable_candidates_found": 3,
+  "matches_returned": 13,
+  "max_is_return_limit_only": true,
+  "max_return_limit": 1000,
+  "live_enrichment_strategy": "prediction_for_no_pb_then_odds_for_pb_then_complementary_calls_plus_oddalerts_parallel",
+  "live_api_minute_limit_seen": 450,
+  "live_api_minute_remaining_before_enrichment": 448,
+  "live_api_safety_reserve": 20,
+  "live_api_budget": 428,
+  "live_odds_requested": 6,
+  "live_predictions_requested": 6,
+  "pb_state_metrics_available": 6,
+  "fallback_used": false,
+  "request_ms": 8029,
+  "api_usage_this_request": {
+    "calls": 13,
+    "by_endpoint": {
+      "/fixtures": 1,
+      "/odds": 6,
+      "/predictions": 6
+    },
+    "prediction_cache_hits": 0,
+    "odds_cache_hits": 0
+  },
+  "api_rate_limit": {
+    "daily_limit": 75000,
+    "daily_remaining": 72169,
+    "minute_limit": 450,
+    "minute_remaining": 439
+  },
+  "partial_api_errors": [],
+  "ranked_matches": [
+    {
+      "fixture_id": "1604077",
+      "kickoff_dublin": "2026-11-30T15:15:00+00:00",
+      "minutes_to_kickoff": 66.7,
+      "timing_priority": "fixed_target_block",
+      "league": "Division 1",
+      "country": "Saudi-Arabia",
+      "round": "Regular Season - 13",
+      "home": "Al Wehda Club",
+      "away": "Al Najma",
+      "venue": "King Abdul Aziz Stadium",
+      "referee": "",
+      "exclusion_reason": "",
+      "api_prediction": {
+        "pred_winner_name": "Al Wehda Club",
+        "pred_winner_comment": "Win or draw",
+        "win_or_draw": true,
+        "under_over": null,
+        "advice": "Double chance : Al Wehda Club or draw",
+        "goals_home": "-3.5",
+        "goals_away": "-2.5",
+        "prob_home": "45%",
+        "prob_draw": "45%",
+        "prob_away": "10%"
+      },
+      "live_odds": {
+        "bookmaker": "Bet365",
+        "odd_home": 1.91,
+        "odd_draw": 3.5,
+        "odd_away": 3.2,
+        "odd_ou_1_5_over": 1.2,
+        "odd_ou_2_5_over": 1.6,
+        "odd_ou_2_5_under": 2.3,
+        "odd_ou_3_5_over": 2.8,
+        "odd_ou_3_5_under": 1.5,
+        "odd_btts_yes": 1.44,
+        "odd_btts_no": 2.62,
+        "odd_ht_home_team_o05": null,
+        "odd_ht_away_team_o05": null
+      },
+      "pb_metrics": {
+        "lambda_home": 1.896,
+        "lambda_away": 1.308,
+        "lambda_total": 3.204,
+        "p_over_1_5": 0.8293,
+        "p_over_2_5": 0.6209,
+        "p_over_3_5": 0.3984,
+        "p_btts_yes": 0.6201
+      },
+      "pb_picks": [
+        {
+          "category": "OVER25 PATTERNS",
+          "model": "GOALS_MARKET_BLEND_O25",
+          "pick": "Over 2.5 goals",
+          "odd": 1.75,
+          "score": -0.021
+        }
+      ],
+      "pb_raw_available": true,
+      "value_markets": [
+        {
+          "market": "Over 3.5",
+          "probability": 0.3984,
+          "odd": 2.8,
+          "implied_probability": 0.3571,
+          "edge": 0.0413
+        }
+      ],
+      "best_value_market": {
+        "market": "Over 3.5",
+        "probability": 0.3984,
+        "odd": 2.8,
+        "implied_probability": 0.3571,
+        "edge": 0.0413
+      },
+      "oddalerts": {
+        "enabled": true,
+        "ai": {
+          "matched": false,
+          "match_confidence": 0.0
+        },
+        "public_value_bet": {
+          "matched": false,
+          "match_confidence": 0.0
+        },
+        "corner_trend": {
+          "matched": false,
+          "match_confidence": 0.0
+        }
+      },
+      "consensus_markets": [
+        {
+          "market": "Over 3.5",
+          "pb_probability": 0.3984,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.3984,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 2.8,
+          "implied_probability": 0.3571,
+          "pb_edge": 0.0413,
+          "oddalerts_edge": null,
+          "consensus_edge": 0.0413,
+          "consensus_ev": 0.1155,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "Over 1.5",
+          "pb_probability": 0.8293,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.8293,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 1.2,
+          "implied_probability": 0.8333,
+          "pb_edge": -0.004,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.004,
+          "consensus_ev": -0.0048,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "Over 2.5",
+          "pb_probability": 0.6209,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.6209,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 1.6,
+          "implied_probability": 0.625,
+          "pb_edge": -0.0041,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.0041,
+          "consensus_ev": -0.0066,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "BTTS YES",
+          "pb_probability": 0.6201,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.6201,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 1.44,
+          "implied_probability": 0.6944,
+          "pb_edge": -0.0743,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.0743,
+          "consensus_ev": -0.1071,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        }
+      ],
+      "best_consensus_market": null,
+      "model_disagreement": false,
+      "oddalerts_rank_adjustment": 0.0,
+      "rank_score": 20.434,
+      "actionable_candidate": true,
+      "live_enrichment": "odds+prediction",
+      "independent_stats": null,
+      "pb_metrics_source": "pb_raw",
+      "data_status": "complete"
+    },
+    {
+      "fixture_id": "1581569",
+      "kickoff_dublin": "2026-11-30T15:00:00+00:00",
+      "minutes_to_kickoff": 51.7,
+      "timing_priority": "fixed_target_block",
+      "league": "Premier League",
+      "country": "Armenia",
+      "round": "Regular Season - 15",
+      "home": "Gandzasar",
+      "away": "Alashkert",
+      "venue": "Stadion Gandzasar",
+      "referee": "",
+      "exclusion_reason": "",
+      "api_prediction": {
+        "pred_winner_name": "Alashkert",
+        "pred_winner_comment": "Win or draw",
+        "win_or_draw": true,
+        "under_over": null,
+        "advice": "Double chance : draw or Alashkert",
+        "goals_home": "-1.5",
+        "goals_away": "-2.5",
+        "prob_home": "0%",
+        "prob_draw": "50%",
+        "prob_away": "50%"
+      },
+      "live_odds": {
+        "bookmaker": "Bet365",
+        "odd_home": 7.5,
+        "odd_draw": 6.0,
+        "odd_away": 1.22,
+        "odd_ou_1_5_over": 1.14,
+        "odd_ou_2_5_over": 1.5,
+        "odd_ou_2_5_under": 2.5,
+        "odd_ou_3_5_over": 2.49,
+        "odd_ou_3_5_under": 1.57,
+        "odd_btts_yes": 1.91,
+        "odd_btts_no": 1.91,
+        "odd_ht_home_team_o05": null,
+        "odd_ht_away_team_o05": null
+      },
+      "pb_metrics": {
+        "lambda_home": 1.2464,
+        "lambda_away": 1.53,
+        "lambda_total": 2.7764,
+        "p_over_1_5": 0.7649,
+        "p_over_2_5": 0.5249,
+        "p_over_3_5": 0.3028,
+        "p_btts_yes": 0.5582
+      },
+      "pb_picks": [],
+      "pb_raw_available": true,
+      "value_markets": [
+        {
+          "market": "BTTS YES",
+          "probability": 0.5582,
+          "odd": 1.91,
+          "implied_probability": 0.5236,
+          "edge": 0.0346
+        }
+      ],
+      "best_value_market": {
+        "market": "BTTS YES",
+        "probability": 0.5582,
+        "odd": 1.91,
+        "implied_probability": 0.5236,
+        "edge": 0.0346
+      },
+      "oddalerts": {
+        "enabled": true,
+        "ai": {
+          "matched": false,
+          "match_confidence": 0.0
+        },
+        "public_value_bet": {
+          "matched": false,
+          "match_confidence": 0.0
+        },
+        "corner_trend": {
+          "matched": false,
+          "match_confidence": 0.0
+        }
+      },
+      "consensus_markets": [
+        {
+          "market": "BTTS YES",
+          "pb_probability": 0.5582,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.5582,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 1.91,
+          "implied_probability": 0.5236,
+          "pb_edge": 0.0346,
+          "oddalerts_edge": null,
+          "consensus_edge": 0.0346,
+          "consensus_ev": 0.0662,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "Over 3.5",
+          "pb_probability": 0.3028,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.3028,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 2.49,
+          "implied_probability": 0.4016,
+          "pb_edge": -0.0988,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.0988,
+          "consensus_ev": -0.246,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "Over 1.5",
+          "pb_probability": 0.7649,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.7649,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 1.14,
+          "implied_probability": 0.8772,
+          "pb_edge": -0.1123,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.1123,
+          "consensus_ev": -0.128,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "Over 2.5",
+          "pb_probability": 0.5249,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.5249,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 1.5,
+          "implied_probability": 0.6667,
+          "pb_edge": -0.1418,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.1418,
+          "consensus_ev": -0.2127,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        }
+      ],
+      "best_consensus_market": null,
+      "model_disagreement": false,
+      "oddalerts_rank_adjustment": 0.0,
+      "rank_score": 6.336,
+      "actionable_candidate": true,
+      "live_enrichment": "odds+prediction",
+      "independent_stats": null,
+      "pb_metrics_source": "pb_raw",
+      "data_status": "complete"
+    },
+    {
+      "fixture_id": "1507264",
+      "kickoff_dublin": "2026-11-30T15:00:00+00:00",
+      "minutes_to_kickoff": 51.7,
+      "timing_priority": "fixed_target_block",
+      "league": "Erovnuli Liga 2",
+      "country": "Georgia",
+      "round": "Regular Season - 35",
+      "home": "Sioni",
+      "away": "Merani Martvili",
+      "venue": "Tamaz Stepania Stadium",
+      "referee": "",
+      "exclusion_reason": "",
+      "api_prediction": {
+        "pred_winner_name": "Sioni",
+        "pred_winner_comment": "Win or draw",
+        "win_or_draw": true,
+        "under_over": null,
+        "advice": "Double chance : Sioni or draw",
+        "goals_home": "-2.5",
+        "goals_away": "-1.5",
+        "prob_home": "45%",
+        "prob_draw": "45%",
+        "prob_away": "10%"
+      },
+      "live_odds": {
+        "bookmaker": "Bet365",
+        "odd_home": 2.45,
+        "odd_draw": 2.8,
+        "odd_away": 2.9,
+        "odd_ou_1_5_over": 1.34,
+        "odd_ou_2_5_over": 2.2,
+        "odd_ou_2_5_under": 1.65,
+        "odd_ou_3_5_over": 3.8,
+        "odd_ou_3_5_under": 1.19,
+        "odd_btts_yes": 1.82,
+        "odd_btts_no": 1.82,
+        "odd_ht_home_team_o05": null,
+        "odd_ht_away_team_o05": null
+      },
+      "pb_metrics": {
+        "lambda_home": 1.5981,
+        "lambda_away": 0.98,
+        "lambda_total": 2.5781,
+        "p_over_1_5": 0.7284,
+        "p_over_2_5": 0.4761,
+        "p_over_3_5": 0.2592,
+        "p_btts_yes": 0.4983
+      },
+      "pb_picks": [],
+      "pb_raw_available": true,
+      "value_markets": [
+        {
+          "market": "Over 2.5",
+          "probability": 0.4761,
+          "odd": 2.2,
+          "implied_probability": 0.4545,
+          "edge": 0.0216
+        }
+      ],
+      "best_value_market": {
+        "market": "Over 2.5",
+        "probability": 0.4761,
+        "odd": 2.2,
+        "implied_probability": 0.4545,
+        "edge": 0.0216
+      },
+      "oddalerts": {
+        "enabled": true,
+        "ai": {
+          "matched": false,
+          "match_confidence": 0.0
+        },
+        "public_value_bet": {
+          "matched": false,
+          "match_confidence": 0.0
+        },
+        "corner_trend": {
+          "matched": false,
+          "match_confidence": 0.0
+        }
+      },
+      "consensus_markets": [
+        {
+          "market": "Over 2.5",
+          "pb_probability": 0.4761,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.4761,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 2.2,
+          "implied_probability": 0.4545,
+          "pb_edge": 0.0216,
+          "oddalerts_edge": null,
+          "consensus_edge": 0.0216,
+          "consensus_ev": 0.0474,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "Over 3.5",
+          "pb_probability": 0.2592,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.2592,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 3.8,
+          "implied_probability": 0.2632,
+          "pb_edge": -0.004,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.004,
+          "consensus_ev": -0.015,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "Over 1.5",
+          "pb_probability": 0.7284,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.7284,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 1.34,
+          "implied_probability": 0.7463,
+          "pb_edge": -0.0179,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.0179,
+          "consensus_ev": -0.0239,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "BTTS YES",
+          "pb_probability": 0.4983,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.4983,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 1.82,
+          "implied_probability": 0.5495,
+          "pb_edge": -0.0512,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.0512,
+          "consensus_ev": -0.0931,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        }
+      ],
+      "best_consensus_market": null,
+      "model_disagreement": false,
+      "oddalerts_rank_adjustment": 0.0,
+      "rank_score": 4.838,
+      "actionable_candidate": true,
+      "live_enrichment": "odds+prediction",
+      "independent_stats": null,
+      "pb_metrics_source": "pb_raw",
+      "data_status": "complete"
+    },
+    {
+      "fixture_id": "1602564",
+      "kickoff_dublin": "2026-11-30T15:00:00+00:00",
+      "minutes_to_kickoff": 51.7,
+      "timing_priority": "fixed_target_block",
+      "league": "Liga II",
+      "country": "Romania",
+      "round": "Regular Season - 15",
+      "home": "Chindia Targoviste",
+      "away": "CSM Ramnicu Valcea",
+      "venue": "Stadionul Eugen Popescu",
+      "referee": "",
+      "exclusion_reason": "",
+      "api_prediction": {
+        "pred_winner_name": "Chindia Targoviste",
+        "pred_winner_comment": null,
+        "win_or_draw": false,
+        "under_over": "+1.5",
+        "advice": "Combo Winner : Chindia Targoviste and +1.5 goals",
+        "goals_home": "-4.5",
+        "goals_away": "-2.5",
+        "prob_home": "50%",
+        "prob_draw": "50%",
+        "prob_away": "0%"
+      },
+      "live_odds": {
+        "bookmaker": "Bet365",
+        "odd_home": 1.28,
+        "odd_draw": 5.0,
+        "odd_away": 7.0,
+        "odd_ou_1_5_over": 1.13,
+        "odd_ou_2_5_over": 1.5,
+        "odd_ou_2_5_under": 2.5,
+        "odd_ou_3_5_over": 2.21,
+        "odd_ou_3_5_under": 1.65,
+        "odd_btts_yes": 1.67,
+        "odd_btts_no": 2.1,
+        "odd_ht_home_team_o05": null,
+        "odd_ht_away_team_o05": null
+      },
+      "pb_metrics": {
+        "lambda_home": 2.046,
+        "lambda_away": 1.218,
+        "lambda_total": 3.264,
+        "p_over_1_5": 0.837,
+        "p_over_2_5": 0.6333,
+        "p_over_3_5": 0.4117,
+        "p_btts_yes": 0.6132
+      },
+      "pb_picks": [],
+      "pb_raw_available": true,
+      "value_markets": [
+        {
+          "market": "BTTS YES",
+          "probability": 0.6132,
+          "odd": 1.67,
+          "implied_probability": 0.5988,
+          "edge": 0.0144
+        }
+      ],
+      "best_value_market": {
+        "market": "BTTS YES",
+        "probability": 0.6132,
+        "odd": 1.67,
+        "implied_probability": 0.5988,
+        "edge": 0.0144
+      },
+      "oddalerts": {
+        "enabled": true,
+        "ai": {
+          "matched": false,
+          "match_confidence": 0.0
+        },
+        "public_value_bet": {
+          "matched": false,
+          "match_confidence": 0.0
+        },
+        "corner_trend": {
+          "matched": false,
+          "match_confidence": 0.0
+        }
+      },
+      "consensus_markets": [
+        {
+          "market": "BTTS YES",
+          "pb_probability": 0.6132,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.6132,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 1.67,
+          "implied_probability": 0.5988,
+          "pb_edge": 0.0144,
+          "oddalerts_edge": null,
+          "consensus_edge": 0.0144,
+          "consensus_ev": 0.024,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "Over 2.5",
+          "pb_probability": 0.6333,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.6333,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 1.5,
+          "implied_probability": 0.6667,
+          "pb_edge": -0.0334,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.0334,
+          "consensus_ev": -0.0501,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "Over 3.5",
+          "pb_probability": 0.4117,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.4117,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 2.21,
+          "implied_probability": 0.4525,
+          "pb_edge": -0.0408,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.0408,
+          "consensus_ev": -0.0901,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "Over 1.5",
+          "pb_probability": 0.837,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.837,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 1.13,
+          "implied_probability": 0.885,
+          "pb_edge": -0.048,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.048,
+          "consensus_ev": -0.0542,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        }
+      ],
+      "best_consensus_market": null,
+      "model_disagreement": false,
+      "oddalerts_rank_adjustment": 0.0,
+      "rank_score": 4.804,
+      "actionable_candidate": false,
+      "live_enrichment": "odds+prediction",
+      "independent_stats": null,
+      "pb_metrics_source": "pb_raw",
+      "data_status": "complete"
+    },
+    {
+      "fixture_id": "1509227",
+      "kickoff_dublin": "2026-11-30T15:00:00+00:00",
+      "minutes_to_kickoff": 51.7,
+      "timing_priority": "fixed_target_block",
+      "league": "Erovnuli Liga",
+      "country": "Georgia",
+      "round": "Regular Season - 34",
+      "home": "Torpedo Kutaisi",
+      "away": "Gagra",
+      "venue": "Ramaz Shengelia Stadium",
+      "referee": "",
+      "exclusion_reason": "",
+      "api_prediction": {
+        "pred_winner_name": "Torpedo Kutaisi",
+        "pred_winner_comment": "Win or draw",
+        "win_or_draw": true,
+        "under_over": null,
+        "advice": "Double chance : Torpedo Kutaisi or draw",
+        "goals_home": "-2.5",
+        "goals_away": "-1.5",
+        "prob_home": "45%",
+        "prob_draw": "45%",
+        "prob_away": "10%"
+      },
+      "live_odds": {
+        "bookmaker": "William Hill",
+        "odd_home": 1.7,
+        "odd_draw": 3.4,
+        "odd_away": 3.9,
+        "odd_ou_1_5_over": 1.17,
+        "odd_ou_2_5_over": 1.55,
+        "odd_ou_2_5_under": 2.4,
+        "odd_ou_3_5_over": 2.45,
+        "odd_ou_3_5_under": 1.54,
+        "odd_btts_yes": 1.53,
+        "odd_btts_no": 2.38,
+        "odd_ht_home_team_o05": null,
+        "odd_ht_away_team_o05": null
+      },
+      "pb_metrics": {
+        "lambda_home": 1.638,
+        "lambda_away": 1.024,
+        "lambda_total": 2.662,
+        "p_over_1_5": 0.7444,
+        "p_over_2_5": 0.497,
+        "p_over_3_5": 0.2775,
+        "p_btts_yes": 0.5163
+      },
+      "pb_picks": [],
+      "pb_raw_available": true,
+      "value_markets": [],
+      "best_value_market": null,
+      "oddalerts": {
+        "enabled": true,
+        "ai": {
+          "matched": false,
+          "match_confidence": 0.0
+        },
+        "public_value_bet": {
+          "matched": false,
+          "match_confidence": 0.0
+        },
+        "corner_trend": {
+          "matched": false,
+          "match_confidence": 0.0
+        }
+      },
+      "consensus_markets": [
+        {
+          "market": "Over 1.5",
+          "pb_probability": 0.7444,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.7444,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 1.17,
+          "implied_probability": 0.8547,
+          "pb_edge": -0.1103,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.1103,
+          "consensus_ev": -0.1291,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "Over 3.5",
+          "pb_probability": 0.2775,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.2775,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 2.45,
+          "implied_probability": 0.4082,
+          "pb_edge": -0.1307,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.1307,
+          "consensus_ev": -0.3201,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "BTTS YES",
+          "pb_probability": 0.5163,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.5163,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 1.53,
+          "implied_probability": 0.6536,
+          "pb_edge": -0.1373,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.1373,
+          "consensus_ev": -0.2101,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "Over 2.5",
+          "pb_probability": 0.497,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.497,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 1.55,
+          "implied_probability": 0.6452,
+          "pb_edge": -0.1482,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.1482,
+          "consensus_ev": -0.2297,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        }
+      ],
+      "best_consensus_market": null,
+      "model_disagreement": false,
+      "oddalerts_rank_adjustment": 0.0,
+      "rank_score": 2.762,
+      "actionable_candidate": false,
+      "live_enrichment": "odds+prediction",
+      "independent_stats": null,
+      "pb_metrics_source": "pb_raw",
+      "data_status": "complete"
+    },
+    {
+      "fixture_id": "1509226",
+      "kickoff_dublin": "2026-11-30T15:00:00+00:00",
+      "minutes_to_kickoff": 51.7,
+      "timing_priority": "fixed_target_block",
+      "league": "Erovnuli Liga",
+      "country": "Georgia",
+      "round": "Regular Season - 34",
+      "home": "Rustavi",
+      "away": "Spaeri",
+      "venue": "Poladi Stadium",
+      "referee": "",
+      "exclusion_reason": "",
+      "api_prediction": {
+        "pred_winner_name": "Rustavi",
+        "pred_winner_comment": "Win or draw",
+        "win_or_draw": true,
+        "under_over": null,
+        "advice": "Double chance : Rustavi or draw",
+        "goals_home": "-2.5",
+        "goals_away": "-1.5",
+        "prob_home": "45%",
+        "prob_draw": "45%",
+        "prob_away": "10%"
+      },
+      "live_odds": {
+        "bookmaker": "Bet365",
+        "odd_home": 1.67,
+        "odd_draw": 3.7,
+        "odd_away": 4.1,
+        "odd_ou_1_5_over": 1.25,
+        "odd_ou_2_5_over": 1.8,
+        "odd_ou_2_5_under": 2.0,
+        "odd_ou_3_5_over": 3.1,
+        "odd_ou_3_5_under": 1.36,
+        "odd_btts_yes": 1.73,
+        "odd_btts_no": 2.0,
+        "odd_ht_home_team_o05": null,
+        "odd_ht_away_team_o05": null
+      },
+      "pb_metrics": {
+        "lambda_home": 1.478,
+        "lambda_away": 0.944,
+        "lambda_total": 2.422,
+        "p_over_1_5": 0.6963,
+        "p_over_2_5": 0.436,
+        "p_over_3_5": 0.2259,
+        "p_btts_yes": 0.4716
+      },
+      "pb_picks": [],
+      "pb_raw_available": true,
+      "value_markets": [],
+      "best_value_market": null,
+      "oddalerts": {
+        "enabled": true,
+        "ai": {
+          "matched": false,
+          "match_confidence": 0.0
+        },
+        "public_value_bet": {
+          "matched": false,
+          "match_confidence": 0.0
+        },
+        "corner_trend": {
+          "matched": false,
+          "match_confidence": 0.0
+        }
+      },
+      "consensus_markets": [
+        {
+          "market": "Over 3.5",
+          "pb_probability": 0.2259,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.2259,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 3.1,
+          "implied_probability": 0.3226,
+          "pb_edge": -0.0967,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.0967,
+          "consensus_ev": -0.2997,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "Over 1.5",
+          "pb_probability": 0.6963,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.6963,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 1.25,
+          "implied_probability": 0.8,
+          "pb_edge": -0.1037,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.1037,
+          "consensus_ev": -0.1296,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "BTTS YES",
+          "pb_probability": 0.4716,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.4716,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 1.73,
+          "implied_probability": 0.578,
+          "pb_edge": -0.1064,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.1064,
+          "consensus_ev": -0.1841,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "Over 2.5",
+          "pb_probability": 0.436,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.436,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 1.8,
+          "implied_probability": 0.5556,
+          "pb_edge": -0.1196,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.1196,
+          "consensus_ev": -0.2152,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        }
+      ],
+      "best_consensus_market": null,
+      "model_disagreement": false,
+      "oddalerts_rank_adjustment": 0.0,
+      "rank_score": 2.522,
+      "actionable_candidate": false,
+      "live_enrichment": "odds+prediction",
+      "independent_stats": null,
+      "pb_metrics_source": "pb_raw",
+      "data_status": "complete"
+    }
+  ],
+  "matches": [
+    {
+      "fixture_id": "1507264",
+      "kickoff_dublin": "2026-11-30T15:00:00+00:00",
+      "minutes_to_kickoff": 51.7,
+      "timing_priority": "fixed_target_block",
+      "league": "Erovnuli Liga 2",
+      "country": "Georgia",
+      "round": "Regular Season - 35",
+      "home": "Sioni",
+      "away": "Merani Martvili",
+      "venue": "Tamaz Stepania Stadium",
+      "referee": "",
+      "exclusion_reason": "",
+      "api_prediction": {
+        "pred_winner_name": "Sioni",
+        "pred_winner_comment": "Win or draw",
+        "win_or_draw": true,
+        "under_over": null,
+        "advice": "Double chance : Sioni or draw",
+        "goals_home": "-2.5",
+        "goals_away": "-1.5",
+        "prob_home": "45%",
+        "prob_draw": "45%",
+        "prob_away": "10%"
+      },
+      "live_odds": {
+        "bookmaker": "Bet365",
+        "odd_home": 2.45,
+        "odd_draw": 2.8,
+        "odd_away": 2.9,
+        "odd_ou_1_5_over": 1.34,
+        "odd_ou_2_5_over": 2.2,
+        "odd_ou_2_5_under": 1.65,
+        "odd_ou_3_5_over": 3.8,
+        "odd_ou_3_5_under": 1.19,
+        "odd_btts_yes": 1.82,
+        "odd_btts_no": 1.82,
+        "odd_ht_home_team_o05": null,
+        "odd_ht_away_team_o05": null
+      },
+      "pb_metrics": {
+        "lambda_home": 1.5981,
+        "lambda_away": 0.98,
+        "lambda_total": 2.5781,
+        "p_over_1_5": 0.7284,
+        "p_over_2_5": 0.4761,
+        "p_over_3_5": 0.2592,
+        "p_btts_yes": 0.4983
+      },
+      "pb_picks": [],
+      "pb_raw_available": true,
+      "value_markets": [
+        {
+          "market": "Over 2.5",
+          "probability": 0.4761,
+          "odd": 2.2,
+          "implied_probability": 0.4545,
+          "edge": 0.0216
+        }
+      ],
+      "best_value_market": {
+        "market": "Over 2.5",
+        "probability": 0.4761,
+        "odd": 2.2,
+        "implied_probability": 0.4545,
+        "edge": 0.0216
+      },
+      "oddalerts": {
+        "enabled": true,
+        "ai": {
+          "matched": false,
+          "match_confidence": 0.0
+        },
+        "public_value_bet": {
+          "matched": false,
+          "match_confidence": 0.0
+        },
+        "corner_trend": {
+          "matched": false,
+          "match_confidence": 0.0
+        }
+      },
+      "consensus_markets": [
+        {
+          "market": "Over 2.5",
+          "pb_probability": 0.4761,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.4761,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 2.2,
+          "implied_probability": 0.4545,
+          "pb_edge": 0.0216,
+          "oddalerts_edge": null,
+          "consensus_edge": 0.0216,
+          "consensus_ev": 0.0474,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "Over 3.5",
+          "pb_probability": 0.2592,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.2592,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 3.8,
+          "implied_probability": 0.2632,
+          "pb_edge": -0.004,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.004,
+          "consensus_ev": -0.015,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "Over 1.5",
+          "pb_probability": 0.7284,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.7284,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 1.34,
+          "implied_probability": 0.7463,
+          "pb_edge": -0.0179,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.0179,
+          "consensus_ev": -0.0239,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "BTTS YES",
+          "pb_probability": 0.4983,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.4983,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 1.82,
+          "implied_probability": 0.5495,
+          "pb_edge": -0.0512,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.0512,
+          "consensus_ev": -0.0931,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        }
+      ],
+      "best_consensus_market": null,
+      "model_disagreement": false,
+      "oddalerts_rank_adjustment": 0.0,
+      "rank_score": 4.838,
+      "actionable_candidate": true,
+      "live_enrichment": "odds+prediction",
+      "independent_stats": null,
+      "pb_metrics_source": "pb_raw",
+      "data_status": "complete"
+    },
+    {
+      "fixture_id": "1509226",
+      "kickoff_dublin": "2026-11-30T15:00:00+00:00",
+      "minutes_to_kickoff": 51.7,
+      "timing_priority": "fixed_target_block",
+      "league": "Erovnuli Liga",
+      "country": "Georgia",
+      "round": "Regular Season - 34",
+      "home": "Rustavi",
+      "away": "Spaeri",
+      "venue": "Poladi Stadium",
+      "referee": "",
+      "exclusion_reason": "",
+      "api_prediction": {
+        "pred_winner_name": "Rustavi",
+        "pred_winner_comment": "Win or draw",
+        "win_or_draw": true,
+        "under_over": null,
+        "advice": "Double chance : Rustavi or draw",
+        "goals_home": "-2.5",
+        "goals_away": "-1.5",
+        "prob_home": "45%",
+        "prob_draw": "45%",
+        "prob_away": "10%"
+      },
+      "live_odds": {
+        "bookmaker": "Bet365",
+        "odd_home": 1.67,
+        "odd_draw": 3.7,
+        "odd_away": 4.1,
+        "odd_ou_1_5_over": 1.25,
+        "odd_ou_2_5_over": 1.8,
+        "odd_ou_2_5_under": 2.0,
+        "odd_ou_3_5_over": 3.1,
+        "odd_ou_3_5_under": 1.36,
+        "odd_btts_yes": 1.73,
+        "odd_btts_no": 2.0,
+        "odd_ht_home_team_o05": null,
+        "odd_ht_away_team_o05": null
+      },
+      "pb_metrics": {
+        "lambda_home": 1.478,
+        "lambda_away": 0.944,
+        "lambda_total": 2.422,
+        "p_over_1_5": 0.6963,
+        "p_over_2_5": 0.436,
+        "p_over_3_5": 0.2259,
+        "p_btts_yes": 0.4716
+      },
+      "pb_picks": [],
+      "pb_raw_available": true,
+      "value_markets": [],
+      "best_value_market": null,
+      "oddalerts": {
+        "enabled": true,
+        "ai": {
+          "matched": false,
+          "match_confidence": 0.0
+        },
+        "public_value_bet": {
+          "matched": false,
+          "match_confidence": 0.0
+        },
+        "corner_trend": {
+          "matched": false,
+          "match_confidence": 0.0
+        }
+      },
+      "consensus_markets": [
+        {
+          "market": "Over 3.5",
+          "pb_probability": 0.2259,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.2259,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 3.1,
+          "implied_probability": 0.3226,
+          "pb_edge": -0.0967,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.0967,
+          "consensus_ev": -0.2997,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "Over 1.5",
+          "pb_probability": 0.6963,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.6963,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 1.25,
+          "implied_probability": 0.8,
+          "pb_edge": -0.1037,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.1037,
+          "consensus_ev": -0.1296,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "BTTS YES",
+          "pb_probability": 0.4716,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.4716,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 1.73,
+          "implied_probability": 0.578,
+          "pb_edge": -0.1064,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.1064,
+          "consensus_ev": -0.1841,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "Over 2.5",
+          "pb_probability": 0.436,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.436,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 1.8,
+          "implied_probability": 0.5556,
+          "pb_edge": -0.1196,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.1196,
+          "consensus_ev": -0.2152,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        }
+      ],
+      "best_consensus_market": null,
+      "model_disagreement": false,
+      "oddalerts_rank_adjustment": 0.0,
+      "rank_score": 2.522,
+      "actionable_candidate": false,
+      "live_enrichment": "odds+prediction",
+      "independent_stats": null,
+      "pb_metrics_source": "pb_raw",
+      "data_status": "complete"
+    },
+    {
+      "fixture_id": "1509227",
+      "kickoff_dublin": "2026-11-30T15:00:00+00:00",
+      "minutes_to_kickoff": 51.7,
+      "timing_priority": "fixed_target_block",
+      "league": "Erovnuli Liga",
+      "country": "Georgia",
+      "round": "Regular Season - 34",
+      "home": "Torpedo Kutaisi",
+      "away": "Gagra",
+      "venue": "Ramaz Shengelia Stadium",
+      "referee": "",
+      "exclusion_reason": "",
+      "api_prediction": {
+        "pred_winner_name": "Torpedo Kutaisi",
+        "pred_winner_comment": "Win or draw",
+        "win_or_draw": true,
+        "under_over": null,
+        "advice": "Double chance : Torpedo Kutaisi or draw",
+        "goals_home": "-2.5",
+        "goals_away": "-1.5",
+        "prob_home": "45%",
+        "prob_draw": "45%",
+        "prob_away": "10%"
+      },
+      "live_odds": {
+        "bookmaker": "William Hill",
+        "odd_home": 1.7,
+        "odd_draw": 3.4,
+        "odd_away": 3.9,
+        "odd_ou_1_5_over": 1.17,
+        "odd_ou_2_5_over": 1.55,
+        "odd_ou_2_5_under": 2.4,
+        "odd_ou_3_5_over": 2.45,
+        "odd_ou_3_5_under": 1.54,
+        "odd_btts_yes": 1.53,
+        "odd_btts_no": 2.38,
+        "odd_ht_home_team_o05": null,
+        "odd_ht_away_team_o05": null
+      },
+      "pb_metrics": {
+        "lambda_home": 1.638,
+        "lambda_away": 1.024,
+        "lambda_total": 2.662,
+        "p_over_1_5": 0.7444,
+        "p_over_2_5": 0.497,
+        "p_over_3_5": 0.2775,
+        "p_btts_yes": 0.5163
+      },
+      "pb_picks": [],
+      "pb_raw_available": true,
+      "value_markets": [],
+      "best_value_market": null,
+      "oddalerts": {
+        "enabled": true,
+        "ai": {
+          "matched": false,
+          "match_confidence": 0.0
+        },
+        "public_value_bet": {
+          "matched": false,
+          "match_confidence": 0.0
+        },
+        "corner_trend": {
+          "matched": false,
+          "match_confidence": 0.0
+        }
+      },
+      "consensus_markets": [
+        {
+          "market": "Over 1.5",
+          "pb_probability": 0.7444,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.7444,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 1.17,
+          "implied_probability": 0.8547,
+          "pb_edge": -0.1103,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.1103,
+          "consensus_ev": -0.1291,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "Over 3.5",
+          "pb_probability": 0.2775,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.2775,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 2.45,
+          "implied_probability": 0.4082,
+          "pb_edge": -0.1307,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.1307,
+          "consensus_ev": -0.3201,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "BTTS YES",
+          "pb_probability": 0.5163,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.5163,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 1.53,
+          "implied_probability": 0.6536,
+          "pb_edge": -0.1373,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.1373,
+          "consensus_ev": -0.2101,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "Over 2.5",
+          "pb_probability": 0.497,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.497,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 1.55,
+          "implied_probability": 0.6452,
+          "pb_edge": -0.1482,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.1482,
+          "consensus_ev": -0.2297,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        }
+      ],
+      "best_consensus_market": null,
+      "model_disagreement": false,
+      "oddalerts_rank_adjustment": 0.0,
+      "rank_score": 2.762,
+      "actionable_candidate": false,
+      "live_enrichment": "odds+prediction",
+      "independent_stats": null,
+      "pb_metrics_source": "pb_raw",
+      "data_status": "complete"
+    },
+    {
+      "fixture_id": "1577609",
+      "kickoff_dublin": "2026-11-30T15:00:00+00:00",
+      "minutes_to_kickoff": 51.7,
+      "timing_priority": "fixed_target_block",
+      "league": "First League",
+      "country": "Russia",
+      "round": "Regular Season - 20",
+      "home": "Tekstilshchik",
+      "away": "Enisey",
+      "venue": "Tekstilshchik Stadium",
+      "referee": "",
+      "exclusion_reason": "excluded_country",
+      "api_prediction": {},
+      "live_odds": {},
+      "pb_metrics": {},
+      "pb_picks": [],
+      "pb_raw_available": false,
+      "value_markets": [],
+      "best_value_market": null,
+      "oddalerts": {
+        "enabled": false,
+        "ai": {
+          "matched": false
+        },
+        "public_value_bet": {
+          "matched": false
+        },
+        "corner_trend": {
+          "matched": false
+        }
+      },
+      "consensus_markets": [],
+      "best_consensus_market": null,
+      "model_disagreement": false,
+      "oddalerts_rank_adjustment": 0.0,
+      "rank_score": 0.0,
+      "actionable_candidate": false,
+      "live_enrichment": "not_requested"
+    },
+    {
+      "fixture_id": "1581569",
+      "kickoff_dublin": "2026-11-30T15:00:00+00:00",
+      "minutes_to_kickoff": 51.7,
+      "timing_priority": "fixed_target_block",
+      "league": "Premier League",
+      "country": "Armenia",
+      "round": "Regular Season - 15",
+      "home": "Gandzasar",
+      "away": "Alashkert",
+      "venue": "Stadion Gandzasar",
+      "referee": "",
+      "exclusion_reason": "",
+      "api_prediction": {
+        "pred_winner_name": "Alashkert",
+        "pred_winner_comment": "Win or draw",
+        "win_or_draw": true,
+        "under_over": null,
+        "advice": "Double chance : draw or Alashkert",
+        "goals_home": "-1.5",
+        "goals_away": "-2.5",
+        "prob_home": "0%",
+        "prob_draw": "50%",
+        "prob_away": "50%"
+      },
+      "live_odds": {
+        "bookmaker": "Bet365",
+        "odd_home": 7.5,
+        "odd_draw": 6.0,
+        "odd_away": 1.22,
+        "odd_ou_1_5_over": 1.14,
+        "odd_ou_2_5_over": 1.5,
+        "odd_ou_2_5_under": 2.5,
+        "odd_ou_3_5_over": 2.49,
+        "odd_ou_3_5_under": 1.57,
+        "odd_btts_yes": 1.91,
+        "odd_btts_no": 1.91,
+        "odd_ht_home_team_o05": null,
+        "odd_ht_away_team_o05": null
+      },
+      "pb_metrics": {
+        "lambda_home": 1.2464,
+        "lambda_away": 1.53,
+        "lambda_total": 2.7764,
+        "p_over_1_5": 0.7649,
+        "p_over_2_5": 0.5249,
+        "p_over_3_5": 0.3028,
+        "p_btts_yes": 0.5582
+      },
+      "pb_picks": [],
+      "pb_raw_available": true,
+      "value_markets": [
+        {
+          "market": "BTTS YES",
+          "probability": 0.5582,
+          "odd": 1.91,
+          "implied_probability": 0.5236,
+          "edge": 0.0346
+        }
+      ],
+      "best_value_market": {
+        "market": "BTTS YES",
+        "probability": 0.5582,
+        "odd": 1.91,
+        "implied_probability": 0.5236,
+        "edge": 0.0346
+      },
+      "oddalerts": {
+        "enabled": true,
+        "ai": {
+          "matched": false,
+          "match_confidence": 0.0
+        },
+        "public_value_bet": {
+          "matched": false,
+          "match_confidence": 0.0
+        },
+        "corner_trend": {
+          "matched": false,
+          "match_confidence": 0.0
+        }
+      },
+      "consensus_markets": [
+        {
+          "market": "BTTS YES",
+          "pb_probability": 0.5582,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.5582,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 1.91,
+          "implied_probability": 0.5236,
+          "pb_edge": 0.0346,
+          "oddalerts_edge": null,
+          "consensus_edge": 0.0346,
+          "consensus_ev": 0.0662,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "Over 3.5",
+          "pb_probability": 0.3028,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.3028,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 2.49,
+          "implied_probability": 0.4016,
+          "pb_edge": -0.0988,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.0988,
+          "consensus_ev": -0.246,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "Over 1.5",
+          "pb_probability": 0.7649,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.7649,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 1.14,
+          "implied_probability": 0.8772,
+          "pb_edge": -0.1123,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.1123,
+          "consensus_ev": -0.128,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "Over 2.5",
+          "pb_probability": 0.5249,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.5249,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 1.5,
+          "implied_probability": 0.6667,
+          "pb_edge": -0.1418,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.1418,
+          "consensus_ev": -0.2127,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        }
+      ],
+      "best_consensus_market": null,
+      "model_disagreement": false,
+      "oddalerts_rank_adjustment": 0.0,
+      "rank_score": 6.336,
+      "actionable_candidate": true,
+      "live_enrichment": "odds+prediction",
+      "independent_stats": null,
+      "pb_metrics_source": "pb_raw",
+      "data_status": "complete"
+    },
+    {
+      "fixture_id": "1602564",
+      "kickoff_dublin": "2026-11-30T15:00:00+00:00",
+      "minutes_to_kickoff": 51.7,
+      "timing_priority": "fixed_target_block",
+      "league": "Liga II",
+      "country": "Romania",
+      "round": "Regular Season - 15",
+      "home": "Chindia Targoviste",
+      "away": "CSM Ramnicu Valcea",
+      "venue": "Stadionul Eugen Popescu",
+      "referee": "",
+      "exclusion_reason": "",
+      "api_prediction": {
+        "pred_winner_name": "Chindia Targoviste",
+        "pred_winner_comment": null,
+        "win_or_draw": false,
+        "under_over": "+1.5",
+        "advice": "Combo Winner : Chindia Targoviste and +1.5 goals",
+        "goals_home": "-4.5",
+        "goals_away": "-2.5",
+        "prob_home": "50%",
+        "prob_draw": "50%",
+        "prob_away": "0%"
+      },
+      "live_odds": {
+        "bookmaker": "Bet365",
+        "odd_home": 1.28,
+        "odd_draw": 5.0,
+        "odd_away": 7.0,
+        "odd_ou_1_5_over": 1.13,
+        "odd_ou_2_5_over": 1.5,
+        "odd_ou_2_5_under": 2.5,
+        "odd_ou_3_5_over": 2.21,
+        "odd_ou_3_5_under": 1.65,
+        "odd_btts_yes": 1.67,
+        "odd_btts_no": 2.1,
+        "odd_ht_home_team_o05": null,
+        "odd_ht_away_team_o05": null
+      },
+      "pb_metrics": {
+        "lambda_home": 2.046,
+        "lambda_away": 1.218,
+        "lambda_total": 3.264,
+        "p_over_1_5": 0.837,
+        "p_over_2_5": 0.6333,
+        "p_over_3_5": 0.4117,
+        "p_btts_yes": 0.6132
+      },
+      "pb_picks": [],
+      "pb_raw_available": true,
+      "value_markets": [
+        {
+          "market": "BTTS YES",
+          "probability": 0.6132,
+          "odd": 1.67,
+          "implied_probability": 0.5988,
+          "edge": 0.0144
+        }
+      ],
+      "best_value_market": {
+        "market": "BTTS YES",
+        "probability": 0.6132,
+        "odd": 1.67,
+        "implied_probability": 0.5988,
+        "edge": 0.0144
+      },
+      "oddalerts": {
+        "enabled": true,
+        "ai": {
+          "matched": false,
+          "match_confidence": 0.0
+        },
+        "public_value_bet": {
+          "matched": false,
+          "match_confidence": 0.0
+        },
+        "corner_trend": {
+          "matched": false,
+          "match_confidence": 0.0
+        }
+      },
+      "consensus_markets": [
+        {
+          "market": "BTTS YES",
+          "pb_probability": 0.6132,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.6132,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 1.67,
+          "implied_probability": 0.5988,
+          "pb_edge": 0.0144,
+          "oddalerts_edge": null,
+          "consensus_edge": 0.0144,
+          "consensus_ev": 0.024,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "Over 2.5",
+          "pb_probability": 0.6333,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.6333,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 1.5,
+          "implied_probability": 0.6667,
+          "pb_edge": -0.0334,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.0334,
+          "consensus_ev": -0.0501,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "Over 3.5",
+          "pb_probability": 0.4117,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.4117,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 2.21,
+          "implied_probability": 0.4525,
+          "pb_edge": -0.0408,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.0408,
+          "consensus_ev": -0.0901,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "Over 1.5",
+          "pb_probability": 0.837,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.837,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 1.13,
+          "implied_probability": 0.885,
+          "pb_edge": -0.048,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.048,
+          "consensus_ev": -0.0542,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        }
+      ],
+      "best_consensus_market": null,
+      "model_disagreement": false,
+      "oddalerts_rank_adjustment": 0.0,
+      "rank_score": 4.804,
+      "actionable_candidate": false,
+      "live_enrichment": "odds+prediction",
+      "independent_stats": null,
+      "pb_metrics_source": "pb_raw",
+      "data_status": "complete"
+    },
+    {
+      "fixture_id": "1641363",
+      "kickoff_dublin": "2026-11-30T15:00:00+00:00",
+      "minutes_to_kickoff": 51.7,
+      "timing_priority": "fixed_target_block",
+      "league": "Premier League",
+      "country": "Ethiopia",
+      "round": "Regular Season - 7",
+      "home": "Sheger Ketema",
+      "away": "Gamo Chencha",
+      "venue": "",
+      "referee": "",
+      "exclusion_reason": "africa",
+      "api_prediction": {},
+      "live_odds": {},
+      "pb_metrics": {},
+      "pb_picks": [],
+      "pb_raw_available": false,
+      "value_markets": [],
+      "best_value_market": null,
+      "oddalerts": {
+        "enabled": false,
+        "ai": {
+          "matched": false
+        },
+        "public_value_bet": {
+          "matched": false
+        },
+        "corner_trend": {
+          "matched": false
+        }
+      },
+      "consensus_markets": [],
+      "best_consensus_market": null,
+      "model_disagreement": false,
+      "oddalerts_rank_adjustment": 0.0,
+      "rank_score": 0.0,
+      "actionable_candidate": false,
+      "live_enrichment": "not_requested"
+    },
+    {
+      "fixture_id": "1653246",
+      "kickoff_dublin": "2026-11-30T15:00:00+00:00",
+      "minutes_to_kickoff": 51.7,
+      "timing_priority": "fixed_target_block",
+      "league": "World Cup - U17",
+      "country": "World",
+      "round": "Round of 32",
+      "home": "Mexico U17",
+      "away": "Argentina U17",
+      "venue": "Aspire Zone - Pitch 2",
+      "referee": "Milos Milanovic",
+      "exclusion_reason": "youth",
+      "api_prediction": {},
+      "live_odds": {},
+      "pb_metrics": {},
+      "pb_picks": [],
+      "pb_raw_available": false,
+      "value_markets": [],
+      "best_value_market": null,
+      "oddalerts": {
+        "enabled": false,
+        "ai": {
+          "matched": false
+        },
+        "public_value_bet": {
+          "matched": false
+        },
+        "corner_trend": {
+          "matched": false
+        }
+      },
+      "consensus_markets": [],
+      "best_consensus_market": null,
+      "model_disagreement": false,
+      "oddalerts_rank_adjustment": 0.0,
+      "rank_score": 0.0,
+      "actionable_candidate": false,
+      "live_enrichment": "not_requested"
+    },
+    {
+      "fixture_id": "1604077",
+      "kickoff_dublin": "2026-11-30T15:15:00+00:00",
+      "minutes_to_kickoff": 66.7,
+      "timing_priority": "fixed_target_block",
+      "league": "Division 1",
+      "country": "Saudi-Arabia",
+      "round": "Regular Season - 13",
+      "home": "Al Wehda Club",
+      "away": "Al Najma",
+      "venue": "King Abdul Aziz Stadium",
+      "referee": "",
+      "exclusion_reason": "",
+      "api_prediction": {
+        "pred_winner_name": "Al Wehda Club",
+        "pred_winner_comment": "Win or draw",
+        "win_or_draw": true,
+        "under_over": null,
+        "advice": "Double chance : Al Wehda Club or draw",
+        "goals_home": "-3.5",
+        "goals_away": "-2.5",
+        "prob_home": "45%",
+        "prob_draw": "45%",
+        "prob_away": "10%"
+      },
+      "live_odds": {
+        "bookmaker": "Bet365",
+        "odd_home": 1.91,
+        "odd_draw": 3.5,
+        "odd_away": 3.2,
+        "odd_ou_1_5_over": 1.2,
+        "odd_ou_2_5_over": 1.6,
+        "odd_ou_2_5_under": 2.3,
+        "odd_ou_3_5_over": 2.8,
+        "odd_ou_3_5_under": 1.5,
+        "odd_btts_yes": 1.44,
+        "odd_btts_no": 2.62,
+        "odd_ht_home_team_o05": null,
+        "odd_ht_away_team_o05": null
+      },
+      "pb_metrics": {
+        "lambda_home": 1.896,
+        "lambda_away": 1.308,
+        "lambda_total": 3.204,
+        "p_over_1_5": 0.8293,
+        "p_over_2_5": 0.6209,
+        "p_over_3_5": 0.3984,
+        "p_btts_yes": 0.6201
+      },
+      "pb_picks": [
+        {
+          "category": "OVER25 PATTERNS",
+          "model": "GOALS_MARKET_BLEND_O25",
+          "pick": "Over 2.5 goals",
+          "odd": 1.75,
+          "score": -0.021
+        }
+      ],
+      "pb_raw_available": true,
+      "value_markets": [
+        {
+          "market": "Over 3.5",
+          "probability": 0.3984,
+          "odd": 2.8,
+          "implied_probability": 0.3571,
+          "edge": 0.0413
+        }
+      ],
+      "best_value_market": {
+        "market": "Over 3.5",
+        "probability": 0.3984,
+        "odd": 2.8,
+        "implied_probability": 0.3571,
+        "edge": 0.0413
+      },
+      "oddalerts": {
+        "enabled": true,
+        "ai": {
+          "matched": false,
+          "match_confidence": 0.0
+        },
+        "public_value_bet": {
+          "matched": false,
+          "match_confidence": 0.0
+        },
+        "corner_trend": {
+          "matched": false,
+          "match_confidence": 0.0
+        }
+      },
+      "consensus_markets": [
+        {
+          "market": "Over 3.5",
+          "pb_probability": 0.3984,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.3984,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 2.8,
+          "implied_probability": 0.3571,
+          "pb_edge": 0.0413,
+          "oddalerts_edge": null,
+          "consensus_edge": 0.0413,
+          "consensus_ev": 0.1155,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "Over 1.5",
+          "pb_probability": 0.8293,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.8293,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 1.2,
+          "implied_probability": 0.8333,
+          "pb_edge": -0.004,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.004,
+          "consensus_ev": -0.0048,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "Over 2.5",
+          "pb_probability": 0.6209,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.6209,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 1.6,
+          "implied_probability": 0.625,
+          "pb_edge": -0.0041,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.0041,
+          "consensus_ev": -0.0066,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "BTTS YES",
+          "pb_probability": 0.6201,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.6201,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 1.44,
+          "implied_probability": 0.6944,
+          "pb_edge": -0.0743,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.0743,
+          "consensus_ev": -0.1071,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        }
+      ],
+      "best_consensus_market": null,
+      "model_disagreement": false,
+      "oddalerts_rank_adjustment": 0.0,
+      "rank_score": 20.434,
+      "actionable_candidate": true,
+      "live_enrichment": "odds+prediction",
+      "independent_stats": null,
+      "pb_metrics_source": "pb_raw",
+      "data_status": "complete"
+    },
+    {
+      "fixture_id": "1577603",
+      "kickoff_dublin": "2026-11-30T15:30:00+00:00",
+      "minutes_to_kickoff": 81.7,
+      "timing_priority": "fixed_target_block",
+      "league": "First League",
+      "country": "Russia",
+      "round": "Regular Season - 20",
+      "home": "Arsenal Tula",
+      "away": "FC Sochi",
+      "venue": "Arsenal Stadium (Tula)",
+      "referee": "",
+      "exclusion_reason": "excluded_country",
+      "api_prediction": {},
+      "live_odds": {},
+      "pb_metrics": {},
+      "pb_picks": [],
+      "pb_raw_available": false,
+      "value_markets": [],
+      "best_value_market": null,
+      "oddalerts": {
+        "enabled": false,
+        "ai": {
+          "matched": false
+        },
+        "public_value_bet": {
+          "matched": false
+        },
+        "corner_trend": {
+          "matched": false
+        }
+      },
+      "consensus_markets": [],
+      "best_consensus_market": null,
+      "model_disagreement": false,
+      "oddalerts_rank_adjustment": 0.0,
+      "rank_score": 0.0,
+      "actionable_candidate": false,
+      "live_enrichment": "not_requested"
+    },
+    {
+      "fixture_id": "1598754",
+      "kickoff_dublin": "2026-11-30T15:30:00+00:00",
+      "minutes_to_kickoff": 81.7,
+      "timing_priority": "fixed_target_block",
+      "league": "Liga Revelação U23",
+      "country": "Portugal",
+      "round": "Regular Season - 13",
+      "home": "Benfica U23",
+      "away": "Famalicão U23",
+      "venue": "",
+      "referee": "",
+      "exclusion_reason": "youth",
+      "api_prediction": {},
+      "live_odds": {},
+      "pb_metrics": {},
+      "pb_picks": [],
+      "pb_raw_available": false,
+      "value_markets": [],
+      "best_value_market": null,
+      "oddalerts": {
+        "enabled": false,
+        "ai": {
+          "matched": false
+        },
+        "public_value_bet": {
+          "matched": false
+        },
+        "corner_trend": {
+          "matched": false
+        }
+      },
+      "consensus_markets": [],
+      "best_consensus_market": null,
+      "model_disagreement": false,
+      "oddalerts_rank_adjustment": 0.0,
+      "rank_score": 0.0,
+      "actionable_candidate": false,
+      "live_enrichment": "not_requested"
+    },
+    {
+      "fixture_id": "1653247",
+      "kickoff_dublin": "2026-11-30T15:30:00+00:00",
+      "minutes_to_kickoff": 81.7,
+      "timing_priority": "fixed_target_block",
+      "league": "World Cup - U17",
+      "country": "World",
+      "round": "Round of 32",
+      "home": "Chile U17",
+      "away": "Morocco U17",
+      "venue": "Aspire Zone - Pitch 7",
+      "referee": "Asker Nadjafaliev",
+      "exclusion_reason": "youth",
+      "api_prediction": {},
+      "live_odds": {},
+      "pb_metrics": {},
+      "pb_picks": [],
+      "pb_raw_available": false,
+      "value_markets": [],
+      "best_value_market": null,
+      "oddalerts": {
+        "enabled": false,
+        "ai": {
+          "matched": false
+        },
+        "public_value_bet": {
+          "matched": false
+        },
+        "corner_trend": {
+          "matched": false
+        }
+      },
+      "consensus_markets": [],
+      "best_consensus_market": null,
+      "model_disagreement": false,
+      "oddalerts_rank_adjustment": 0.0,
+      "rank_score": 0.0,
+      "actionable_candidate": false,
+      "live_enrichment": "not_requested"
+    },
+    {
+      "fixture_id": "1653248",
+      "kickoff_dublin": "2026-11-30T15:30:00+00:00",
+      "minutes_to_kickoff": 81.7,
+      "timing_priority": "fixed_target_block",
+      "league": "World Cup - U17",
+      "country": "World",
+      "round": "Round of 32",
+      "home": "Spain U17",
+      "away": "Uzbekistan U17",
+      "venue": "Aspire Zone - Pitch 8",
+      "referee": "Oswaldo Contreras",
+      "exclusion_reason": "youth",
+      "api_prediction": {},
+      "live_odds": {},
+      "pb_metrics": {},
+      "pb_picks": [],
+      "pb_raw_available": false,
+      "value_markets": [],
+      "best_value_market": null,
+      "oddalerts": {
+        "enabled": false,
+        "ai": {
+          "matched": false
+        },
+        "public_value_bet": {
+          "matched": false
+        },
+        "corner_trend": {
+          "matched": false
+        }
+      },
+      "consensus_markets": [],
+      "best_consensus_market": null,
+      "model_disagreement": false,
+      "oddalerts_rank_adjustment": 0.0,
+      "rank_score": 0.0,
+      "actionable_candidate": false,
+      "live_enrichment": "not_requested"
+    }
+  ],
+  "pb_goal_metrics_coverage_count": 6,
+  "pb_goal_metrics_relevant_count": 6,
+  "data_status": "complete",
+  "data_warning": null,
+  "render_cache": {
+    "state": "refreshed",
+    "generated_at_dublin": "2026-11-30T14:08:17.901435+00:00",
+    "refresh_error": null
+  },
+  "public_feed": {
+    "repository": "chinoknot/pronosticibombapp",
+    "refreshed_by": "pb40-public-feed-1000-block-fresh",
+    "source_url": "Render /pb40?max=1000&force=1",
+    "target_block_start_dublin": "2026-11-30T15:00:00+00:00",
+    "target_block_end_dublin": "2026-11-30T15:45:00+00:00",
+    "target_block_matches": 13,
+    "relevant_fixtures_in_target_block": 6,
+    "block_verified": true,
+    "fallback_used": false,
+    "freshness_limit_seconds": 480,
+    "complete_block_required": true
+  }
+}

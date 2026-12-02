@@ -1,7 +1,7 @@
 {
   "ok": true,
   "source": "API-Football live + PronosticiBomba Supabase + OddAlerts public pages",
-  "generated_at_dublin": "2026-12-02T21:49:38.187020+00:00",
+  "generated_at_dublin": "2026-12-02T21:57:19.127376+00:00",
   "match_date": "2026-12-02",
   "selection_window": "fixed_next_hour_00_45",
   "target_block_start_dublin": "2026-12-02T22:00:00+00:00",
@@ -21,16 +21,16 @@
   "analysis_hard_cap": 1000,
   "technical_coverage_count": 4,
   "odds_coverage_count": 4,
-  "actionable_candidates_found": 1,
+  "actionable_candidates_found": 0,
   "matches_returned": 4,
   "max_is_return_limit_only": true,
   "max_return_limit": 1000,
   "partial_api_errors": [],
   "api_rate_limit": {
     "daily_limit": 75000,
-    "daily_remaining": 62724,
+    "daily_remaining": 62712,
     "minute_limit": 450,
-    "minute_remaining": 434
+    "minute_remaining": 439
   },
   "public_feed": {
     "repository": "chinoknot/pronosticibombapp",
@@ -45,97 +45,12 @@
     "freshness_limit_seconds": 480,
     "complete_block_required": true
   },
-  "top_actionable": [
-    {
-      "fixture_id": "1651872",
-      "kickoff_dublin": "2026-12-02T22:00:00+00:00",
-      "minutes_to_kickoff": 10.4,
-      "timing_priority": "fixed_target_block",
-      "league": "Copa Chile",
-      "country": "Chile",
-      "home": "O'Higgins",
-      "away": "Colo Colo",
-      "bookmaker": "Bet365",
-      "live_odds": {
-        "bookmaker": "Bet365",
-        "odd_home": 6.25,
-        "odd_draw": 3.8,
-        "odd_away": 1.53,
-        "odd_ou_1_5_over": 1.33,
-        "odd_ou_2_5_over": 2.05,
-        "odd_ou_2_5_under": 1.75,
-        "odd_ou_3_5_over": 3.75,
-        "odd_ou_3_5_under": 1.25,
-        "odd_btts_yes": 2.0,
-        "odd_btts_no": 1.73,
-        "odd_ht_home_team_o05": null,
-        "odd_ht_away_team_o05": null
-      },
-      "best_value_market": {
-        "market": "BTTS YES",
-        "probability": 0.5525,
-        "odd": 2.0,
-        "implied_probability": 0.5,
-        "edge": 0.0525
-      },
-      "value_markets": [
-        {
-          "market": "BTTS YES",
-          "probability": 0.5525,
-          "odd": 2.0,
-          "implied_probability": 0.5,
-          "edge": 0.0525
-        },
-        {
-          "market": "Over 2.5",
-          "probability": 0.5156,
-          "odd": 2.05,
-          "implied_probability": 0.4878,
-          "edge": 0.0278
-        },
-        {
-          "market": "Over 3.5",
-          "probability": 0.2943,
-          "odd": 3.75,
-          "implied_probability": 0.2667,
-          "edge": 0.0276
-        }
-      ],
-      "pb_metrics": {
-        "lambda_home": 1.4844,
-        "lambda_away": 1.2533,
-        "lambda_total": 2.7378,
-        "p_over_1_5": 0.7581,
-        "p_over_2_5": 0.5156,
-        "p_over_3_5": 0.2943,
-        "p_btts_yes": 0.5525
-      },
-      "api_prediction": {
-        "pred_winner_name": "Colo Colo",
-        "pred_winner_comment": "Win or draw",
-        "win_or_draw": true,
-        "under_over": null,
-        "advice": "Double chance : draw or Colo Colo",
-        "goals_home": "-2.5",
-        "goals_away": "-2.5",
-        "prob_home": "10%",
-        "prob_draw": "45%",
-        "prob_away": "45%"
-      },
-      "pb_raw_available": true,
-      "pb_picks": [],
-      "rank_score": 10.088,
-      "actionable_candidate": true,
-      "selection_reason": "Positive model edge >= 2%",
-      "exclusion_reason": "",
-      "live_enrichment": "odds+prediction"
-    }
-  ],
+  "top_actionable": [],
   "technical_fallbacks": [
     {
       "fixture_id": "1632078",
       "kickoff_dublin": "2026-12-02T22:00:00+00:00",
-      "minutes_to_kickoff": 10.4,
+      "minutes_to_kickoff": 2.7,
       "timing_priority": "fixed_target_block",
       "league": "Division Profesional - Clausura",
       "country": "Paraguay",
@@ -160,13 +75,14 @@
       "best_value_market": null,
       "value_markets": [],
       "pb_metrics": {
-        "lambda_home": 1.5614,
-        "lambda_away": 1.4486,
-        "lambda_total": 3.01,
-        "p_over_1_5": 0.8023,
-        "p_over_2_5": 0.579,
-        "p_over_3_5": 0.355,
-        "p_btts_yes": 0.6045
+        "lambda_home": 1.2099,
+        "lambda_away": 1.8301,
+        "lambda_total": 3.04,
+        "p_over_1_5": 0.8067,
+        "p_over_2_5": 0.5857,
+        "p_over_3_5": 0.3617,
+        "p_btts_yes": 0.589,
+        "source": "market_implied_fallback"
       },
       "api_prediction": {
         "pred_winner_name": "Sportivo Luqueno",
@@ -180,9 +96,66 @@
         "prob_draw": "45%",
         "prob_away": "45%"
       },
-      "pb_raw_available": true,
+      "pb_raw_available": false,
       "pb_picks": [],
-      "rank_score": 5.11,
+      "rank_score": 3.14,
+      "actionable_candidate": false,
+      "selection_reason": "No positive value market",
+      "exclusion_reason": "",
+      "live_enrichment": "odds+prediction"
+    },
+    {
+      "fixture_id": "1651872",
+      "kickoff_dublin": "2026-12-02T22:00:00+00:00",
+      "minutes_to_kickoff": 2.7,
+      "timing_priority": "fixed_target_block",
+      "league": "Copa Chile",
+      "country": "Chile",
+      "home": "O'Higgins",
+      "away": "Colo Colo",
+      "bookmaker": "Bet365",
+      "live_odds": {
+        "bookmaker": "Bet365",
+        "odd_home": 6.25,
+        "odd_draw": 3.8,
+        "odd_away": 1.53,
+        "odd_ou_1_5_over": 1.33,
+        "odd_ou_2_5_over": 2.05,
+        "odd_ou_2_5_under": 1.75,
+        "odd_ou_3_5_over": 3.75,
+        "odd_ou_3_5_under": 1.25,
+        "odd_btts_yes": 2.0,
+        "odd_btts_no": 1.73,
+        "odd_ht_home_team_o05": null,
+        "odd_ht_away_team_o05": null
+      },
+      "best_value_market": null,
+      "value_markets": [],
+      "pb_metrics": {
+        "lambda_home": 0.8467,
+        "lambda_away": 1.6733,
+        "lambda_total": 2.52,
+        "p_over_1_5": 0.7168,
+        "p_over_2_5": 0.4613,
+        "p_over_3_5": 0.2467,
+        "p_btts_yes": 0.4638,
+        "source": "market_implied_fallback"
+      },
+      "api_prediction": {
+        "pred_winner_name": "Colo Colo",
+        "pred_winner_comment": "Win or draw",
+        "win_or_draw": true,
+        "under_over": null,
+        "advice": "Double chance : draw or Colo Colo",
+        "goals_home": "-2.5",
+        "goals_away": "-2.5",
+        "prob_home": "10%",
+        "prob_draw": "45%",
+        "prob_away": "45%"
+      },
+      "pb_raw_available": false,
+      "pb_picks": [],
+      "rank_score": 2.62,
       "actionable_candidate": false,
       "selection_reason": "No positive value market",
       "exclusion_reason": "",
@@ -191,7 +164,7 @@
     {
       "fixture_id": "1653473",
       "kickoff_dublin": "2026-12-02T22:00:00+00:00",
-      "minutes_to_kickoff": 10.4,
+      "minutes_to_kickoff": 2.7,
       "timing_priority": "fixed_target_block",
       "league": "Primera B",
       "country": "Chile",
@@ -213,37 +186,17 @@
         "odd_ht_home_team_o05": null,
         "odd_ht_away_team_o05": null
       },
-      "best_value_market": {
-        "market": "Over 2.5",
-        "probability": 0.4669,
-        "odd": 2.2,
-        "implied_probability": 0.4545,
-        "edge": 0.0124
-      },
-      "value_markets": [
-        {
-          "market": "Over 2.5",
-          "probability": 0.4669,
-          "odd": 2.2,
-          "implied_probability": 0.4545,
-          "edge": 0.0124
-        },
-        {
-          "market": "Over 3.5",
-          "probability": 0.2514,
-          "odd": 4.1,
-          "implied_probability": 0.2439,
-          "edge": 0.0075
-        }
-      ],
+      "best_value_market": null,
+      "value_markets": [],
       "pb_metrics": {
-        "lambda_home": 1.358,
-        "lambda_away": 1.184,
-        "lambda_total": 2.542,
-        "p_over_1_5": 0.7212,
-        "p_over_2_5": 0.4669,
-        "p_over_3_5": 0.2514,
-        "p_btts_yes": 0.5155
+        "lambda_home": 1.21,
+        "lambda_away": 1.21,
+        "lambda_total": 2.42,
+        "p_over_1_5": 0.6959,
+        "p_over_2_5": 0.4355,
+        "p_over_3_5": 0.2255,
+        "p_btts_yes": 0.5,
+        "source": "market_implied_fallback"
       },
       "api_prediction": {
         "pred_winner_name": "Recoleta",
@@ -257,18 +210,18 @@
         "prob_draw": "35%",
         "prob_away": "30%"
       },
-      "pb_raw_available": true,
+      "pb_raw_available": false,
       "pb_picks": [],
-      "rank_score": 5.882,
+      "rank_score": 2.52,
       "actionable_candidate": false,
-      "selection_reason": "Positive edge below actionable threshold",
+      "selection_reason": "No positive value market",
       "exclusion_reason": "",
       "live_enrichment": "odds+prediction"
     },
     {
       "fixture_id": "1645562",
       "kickoff_dublin": "2026-12-02T22:30:00+00:00",
-      "minutes_to_kickoff": 40.4,
+      "minutes_to_kickoff": 32.7,
       "timing_priority": "fixed_target_block",
       "league": "Primera División",
       "country": "Bolivia",
@@ -293,13 +246,14 @@
       "best_value_market": null,
       "value_markets": [],
       "pb_metrics": {
-        "lambda_home": 1.8653,
-        "lambda_away": 1.3429,
-        "lambda_total": 3.2082,
-        "p_over_1_5": 0.8299,
-        "p_over_2_5": 0.6218,
-        "p_over_3_5": 0.3993,
-        "p_btts_yes": 0.6245
+        "lambda_home": 1.3015,
+        "lambda_away": 2.1785,
+        "lambda_total": 3.48,
+        "p_over_1_5": 0.862,
+        "p_over_2_5": 0.6754,
+        "p_over_3_5": 0.459,
+        "p_btts_yes": 0.6453,
+        "source": "market_implied_fallback"
       },
       "api_prediction": {
         "pred_winner_name": "Nacional Potosí",
@@ -313,9 +267,9 @@
         "prob_draw": "45%",
         "prob_away": "45%"
       },
-      "pb_raw_available": true,
+      "pb_raw_available": false,
       "pb_picks": [],
-      "rank_score": 3.308,
+      "rank_score": 3.58,
       "actionable_candidate": false,
       "selection_reason": "No positive value market",
       "exclusion_reason": "",
@@ -327,7 +281,7 @@
     {
       "fixture_id": "1632078",
       "kickoff_dublin": "2026-12-02T22:00:00+00:00",
-      "minutes_to_kickoff": 10.4,
+      "minutes_to_kickoff": 2.7,
       "timing_priority": "fixed_target_block",
       "league": "Division Profesional - Clausura",
       "country": "Paraguay",
@@ -352,13 +306,14 @@
       "best_value_market": null,
       "value_markets": [],
       "pb_metrics": {
-        "lambda_home": 1.5614,
-        "lambda_away": 1.4486,
-        "lambda_total": 3.01,
-        "p_over_1_5": 0.8023,
-        "p_over_2_5": 0.579,
-        "p_over_3_5": 0.355,
-        "p_btts_yes": 0.6045
+        "lambda_home": 1.2099,
+        "lambda_away": 1.8301,
+        "lambda_total": 3.04,
+        "p_over_1_5": 0.8067,
+        "p_over_2_5": 0.5857,
+        "p_over_3_5": 0.3617,
+        "p_btts_yes": 0.589,
+        "source": "market_implied_fallback"
       },
       "api_prediction": {
         "pred_winner_name": "Sportivo Luqueno",
@@ -372,9 +327,9 @@
         "prob_draw": "45%",
         "prob_away": "45%"
       },
-      "pb_raw_available": true,
+      "pb_raw_available": false,
       "pb_picks": [],
-      "rank_score": 5.11,
+      "rank_score": 3.14,
       "actionable_candidate": false,
       "selection_reason": "No positive value market",
       "exclusion_reason": "",
@@ -383,7 +338,7 @@
     {
       "fixture_id": "1651872",
       "kickoff_dublin": "2026-12-02T22:00:00+00:00",
-      "minutes_to_kickoff": 10.4,
+      "minutes_to_kickoff": 2.7,
       "timing_priority": "fixed_target_block",
       "league": "Copa Chile",
       "country": "Chile",
@@ -405,44 +360,17 @@
         "odd_ht_home_team_o05": null,
         "odd_ht_away_team_o05": null
       },
-      "best_value_market": {
-        "market": "BTTS YES",
-        "probability": 0.5525,
-        "odd": 2.0,
-        "implied_probability": 0.5,
-        "edge": 0.0525
-      },
-      "value_markets": [
-        {
-          "market": "BTTS YES",
-          "probability": 0.5525,
-          "odd": 2.0,
-          "implied_probability": 0.5,
-          "edge": 0.0525
-        },
-        {
-          "market": "Over 2.5",
-          "probability": 0.5156,
-          "odd": 2.05,
-          "implied_probability": 0.4878,
-          "edge": 0.0278
-        },
-        {
-          "market": "Over 3.5",
-          "probability": 0.2943,
-          "odd": 3.75,
-          "implied_probability": 0.2667,
-          "edge": 0.0276
-        }
-      ],
+      "best_value_market": null,
+      "value_markets": [],
       "pb_metrics": {
-        "lambda_home": 1.4844,
-        "lambda_away": 1.2533,
-        "lambda_total": 2.7378,
-        "p_over_1_5": 0.7581,
-        "p_over_2_5": 0.5156,
-        "p_over_3_5": 0.2943,
-        "p_btts_yes": 0.5525
+        "lambda_home": 0.8467,
+        "lambda_away": 1.6733,
+        "lambda_total": 2.52,
+        "p_over_1_5": 0.7168,
+        "p_over_2_5": 0.4613,
+        "p_over_3_5": 0.2467,
+        "p_btts_yes": 0.4638,
+        "source": "market_implied_fallback"
       },
       "api_prediction": {
         "pred_winner_name": "Colo Colo",
@@ -456,18 +384,18 @@
         "prob_draw": "45%",
         "prob_away": "45%"
       },
-      "pb_raw_available": true,
+      "pb_raw_available": false,
       "pb_picks": [],
-      "rank_score": 10.088,
-      "actionable_candidate": true,
-      "selection_reason": "Positive model edge >= 2%",
+      "rank_score": 2.62,
+      "actionable_candidate": false,
+      "selection_reason": "No positive value market",
       "exclusion_reason": "",
       "live_enrichment": "odds+prediction"
     },
     {
       "fixture_id": "1653473",
       "kickoff_dublin": "2026-12-02T22:00:00+00:00",
-      "minutes_to_kickoff": 10.4,
+      "minutes_to_kickoff": 2.7,
       "timing_priority": "fixed_target_block",
       "league": "Primera B",
       "country": "Chile",
@@ -489,37 +417,17 @@
         "odd_ht_home_team_o05": null,
         "odd_ht_away_team_o05": null
       },
-      "best_value_market": {
-        "market": "Over 2.5",
-        "probability": 0.4669,
-        "odd": 2.2,
-        "implied_probability": 0.4545,
-        "edge": 0.0124
-      },
-      "value_markets": [
-        {
-          "market": "Over 2.5",
-          "probability": 0.4669,
-          "odd": 2.2,
-          "implied_probability": 0.4545,
-          "edge": 0.0124
-        },
-        {
-          "market": "Over 3.5",
-          "probability": 0.2514,
-          "odd": 4.1,
-          "implied_probability": 0.2439,
-          "edge": 0.0075
-        }
-      ],
+      "best_value_market": null,
+      "value_markets": [],
       "pb_metrics": {
-        "lambda_home": 1.358,
-        "lambda_away": 1.184,
-        "lambda_total": 2.542,
-        "p_over_1_5": 0.7212,
-        "p_over_2_5": 0.4669,
-        "p_over_3_5": 0.2514,
-        "p_btts_yes": 0.5155
+        "lambda_home": 1.21,
+        "lambda_away": 1.21,
+        "lambda_total": 2.42,
+        "p_over_1_5": 0.6959,
+        "p_over_2_5": 0.4355,
+        "p_over_3_5": 0.2255,
+        "p_btts_yes": 0.5,
+        "source": "market_implied_fallback"
       },
       "api_prediction": {
         "pred_winner_name": "Recoleta",
@@ -533,18 +441,18 @@
         "prob_draw": "35%",
         "prob_away": "30%"
       },
-      "pb_raw_available": true,
+      "pb_raw_available": false,
       "pb_picks": [],
-      "rank_score": 5.882,
+      "rank_score": 2.52,
       "actionable_candidate": false,
-      "selection_reason": "Positive edge below actionable threshold",
+      "selection_reason": "No positive value market",
       "exclusion_reason": "",
       "live_enrichment": "odds+prediction"
     },
     {
       "fixture_id": "1645562",
       "kickoff_dublin": "2026-12-02T22:30:00+00:00",
-      "minutes_to_kickoff": 40.4,
+      "minutes_to_kickoff": 32.7,
       "timing_priority": "fixed_target_block",
       "league": "Primera División",
       "country": "Bolivia",
@@ -569,13 +477,14 @@
       "best_value_market": null,
       "value_markets": [],
       "pb_metrics": {
-        "lambda_home": 1.8653,
-        "lambda_away": 1.3429,
-        "lambda_total": 3.2082,
-        "p_over_1_5": 0.8299,
-        "p_over_2_5": 0.6218,
-        "p_over_3_5": 0.3993,
-        "p_btts_yes": 0.6245
+        "lambda_home": 1.3015,
+        "lambda_away": 2.1785,
+        "lambda_total": 3.48,
+        "p_over_1_5": 0.862,
+        "p_over_2_5": 0.6754,
+        "p_over_3_5": 0.459,
+        "p_btts_yes": 0.6453,
+        "source": "market_implied_fallback"
       },
       "api_prediction": {
         "pred_winner_name": "Nacional Potosí",
@@ -589,9 +498,9 @@
         "prob_draw": "45%",
         "prob_away": "45%"
       },
-      "pb_raw_available": true,
+      "pb_raw_available": false,
       "pb_picks": [],
-      "rank_score": 3.308,
+      "rank_score": 3.58,
       "actionable_candidate": false,
       "selection_reason": "No positive value market",
       "exclusion_reason": "",

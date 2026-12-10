@@ -1,25 +1,25 @@
 {
   "ok": true,
   "source": "API-Football live + PronosticiBomba Supabase + OddAlerts public pages",
-  "generated_at_dublin": "2026-12-10T04:38:17.999139+00:00",
+  "generated_at_dublin": "2026-12-10T20:13:33.127855+00:00",
   "match_date": "2026-12-10",
   "selection_window": "fixed_next_hour_00_45",
-  "target_block_start_dublin": "2026-12-10T05:00:00+00:00",
-  "target_block_end_dublin": "2026-12-10T05:45:00+00:00",
-  "target_block_matches": 0,
+  "target_block_start_dublin": "2026-12-10T21:00:00+00:00",
+  "target_block_end_dublin": "2026-12-10T21:45:00+00:00",
+  "target_block_matches": 3,
   "block_verified": true,
-  "fixtures_today_total": 139,
-  "fixtures_target_date_total": 139,
-  "fixtures_in_next_75m": 0,
-  "relevant_fixtures_in_next_75m": 0,
-  "fixtures_in_target_block": 0,
-  "relevant_fixtures_in_target_block": 0,
+  "fixtures_today_total": 142,
+  "fixtures_target_date_total": 142,
+  "fixtures_in_next_75m": 3,
+  "relevant_fixtures_in_next_75m": 3,
+  "fixtures_in_target_block": 3,
+  "relevant_fixtures_in_target_block": 3,
   "excluded_in_target_block": 0,
   "excluded_breakdown": {},
-  "fixtures_analyzed_before_ranking": 0,
+  "fixtures_analyzed_before_ranking": 3,
   "analysis_truncated": false,
   "analysis_hard_cap": 1000,
-  "technical_coverage_count": 0,
+  "technical_coverage_count": 3,
   "pb_state_status": {
     "match_date": "2026-12-10",
     "raw": {
@@ -35,7 +35,7 @@
       "errors": []
     }
   },
-  "odds_coverage_count": 0,
+  "odds_coverage_count": 3,
   "prematchstats_coverage_count": 0,
   "prematchstats_status": {
     "ok": false,
@@ -73,8 +73,8 @@
     "footystats": "disabled",
     "failure_policy": "OddAlerts failure never invalidates PB40; fall back to PB + API-Football"
   },
-  "actionable_candidates_found": 0,
-  "matches_returned": 0,
+  "actionable_candidates_found": 2,
+  "matches_returned": 3,
   "max_is_return_limit_only": true,
   "max_return_limit": 30,
   "live_enrichment_strategy": "prediction_for_no_pb_then_odds_for_pb_then_complementary_calls_plus_oddalerts_parallel",
@@ -82,35 +82,987 @@
   "live_api_minute_remaining_before_enrichment": 449,
   "live_api_safety_reserve": 20,
   "live_api_budget": 429,
-  "live_odds_requested": 0,
-  "live_predictions_requested": 0,
-  "pb_state_metrics_available": 0,
+  "live_odds_requested": 3,
+  "live_predictions_requested": 3,
+  "pb_state_metrics_available": 3,
   "fallback_used": false,
-  "request_ms": 829,
+  "request_ms": 942,
   "api_usage_this_request": {
-    "calls": 1,
+    "calls": 7,
     "by_endpoint": {
-      "/fixtures": 1
+      "/fixtures": 1,
+      "/odds": 3,
+      "/predictions": 3
     },
     "prediction_cache_hits": 0,
     "odds_cache_hits": 0
   },
   "api_rate_limit": {
     "daily_limit": 75000,
-    "daily_remaining": 73825,
+    "daily_remaining": 70794,
     "minute_limit": 450,
-    "minute_remaining": 449
+    "minute_remaining": 443
   },
   "partial_api_errors": [],
-  "ranked_matches": [],
-  "matches": [],
-  "pb_goal_metrics_coverage_count": 0,
-  "pb_goal_metrics_relevant_count": 0,
+  "ranked_matches": [
+    {
+      "fixture_id": "1651874",
+      "kickoff_dublin": "2026-12-10T21:00:00+00:00",
+      "minutes_to_kickoff": 46.4,
+      "timing_priority": "fixed_target_block",
+      "league": "Copa Chile",
+      "country": "Chile",
+      "round": "Semi-finals",
+      "home": "Colo Colo",
+      "away": "O'Higgins",
+      "venue": "Estadio Monumental David Arellano",
+      "referee": "",
+      "exclusion_reason": "",
+      "api_prediction": {
+        "pred_winner_name": "Colo Colo",
+        "pred_winner_comment": "Win or draw",
+        "win_or_draw": true,
+        "under_over": null,
+        "advice": "Double chance : Colo Colo or draw",
+        "goals_home": "-2.5",
+        "goals_away": "-2.5",
+        "prob_home": "45%",
+        "prob_draw": "45%",
+        "prob_away": "10%"
+      },
+      "live_odds": {
+        "bookmaker": "Bet365",
+        "odd_home": 1.38,
+        "odd_draw": 4.33,
+        "odd_away": 6.5,
+        "odd_ou_1_5_over": 1.2,
+        "odd_ou_2_5_over": 1.65,
+        "odd_ou_2_5_under": 2.2,
+        "odd_ou_3_5_over": 2.62,
+        "odd_ou_3_5_under": 1.44,
+        "odd_btts_yes": 2.1,
+        "odd_btts_no": 1.67,
+        "odd_ht_home_team_o05": null,
+        "odd_ht_away_team_o05": null
+      },
+      "pb_metrics": {
+        "lambda_home": 1.7067,
+        "lambda_away": 1.42,
+        "lambda_total": 3.1267,
+        "p_over_1_5": 0.819,
+        "p_over_2_5": 0.6046,
+        "p_over_3_5": 0.3811,
+        "p_btts_yes": 0.6207
+      },
+      "pb_picks": [],
+      "pb_raw_available": true,
+      "value_markets": [
+        {
+          "market": "BTTS YES",
+          "probability": 0.6207,
+          "odd": 2.1,
+          "implied_probability": 0.4762,
+          "edge": 0.1445
+        }
+      ],
+      "best_value_market": {
+        "market": "BTTS YES",
+        "probability": 0.6207,
+        "odd": 2.1,
+        "implied_probability": 0.4762,
+        "edge": 0.1445
+      },
+      "oddalerts": {
+        "enabled": true,
+        "ai": {
+          "matched": false,
+          "match_confidence": 0.0
+        },
+        "public_value_bet": {
+          "matched": false,
+          "match_confidence": 0.0
+        },
+        "corner_trend": {
+          "matched": false,
+          "match_confidence": 0.0
+        }
+      },
+      "consensus_markets": [
+        {
+          "market": "BTTS YES",
+          "pb_probability": 0.6207,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.6207,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 2.1,
+          "implied_probability": 0.4762,
+          "pb_edge": 0.1445,
+          "oddalerts_edge": null,
+          "consensus_edge": 0.1445,
+          "consensus_ev": 0.3035,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "Over 3.5",
+          "pb_probability": 0.3811,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.3811,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 2.62,
+          "implied_probability": 0.3817,
+          "pb_edge": -0.0006,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.0006,
+          "consensus_ev": -0.0015,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "Over 2.5",
+          "pb_probability": 0.6046,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.6046,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 1.65,
+          "implied_probability": 0.6061,
+          "pb_edge": -0.0015,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.0015,
+          "consensus_ev": -0.0024,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "Over 1.5",
+          "pb_probability": 0.819,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.819,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 1.2,
+          "implied_probability": 0.8333,
+          "pb_edge": -0.0143,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.0143,
+          "consensus_ev": -0.0172,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        }
+      ],
+      "best_consensus_market": null,
+      "model_disagreement": false,
+      "oddalerts_rank_adjustment": 0.0,
+      "rank_score": 17.677,
+      "actionable_candidate": true,
+      "live_enrichment": "odds+prediction",
+      "independent_stats": null,
+      "pb_metrics_source": "pb_raw",
+      "data_status": "complete"
+    },
+    {
+      "fixture_id": "1654428",
+      "kickoff_dublin": "2026-12-10T21:00:00+00:00",
+      "minutes_to_kickoff": 46.4,
+      "timing_priority": "fixed_target_block",
+      "league": "Liga Nacional",
+      "country": "Guatemala",
+      "round": "Apertura - Semi-finals",
+      "home": "Xelajú",
+      "away": "Antigua GFC",
+      "venue": "Estadio Mario Camposeco",
+      "referee": "",
+      "exclusion_reason": "",
+      "api_prediction": {
+        "pred_winner_name": "Antigua GFC",
+        "pred_winner_comment": "Win or draw",
+        "win_or_draw": true,
+        "under_over": null,
+        "advice": "Double chance : draw or Antigua GFC",
+        "goals_home": "-2.5",
+        "goals_away": "-1.5",
+        "prob_home": "10%",
+        "prob_draw": "45%",
+        "prob_away": "45%"
+      },
+      "live_odds": {
+        "bookmaker": "Bet365",
+        "odd_home": 1.62,
+        "odd_draw": 3.4,
+        "odd_away": 4.75,
+        "odd_ou_1_5_over": 1.37,
+        "odd_ou_2_5_over": 2.2,
+        "odd_ou_2_5_under": 1.65,
+        "odd_ou_3_5_over": 4.1,
+        "odd_ou_3_5_under": 1.24,
+        "odd_btts_yes": 1.95,
+        "odd_btts_no": 1.8,
+        "odd_ht_home_team_o05": null,
+        "odd_ht_away_team_o05": null
+      },
+      "pb_metrics": {
+        "lambda_home": 1.8173,
+        "lambda_away": 1.012,
+        "lambda_total": 2.8293,
+        "p_over_1_5": 0.7739,
+        "p_over_2_5": 0.5375,
+        "p_over_3_5": 0.3146,
+        "p_btts_yes": 0.5331
+      },
+      "pb_picks": [],
+      "pb_raw_available": true,
+      "value_markets": [
+        {
+          "market": "Over 2.5",
+          "probability": 0.5375,
+          "odd": 2.2,
+          "implied_probability": 0.4545,
+          "edge": 0.083
+        },
+        {
+          "market": "Over 3.5",
+          "probability": 0.3146,
+          "odd": 4.1,
+          "implied_probability": 0.2439,
+          "edge": 0.0707
+        },
+        {
+          "market": "BTTS YES",
+          "probability": 0.5331,
+          "odd": 1.95,
+          "implied_probability": 0.5128,
+          "edge": 0.0203
+        }
+      ],
+      "best_value_market": {
+        "market": "Over 2.5",
+        "probability": 0.5375,
+        "odd": 2.2,
+        "implied_probability": 0.4545,
+        "edge": 0.083
+      },
+      "oddalerts": {
+        "enabled": true,
+        "ai": {
+          "matched": false,
+          "match_confidence": 0.0
+        },
+        "public_value_bet": {
+          "matched": false,
+          "match_confidence": 0.0
+        },
+        "corner_trend": {
+          "matched": false,
+          "match_confidence": 0.0
+        }
+      },
+      "consensus_markets": [
+        {
+          "market": "Over 2.5",
+          "pb_probability": 0.5375,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.5375,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 2.2,
+          "implied_probability": 0.4545,
+          "pb_edge": 0.083,
+          "oddalerts_edge": null,
+          "consensus_edge": 0.083,
+          "consensus_ev": 0.1825,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "Over 3.5",
+          "pb_probability": 0.3146,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.3146,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 4.1,
+          "implied_probability": 0.2439,
+          "pb_edge": 0.0707,
+          "oddalerts_edge": null,
+          "consensus_edge": 0.0707,
+          "consensus_ev": 0.2899,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "Over 1.5",
+          "pb_probability": 0.7739,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.7739,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 1.37,
+          "implied_probability": 0.7299,
+          "pb_edge": 0.044,
+          "oddalerts_edge": null,
+          "consensus_edge": 0.044,
+          "consensus_ev": 0.0602,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "BTTS YES",
+          "pb_probability": 0.5331,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.5331,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 1.95,
+          "implied_probability": 0.5128,
+          "pb_edge": 0.0203,
+          "oddalerts_edge": null,
+          "consensus_edge": 0.0203,
+          "consensus_ev": 0.0395,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        }
+      ],
+      "best_consensus_market": null,
+      "model_disagreement": false,
+      "oddalerts_rank_adjustment": 0.0,
+      "rank_score": 11.229,
+      "actionable_candidate": true,
+      "live_enrichment": "odds+prediction",
+      "independent_stats": null,
+      "pb_metrics_source": "pb_raw",
+      "data_status": "complete"
+    },
+    {
+      "fixture_id": "1651875",
+      "kickoff_dublin": "2026-12-10T21:00:00+00:00",
+      "minutes_to_kickoff": 46.4,
+      "timing_priority": "fixed_target_block",
+      "league": "Copa Chile",
+      "country": "Chile",
+      "round": "Semi-finals",
+      "home": "Universidad de Chile",
+      "away": "Coquimbo Unido",
+      "venue": "",
+      "referee": "",
+      "exclusion_reason": "",
+      "api_prediction": {
+        "pred_winner_name": "Universidad de Chile",
+        "pred_winner_comment": "Win or draw",
+        "win_or_draw": true,
+        "under_over": null,
+        "advice": "Double chance : Universidad de Chile or draw",
+        "goals_home": "-2.5",
+        "goals_away": "-2.5",
+        "prob_home": "45%",
+        "prob_draw": "45%",
+        "prob_away": "10%"
+      },
+      "live_odds": {
+        "bookmaker": "Bet365",
+        "odd_home": 1.7,
+        "odd_draw": 3.7,
+        "odd_away": 4.0,
+        "odd_ou_1_5_over": 1.28,
+        "odd_ou_2_5_over": 1.95,
+        "odd_ou_2_5_under": 1.85,
+        "odd_ou_3_5_over": 3.4,
+        "odd_ou_3_5_under": 1.3,
+        "odd_btts_yes": 1.83,
+        "odd_btts_no": 1.83,
+        "odd_ht_home_team_o05": null,
+        "odd_ht_away_team_o05": null
+      },
+      "pb_metrics": {
+        "lambda_home": 1.4844,
+        "lambda_away": 1.1422,
+        "lambda_total": 2.6267,
+        "p_over_1_5": 0.7377,
+        "p_over_2_5": 0.4882,
+        "p_over_3_5": 0.2698,
+        "p_btts_yes": 0.5266
+      },
+      "pb_picks": [],
+      "pb_raw_available": true,
+      "value_markets": [],
+      "best_value_market": null,
+      "oddalerts": {
+        "enabled": true,
+        "ai": {
+          "matched": false,
+          "match_confidence": 0.0
+        },
+        "public_value_bet": {
+          "matched": false,
+          "match_confidence": 0.0
+        },
+        "corner_trend": {
+          "matched": false,
+          "match_confidence": 0.0
+        }
+      },
+      "consensus_markets": [
+        {
+          "market": "BTTS YES",
+          "pb_probability": 0.5266,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.5266,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 1.83,
+          "implied_probability": 0.5464,
+          "pb_edge": -0.0198,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.0198,
+          "consensus_ev": -0.0363,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "Over 3.5",
+          "pb_probability": 0.2698,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.2698,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 3.4,
+          "implied_probability": 0.2941,
+          "pb_edge": -0.0243,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.0243,
+          "consensus_ev": -0.0827,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "Over 2.5",
+          "pb_probability": 0.4882,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.4882,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 1.95,
+          "implied_probability": 0.5128,
+          "pb_edge": -0.0246,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.0246,
+          "consensus_ev": -0.048,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "Over 1.5",
+          "pb_probability": 0.7377,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.7377,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 1.28,
+          "implied_probability": 0.7812,
+          "pb_edge": -0.0435,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.0435,
+          "consensus_ev": -0.0557,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        }
+      ],
+      "best_consensus_market": null,
+      "model_disagreement": false,
+      "oddalerts_rank_adjustment": 0.0,
+      "rank_score": 2.727,
+      "actionable_candidate": false,
+      "live_enrichment": "odds+prediction",
+      "independent_stats": null,
+      "pb_metrics_source": "pb_raw",
+      "data_status": "complete"
+    }
+  ],
+  "matches": [
+    {
+      "fixture_id": "1651874",
+      "kickoff_dublin": "2026-12-10T21:00:00+00:00",
+      "minutes_to_kickoff": 46.4,
+      "timing_priority": "fixed_target_block",
+      "league": "Copa Chile",
+      "country": "Chile",
+      "round": "Semi-finals",
+      "home": "Colo Colo",
+      "away": "O'Higgins",
+      "venue": "Estadio Monumental David Arellano",
+      "referee": "",
+      "exclusion_reason": "",
+      "api_prediction": {
+        "pred_winner_name": "Colo Colo",
+        "pred_winner_comment": "Win or draw",
+        "win_or_draw": true,
+        "under_over": null,
+        "advice": "Double chance : Colo Colo or draw",
+        "goals_home": "-2.5",
+        "goals_away": "-2.5",
+        "prob_home": "45%",
+        "prob_draw": "45%",
+        "prob_away": "10%"
+      },
+      "live_odds": {
+        "bookmaker": "Bet365",
+        "odd_home": 1.38,
+        "odd_draw": 4.33,
+        "odd_away": 6.5,
+        "odd_ou_1_5_over": 1.2,
+        "odd_ou_2_5_over": 1.65,
+        "odd_ou_2_5_under": 2.2,
+        "odd_ou_3_5_over": 2.62,
+        "odd_ou_3_5_under": 1.44,
+        "odd_btts_yes": 2.1,
+        "odd_btts_no": 1.67,
+        "odd_ht_home_team_o05": null,
+        "odd_ht_away_team_o05": null
+      },
+      "pb_metrics": {
+        "lambda_home": 1.7067,
+        "lambda_away": 1.42,
+        "lambda_total": 3.1267,
+        "p_over_1_5": 0.819,
+        "p_over_2_5": 0.6046,
+        "p_over_3_5": 0.3811,
+        "p_btts_yes": 0.6207
+      },
+      "pb_picks": [],
+      "pb_raw_available": true,
+      "value_markets": [
+        {
+          "market": "BTTS YES",
+          "probability": 0.6207,
+          "odd": 2.1,
+          "implied_probability": 0.4762,
+          "edge": 0.1445
+        }
+      ],
+      "best_value_market": {
+        "market": "BTTS YES",
+        "probability": 0.6207,
+        "odd": 2.1,
+        "implied_probability": 0.4762,
+        "edge": 0.1445
+      },
+      "oddalerts": {
+        "enabled": true,
+        "ai": {
+          "matched": false,
+          "match_confidence": 0.0
+        },
+        "public_value_bet": {
+          "matched": false,
+          "match_confidence": 0.0
+        },
+        "corner_trend": {
+          "matched": false,
+          "match_confidence": 0.0
+        }
+      },
+      "consensus_markets": [
+        {
+          "market": "BTTS YES",
+          "pb_probability": 0.6207,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.6207,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 2.1,
+          "implied_probability": 0.4762,
+          "pb_edge": 0.1445,
+          "oddalerts_edge": null,
+          "consensus_edge": 0.1445,
+          "consensus_ev": 0.3035,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "Over 3.5",
+          "pb_probability": 0.3811,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.3811,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 2.62,
+          "implied_probability": 0.3817,
+          "pb_edge": -0.0006,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.0006,
+          "consensus_ev": -0.0015,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "Over 2.5",
+          "pb_probability": 0.6046,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.6046,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 1.65,
+          "implied_probability": 0.6061,
+          "pb_edge": -0.0015,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.0015,
+          "consensus_ev": -0.0024,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "Over 1.5",
+          "pb_probability": 0.819,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.819,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 1.2,
+          "implied_probability": 0.8333,
+          "pb_edge": -0.0143,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.0143,
+          "consensus_ev": -0.0172,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        }
+      ],
+      "best_consensus_market": null,
+      "model_disagreement": false,
+      "oddalerts_rank_adjustment": 0.0,
+      "rank_score": 17.677,
+      "actionable_candidate": true,
+      "live_enrichment": "odds+prediction",
+      "independent_stats": null,
+      "pb_metrics_source": "pb_raw",
+      "data_status": "complete"
+    },
+    {
+      "fixture_id": "1651875",
+      "kickoff_dublin": "2026-12-10T21:00:00+00:00",
+      "minutes_to_kickoff": 46.4,
+      "timing_priority": "fixed_target_block",
+      "league": "Copa Chile",
+      "country": "Chile",
+      "round": "Semi-finals",
+      "home": "Universidad de Chile",
+      "away": "Coquimbo Unido",
+      "venue": "",
+      "referee": "",
+      "exclusion_reason": "",
+      "api_prediction": {
+        "pred_winner_name": "Universidad de Chile",
+        "pred_winner_comment": "Win or draw",
+        "win_or_draw": true,
+        "under_over": null,
+        "advice": "Double chance : Universidad de Chile or draw",
+        "goals_home": "-2.5",
+        "goals_away": "-2.5",
+        "prob_home": "45%",
+        "prob_draw": "45%",
+        "prob_away": "10%"
+      },
+      "live_odds": {
+        "bookmaker": "Bet365",
+        "odd_home": 1.7,
+        "odd_draw": 3.7,
+        "odd_away": 4.0,
+        "odd_ou_1_5_over": 1.28,
+        "odd_ou_2_5_over": 1.95,
+        "odd_ou_2_5_under": 1.85,
+        "odd_ou_3_5_over": 3.4,
+        "odd_ou_3_5_under": 1.3,
+        "odd_btts_yes": 1.83,
+        "odd_btts_no": 1.83,
+        "odd_ht_home_team_o05": null,
+        "odd_ht_away_team_o05": null
+      },
+      "pb_metrics": {
+        "lambda_home": 1.4844,
+        "lambda_away": 1.1422,
+        "lambda_total": 2.6267,
+        "p_over_1_5": 0.7377,
+        "p_over_2_5": 0.4882,
+        "p_over_3_5": 0.2698,
+        "p_btts_yes": 0.5266
+      },
+      "pb_picks": [],
+      "pb_raw_available": true,
+      "value_markets": [],
+      "best_value_market": null,
+      "oddalerts": {
+        "enabled": true,
+        "ai": {
+          "matched": false,
+          "match_confidence": 0.0
+        },
+        "public_value_bet": {
+          "matched": false,
+          "match_confidence": 0.0
+        },
+        "corner_trend": {
+          "matched": false,
+          "match_confidence": 0.0
+        }
+      },
+      "consensus_markets": [
+        {
+          "market": "BTTS YES",
+          "pb_probability": 0.5266,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.5266,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 1.83,
+          "implied_probability": 0.5464,
+          "pb_edge": -0.0198,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.0198,
+          "consensus_ev": -0.0363,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "Over 3.5",
+          "pb_probability": 0.2698,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.2698,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 3.4,
+          "implied_probability": 0.2941,
+          "pb_edge": -0.0243,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.0243,
+          "consensus_ev": -0.0827,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "Over 2.5",
+          "pb_probability": 0.4882,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.4882,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 1.95,
+          "implied_probability": 0.5128,
+          "pb_edge": -0.0246,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.0246,
+          "consensus_ev": -0.048,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "Over 1.5",
+          "pb_probability": 0.7377,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.7377,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 1.28,
+          "implied_probability": 0.7812,
+          "pb_edge": -0.0435,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.0435,
+          "consensus_ev": -0.0557,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        }
+      ],
+      "best_consensus_market": null,
+      "model_disagreement": false,
+      "oddalerts_rank_adjustment": 0.0,
+      "rank_score": 2.727,
+      "actionable_candidate": false,
+      "live_enrichment": "odds+prediction",
+      "independent_stats": null,
+      "pb_metrics_source": "pb_raw",
+      "data_status": "complete"
+    },
+    {
+      "fixture_id": "1654428",
+      "kickoff_dublin": "2026-12-10T21:00:00+00:00",
+      "minutes_to_kickoff": 46.4,
+      "timing_priority": "fixed_target_block",
+      "league": "Liga Nacional",
+      "country": "Guatemala",
+      "round": "Apertura - Semi-finals",
+      "home": "Xelajú",
+      "away": "Antigua GFC",
+      "venue": "Estadio Mario Camposeco",
+      "referee": "",
+      "exclusion_reason": "",
+      "api_prediction": {
+        "pred_winner_name": "Antigua GFC",
+        "pred_winner_comment": "Win or draw",
+        "win_or_draw": true,
+        "under_over": null,
+        "advice": "Double chance : draw or Antigua GFC",
+        "goals_home": "-2.5",
+        "goals_away": "-1.5",
+        "prob_home": "10%",
+        "prob_draw": "45%",
+        "prob_away": "45%"
+      },
+      "live_odds": {
+        "bookmaker": "Bet365",
+        "odd_home": 1.62,
+        "odd_draw": 3.4,
+        "odd_away": 4.75,
+        "odd_ou_1_5_over": 1.37,
+        "odd_ou_2_5_over": 2.2,
+        "odd_ou_2_5_under": 1.65,
+        "odd_ou_3_5_over": 4.1,
+        "odd_ou_3_5_under": 1.24,
+        "odd_btts_yes": 1.95,
+        "odd_btts_no": 1.8,
+        "odd_ht_home_team_o05": null,
+        "odd_ht_away_team_o05": null
+      },
+      "pb_metrics": {
+        "lambda_home": 1.8173,
+        "lambda_away": 1.012,
+        "lambda_total": 2.8293,
+        "p_over_1_5": 0.7739,
+        "p_over_2_5": 0.5375,
+        "p_over_3_5": 0.3146,
+        "p_btts_yes": 0.5331
+      },
+      "pb_picks": [],
+      "pb_raw_available": true,
+      "value_markets": [
+        {
+          "market": "Over 2.5",
+          "probability": 0.5375,
+          "odd": 2.2,
+          "implied_probability": 0.4545,
+          "edge": 0.083
+        },
+        {
+          "market": "Over 3.5",
+          "probability": 0.3146,
+          "odd": 4.1,
+          "implied_probability": 0.2439,
+          "edge": 0.0707
+        },
+        {
+          "market": "BTTS YES",
+          "probability": 0.5331,
+          "odd": 1.95,
+          "implied_probability": 0.5128,
+          "edge": 0.0203
+        }
+      ],
+      "best_value_market": {
+        "market": "Over 2.5",
+        "probability": 0.5375,
+        "odd": 2.2,
+        "implied_probability": 0.4545,
+        "edge": 0.083
+      },
+      "oddalerts": {
+        "enabled": true,
+        "ai": {
+          "matched": false,
+          "match_confidence": 0.0
+        },
+        "public_value_bet": {
+          "matched": false,
+          "match_confidence": 0.0
+        },
+        "corner_trend": {
+          "matched": false,
+          "match_confidence": 0.0
+        }
+      },
+      "consensus_markets": [
+        {
+          "market": "Over 2.5",
+          "pb_probability": 0.5375,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.5375,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 2.2,
+          "implied_probability": 0.4545,
+          "pb_edge": 0.083,
+          "oddalerts_edge": null,
+          "consensus_edge": 0.083,
+          "consensus_ev": 0.1825,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "Over 3.5",
+          "pb_probability": 0.3146,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.3146,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 4.1,
+          "implied_probability": 0.2439,
+          "pb_edge": 0.0707,
+          "oddalerts_edge": null,
+          "consensus_edge": 0.0707,
+          "consensus_ev": 0.2899,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "Over 1.5",
+          "pb_probability": 0.7739,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.7739,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 1.37,
+          "implied_probability": 0.7299,
+          "pb_edge": 0.044,
+          "oddalerts_edge": null,
+          "consensus_edge": 0.044,
+          "consensus_ev": 0.0602,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "BTTS YES",
+          "pb_probability": 0.5331,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.5331,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 1.95,
+          "implied_probability": 0.5128,
+          "pb_edge": 0.0203,
+          "oddalerts_edge": null,
+          "consensus_edge": 0.0203,
+          "consensus_ev": 0.0395,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        }
+      ],
+      "best_consensus_market": null,
+      "model_disagreement": false,
+      "oddalerts_rank_adjustment": 0.0,
+      "rank_score": 11.229,
+      "actionable_candidate": true,
+      "live_enrichment": "odds+prediction",
+      "independent_stats": null,
+      "pb_metrics_source": "pb_raw",
+      "data_status": "complete"
+    }
+  ],
+  "pb_goal_metrics_coverage_count": 3,
+  "pb_goal_metrics_relevant_count": 3,
   "data_status": "complete",
   "data_warning": null,
   "render_cache": {
     "state": "refreshed",
-    "generated_at_dublin": "2026-12-10T04:38:17.999139+00:00",
+    "generated_at_dublin": "2026-12-10T20:13:33.127855+00:00",
     "refresh_error": null
   },
   "public_feed": {

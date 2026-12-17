@@ -1,15 +1,15 @@
 {
   "ok": true,
   "source": "API-Football live + PronosticiBomba Supabase + OddAlerts public pages",
-  "generated_at_dublin": "2026-12-07T02:48:47.932634+00:00",
-  "match_date": "2026-12-07",
+  "generated_at_dublin": "2026-12-17T21:24:26.131333+00:00",
+  "match_date": "2026-12-17",
   "selection_window": "fixed_next_hour_00_45",
-  "target_block_start_dublin": "2026-12-07T03:00:00+00:00",
-  "target_block_end_dublin": "2026-12-07T03:45:00+00:00",
+  "target_block_start_dublin": "2026-12-17T22:00:00+00:00",
+  "target_block_end_dublin": "2026-12-17T22:45:00+00:00",
   "target_block_matches": 0,
   "block_verified": true,
-  "fixtures_today_total": 116,
-  "fixtures_target_date_total": 116,
+  "fixtures_today_total": 117,
+  "fixtures_target_date_total": 117,
   "fixtures_in_next_75m": 0,
   "relevant_fixtures_in_next_75m": 0,
   "fixtures_in_target_block": 0,
@@ -21,20 +21,16 @@
   "analysis_hard_cap": 1000,
   "technical_coverage_count": 0,
   "pb_state_status": {
-    "match_date": "2026-12-07",
+    "match_date": "2026-12-17",
     "raw": {
-      "ok": false,
-      "rows": 0,
-      "errors": [
-        "offset=0 attempt=1 HTTPError: 500 Server Error: Internal Server Error for url: https://oiudaxsyvhjpjjhglejd.supabase.co/rest/v1/raw?run_date=eq.2026-12-07&select=data&order=data-%3E%3Efixtur",
-        "offset=0 attempt=2 HTTPError: 500 Server Error: Internal Server Error for url: https://oiudaxsyvhjpjjhglejd.supabase.co/rest/v1/raw?run_date=eq.2026-12-07&select=data&order=data-%3E%3Efixtur",
-        "offset=0 attempt=3 HTTPError: 500 Server Error: Internal Server Error for url: https://oiudaxsyvhjpjjhglejd.supabase.co/rest/v1/raw?run_date=eq.2026-12-07&select=data&order=data-%3E%3Efixtur",
-        "offset=0 attempt=4 HTTPError: 500 Server Error: Internal Server Error for url: https://oiudaxsyvhjpjjhglejd.supabase.co/rest/v1/raw?run_date=eq.2026-12-07&select=data&order=data-%3E%3Efixtur"
-      ]
+      "ok": true,
+      "rows": 91,
+      "retries": 0,
+      "errors": []
     },
     "picks": {
       "ok": true,
-      "rows": 0,
+      "rows": 5,
       "retries": 0,
       "errors": []
     }
@@ -83,14 +79,14 @@
   "max_return_limit": 1000,
   "live_enrichment_strategy": "prediction_for_no_pb_then_odds_for_pb_then_complementary_calls_plus_oddalerts_parallel",
   "live_api_minute_limit_seen": 450,
-  "live_api_minute_remaining_before_enrichment": 447,
+  "live_api_minute_remaining_before_enrichment": 449,
   "live_api_safety_reserve": 20,
-  "live_api_budget": 427,
+  "live_api_budget": 429,
   "live_odds_requested": 0,
   "live_predictions_requested": 0,
   "pb_state_metrics_available": 0,
   "fallback_used": false,
-  "request_ms": 56213,
+  "request_ms": 778,
   "api_usage_this_request": {
     "calls": 1,
     "by_endpoint": {
@@ -101,9 +97,9 @@
   },
   "api_rate_limit": {
     "daily_limit": 75000,
-    "daily_remaining": 73551,
+    "daily_remaining": 72070,
     "minute_limit": 450,
-    "minute_remaining": 447
+    "minute_remaining": 449
   },
   "partial_api_errors": [],
   "ranked_matches": [],
@@ -114,15 +110,15 @@
   "data_warning": null,
   "render_cache": {
     "state": "refreshed",
-    "generated_at_dublin": "2026-12-07T02:48:47.932634+00:00",
+    "generated_at_dublin": "2026-12-17T21:24:26.131333+00:00",
     "refresh_error": null
   },
   "public_feed": {
     "repository": "chinoknot/pronosticibombapp",
     "refreshed_by": "pb40-public-feed-1000-block-fresh",
     "source_url": "Render /pb40?max=1000&force=1",
-    "target_block_start_dublin": "2026-12-07T03:00:00+00:00",
-    "target_block_end_dublin": "2026-12-07T03:45:00+00:00",
+    "target_block_start_dublin": "2026-12-17T22:00:00+00:00",
+    "target_block_end_dublin": "2026-12-17T22:45:00+00:00",
     "target_block_matches": 0,
     "relevant_fixtures_in_target_block": 0,
     "block_verified": true,

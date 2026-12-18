@@ -1,16 +1,16 @@
 {
   "ok": true,
   "source": "API-Football live + PronosticiBomba Supabase + OddAlerts public pages",
-  "generated_at_dublin": "2026-12-18T02:37:05.382802+00:00",
+  "generated_at_dublin": "2026-12-18T08:45:00.620172+00:00",
   "match_date": "2026-12-18",
   "selection_window": "fixed_next_hour_00_45",
   "fixtures_today_total": 221,
-  "fixtures_in_next_75m": 0,
-  "relevant_fixtures_in_next_75m": 0,
-  "fixtures_analyzed_before_ranking": 0,
+  "fixtures_in_next_75m": 3,
+  "relevant_fixtures_in_next_75m": 2,
+  "fixtures_analyzed_before_ranking": 1,
   "analysis_truncated": false,
-  "actionable_candidates_found": 0,
-  "matches_returned": 0,
+  "actionable_candidates_found": 1,
+  "matches_returned": 1,
   "max_is_return_limit_only": true,
   "partial_api_errors": [],
   "public_feed": {
@@ -19,7 +19,121 @@
     "source_url": "Render /pb40?max=30",
     "canonical": false
   },
-  "top_actionable": [],
+  "top_actionable": [
+    {
+      "fixture_id": "1601181",
+      "kickoff_dublin": "2026-12-18T09:30:00+00:00",
+      "minutes_to_kickoff": 45.0,
+      "timing_priority": "fixed_target_block",
+      "league": "Super League",
+      "country": "Malaysia",
+      "home": "Johor Darul Takzim FC",
+      "away": "Sabah FA",
+      "bookmaker": "Bet365",
+      "live_odds": {
+        "bookmaker": "Bet365",
+        "odd_home": 1.03,
+        "odd_draw": 17.0,
+        "odd_away": 34.0,
+        "odd_ou_1_5_over": 1.04,
+        "odd_ou_2_5_over": 1.14,
+        "odd_ou_2_5_under": 5.0,
+        "odd_ou_3_5_over": 1.46,
+        "odd_ou_3_5_under": 2.4,
+        "odd_btts_yes": 3.4,
+        "odd_btts_no": 1.3,
+        "odd_ht_home_team_o05": null,
+        "odd_ht_away_team_o05": null
+      },
+      "best_value_market": {
+        "market": "BTTS YES",
+        "probability": 0.5689,
+        "odd": 3.4,
+        "implied_probability": 0.2941,
+        "edge": 0.2748
+      },
+      "value_markets": [
+        {
+          "market": "BTTS YES",
+          "probability": 0.5689,
+          "odd": 3.4,
+          "implied_probability": 0.2941,
+          "edge": 0.2748
+        }
+      ],
+      "pb_metrics": {
+        "lambda_home": 2.0933,
+        "lambda_away": 1.0467,
+        "lambda_total": 3.14,
+        "p_over_1_5": 0.8208,
+        "p_over_2_5": 0.6074,
+        "p_over_3_5": 0.3841,
+        "p_btts_yes": 0.5689
+      },
+      "pb_raw_available": true,
+      "pb_picks": [],
+      "rank_score": 30.72,
+      "actionable_candidate": true,
+      "selection_reason": "Positive model edge >= 2%"
+    }
+  ],
   "technical_fallbacks": [],
-  "all_ranked": []
+  "all_ranked": [
+    {
+      "fixture_id": "1601181",
+      "kickoff_dublin": "2026-12-18T09:30:00+00:00",
+      "minutes_to_kickoff": 45.0,
+      "timing_priority": "fixed_target_block",
+      "league": "Super League",
+      "country": "Malaysia",
+      "home": "Johor Darul Takzim FC",
+      "away": "Sabah FA",
+      "bookmaker": "Bet365",
+      "live_odds": {
+        "bookmaker": "Bet365",
+        "odd_home": 1.03,
+        "odd_draw": 17.0,
+        "odd_away": 34.0,
+        "odd_ou_1_5_over": 1.04,
+        "odd_ou_2_5_over": 1.14,
+        "odd_ou_2_5_under": 5.0,
+        "odd_ou_3_5_over": 1.46,
+        "odd_ou_3_5_under": 2.4,
+        "odd_btts_yes": 3.4,
+        "odd_btts_no": 1.3,
+        "odd_ht_home_team_o05": null,
+        "odd_ht_away_team_o05": null
+      },
+      "best_value_market": {
+        "market": "BTTS YES",
+        "probability": 0.5689,
+        "odd": 3.4,
+        "implied_probability": 0.2941,
+        "edge": 0.2748
+      },
+      "value_markets": [
+        {
+          "market": "BTTS YES",
+          "probability": 0.5689,
+          "odd": 3.4,
+          "implied_probability": 0.2941,
+          "edge": 0.2748
+        }
+      ],
+      "pb_metrics": {
+        "lambda_home": 2.0933,
+        "lambda_away": 1.0467,
+        "lambda_total": 3.14,
+        "p_over_1_5": 0.8208,
+        "p_over_2_5": 0.6074,
+        "p_over_3_5": 0.3841,
+        "p_btts_yes": 0.5689
+      },
+      "pb_raw_available": true,
+      "pb_picks": [],
+      "rank_score": 30.72,
+      "actionable_candidate": true,
+      "selection_reason": "Positive model edge >= 2%"
+    }
+  ]
 }

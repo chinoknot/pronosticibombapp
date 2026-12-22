@@ -1,36 +1,36 @@
 {
   "ok": true,
   "source": "API-Football live + PronosticiBomba Supabase + OddAlerts public pages",
-  "generated_at_dublin": "2026-12-21T23:44:56.065031+00:00",
+  "generated_at_dublin": "2026-12-22T04:20:42.217802+00:00",
   "match_date": "2026-12-22",
   "selection_window": "fixed_next_hour_00_45",
-  "target_block_start_dublin": "2026-12-22T00:00:00+00:00",
-  "target_block_end_dublin": "2026-12-22T00:45:00+00:00",
-  "target_block_matches": 1,
+  "target_block_start_dublin": "2026-12-22T05:00:00+00:00",
+  "target_block_end_dublin": "2026-12-22T05:45:00+00:00",
+  "target_block_matches": 0,
   "block_verified": true,
-  "fixtures_today_total": 98,
+  "fixtures_today_total": 86,
   "fixtures_target_date_total": 86,
-  "fixtures_in_next_75m": 1,
-  "relevant_fixtures_in_next_75m": 1,
-  "fixtures_in_target_block": 1,
-  "relevant_fixtures_in_target_block": 1,
+  "fixtures_in_next_75m": 0,
+  "relevant_fixtures_in_next_75m": 0,
+  "fixtures_in_target_block": 0,
+  "relevant_fixtures_in_target_block": 0,
   "excluded_in_target_block": 0,
   "excluded_breakdown": {},
-  "fixtures_analyzed_before_ranking": 1,
+  "fixtures_analyzed_before_ranking": 0,
   "analysis_truncated": false,
   "analysis_hard_cap": 1000,
-  "technical_coverage_count": 1,
+  "technical_coverage_count": 0,
   "pb_state_status": {
     "match_date": "2026-12-22",
     "raw": {
       "ok": true,
-      "rows": 0,
+      "rows": 64,
       "retries": 0,
       "errors": []
     },
     "picks": {
       "ok": true,
-      "rows": 0,
+      "rows": 5,
       "retries": 0,
       "errors": []
     }
@@ -74,189 +74,43 @@
     "failure_policy": "OddAlerts failure never invalidates PB40; fall back to PB + API-Football"
   },
   "actionable_candidates_found": 0,
-  "matches_returned": 1,
+  "matches_returned": 0,
   "max_is_return_limit_only": true,
   "max_return_limit": 30,
   "live_enrichment_strategy": "prediction_for_no_pb_then_odds_for_pb_then_complementary_calls_plus_oddalerts_parallel",
   "live_api_minute_limit_seen": 450,
-  "live_api_minute_remaining_before_enrichment": 448,
+  "live_api_minute_remaining_before_enrichment": 449,
   "live_api_safety_reserve": 20,
-  "live_api_budget": 428,
-  "live_odds_requested": 1,
-  "live_predictions_requested": 1,
+  "live_api_budget": 429,
+  "live_odds_requested": 0,
+  "live_predictions_requested": 0,
   "pb_state_metrics_available": 0,
   "fallback_used": false,
-  "request_ms": 630,
+  "request_ms": 731,
   "api_usage_this_request": {
-    "calls": 4,
+    "calls": 1,
     "by_endpoint": {
-      "/fixtures": 2,
-      "/odds": 1,
-      "/predictions": 1
+      "/fixtures": 1
     },
     "prediction_cache_hits": 0,
     "odds_cache_hits": 0
   },
   "api_rate_limit": {
     "daily_limit": 75000,
-    "daily_remaining": 64302,
+    "daily_remaining": 74223,
     "minute_limit": 450,
-    "minute_remaining": 446
+    "minute_remaining": 449
   },
   "partial_api_errors": [],
-  "ranked_matches": [
-    {
-      "fixture_id": "1647152",
-      "kickoff_dublin": "2026-12-22T00:30:00+00:00",
-      "minutes_to_kickoff": 45.1,
-      "timing_priority": "fixed_target_block",
-      "league": "Division di Honor",
-      "country": "Aruba",
-      "round": "Regular Season - 9",
-      "home": "Estrella",
-      "away": "RCA",
-      "venue": "",
-      "referee": "",
-      "exclusion_reason": "",
-      "api_prediction": {
-        "pred_winner_name": "RCA",
-        "pred_winner_comment": null,
-        "win_or_draw": false,
-        "under_over": "+1.5",
-        "advice": "Combo Winner : RCA and +1.5 goals",
-        "goals_home": "-2.5",
-        "goals_away": "-4.5",
-        "prob_home": "0%",
-        "prob_draw": "50%",
-        "prob_away": "50%"
-      },
-      "live_odds": {
-        "bookmaker": "",
-        "odd_home": null,
-        "odd_draw": null,
-        "odd_away": null,
-        "odd_ou_1_5_over": null,
-        "odd_ou_2_5_over": null,
-        "odd_ou_2_5_under": null,
-        "odd_ou_3_5_over": null,
-        "odd_ou_3_5_under": null,
-        "odd_btts_yes": null,
-        "odd_btts_no": null,
-        "odd_ht_home_team_o05": null,
-        "odd_ht_away_team_o05": null
-      },
-      "pb_metrics": {},
-      "pb_picks": [],
-      "pb_raw_available": false,
-      "value_markets": [],
-      "best_value_market": null,
-      "oddalerts": {
-        "enabled": true,
-        "ai": {
-          "matched": false,
-          "match_confidence": 0.0
-        },
-        "public_value_bet": {
-          "matched": false,
-          "match_confidence": 0.0
-        },
-        "corner_trend": {
-          "matched": false,
-          "match_confidence": 0.0
-        }
-      },
-      "consensus_markets": [],
-      "best_consensus_market": null,
-      "model_disagreement": false,
-      "oddalerts_rank_adjustment": 0.0,
-      "rank_score": -3.5,
-      "actionable_candidate": false,
-      "live_enrichment": "odds+prediction",
-      "independent_stats": null,
-      "pb_metrics_source": "none",
-      "data_status": "partial"
-    }
-  ],
-  "matches": [
-    {
-      "fixture_id": "1647152",
-      "kickoff_dublin": "2026-12-22T00:30:00+00:00",
-      "minutes_to_kickoff": 45.1,
-      "timing_priority": "fixed_target_block",
-      "league": "Division di Honor",
-      "country": "Aruba",
-      "round": "Regular Season - 9",
-      "home": "Estrella",
-      "away": "RCA",
-      "venue": "",
-      "referee": "",
-      "exclusion_reason": "",
-      "api_prediction": {
-        "pred_winner_name": "RCA",
-        "pred_winner_comment": null,
-        "win_or_draw": false,
-        "under_over": "+1.5",
-        "advice": "Combo Winner : RCA and +1.5 goals",
-        "goals_home": "-2.5",
-        "goals_away": "-4.5",
-        "prob_home": "0%",
-        "prob_draw": "50%",
-        "prob_away": "50%"
-      },
-      "live_odds": {
-        "bookmaker": "",
-        "odd_home": null,
-        "odd_draw": null,
-        "odd_away": null,
-        "odd_ou_1_5_over": null,
-        "odd_ou_2_5_over": null,
-        "odd_ou_2_5_under": null,
-        "odd_ou_3_5_over": null,
-        "odd_ou_3_5_under": null,
-        "odd_btts_yes": null,
-        "odd_btts_no": null,
-        "odd_ht_home_team_o05": null,
-        "odd_ht_away_team_o05": null
-      },
-      "pb_metrics": {},
-      "pb_picks": [],
-      "pb_raw_available": false,
-      "value_markets": [],
-      "best_value_market": null,
-      "oddalerts": {
-        "enabled": true,
-        "ai": {
-          "matched": false,
-          "match_confidence": 0.0
-        },
-        "public_value_bet": {
-          "matched": false,
-          "match_confidence": 0.0
-        },
-        "corner_trend": {
-          "matched": false,
-          "match_confidence": 0.0
-        }
-      },
-      "consensus_markets": [],
-      "best_consensus_market": null,
-      "model_disagreement": false,
-      "oddalerts_rank_adjustment": 0.0,
-      "rank_score": -3.5,
-      "actionable_candidate": false,
-      "live_enrichment": "odds+prediction",
-      "independent_stats": null,
-      "pb_metrics_source": "none",
-      "data_status": "partial"
-    }
-  ],
+  "ranked_matches": [],
+  "matches": [],
   "pb_goal_metrics_coverage_count": 0,
-  "pb_goal_metrics_relevant_count": 1,
-  "data_status": "partial",
-  "data_warning": "PB goal metrics unavailable for some relevant fixtures; uncovered fixtures are not actionable.",
+  "pb_goal_metrics_relevant_count": 0,
+  "data_status": "complete",
+  "data_warning": null,
   "render_cache": {
     "state": "refreshed",
-    "generated_at_dublin": "2026-12-21T23:44:56.065031+00:00",
+    "generated_at_dublin": "2026-12-22T04:20:42.217802+00:00",
     "refresh_error": null
   },
   "public_feed": {

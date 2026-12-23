@@ -1,7 +1,7 @@
 {
   "ok": true,
   "source": "API-Football live + PronosticiBomba Supabase + OddAlerts public pages",
-  "generated_at_dublin": "2026-12-23T10:37:27.762060+00:00",
+  "generated_at_dublin": "2026-12-23T10:46:16.091291+00:00",
   "match_date": "2026-12-23",
   "selection_window": "fixed_next_hour_00_45",
   "target_block_start_dublin": "2026-12-23T11:00:00+00:00",
@@ -10,8 +10,8 @@
   "block_verified": true,
   "fixtures_today_total": 122,
   "fixtures_target_date_total": 122,
-  "fixtures_in_next_75m": 11,
-  "relevant_fixtures_in_next_75m": 9,
+  "fixtures_in_next_75m": 15,
+  "relevant_fixtures_in_next_75m": 13,
   "fixtures_in_target_block": 10,
   "relevant_fixtures_in_target_block": 9,
   "excluded_in_target_block": 1,
@@ -88,29 +88,28 @@
   "live_predictions_requested": 9,
   "pb_state_metrics_available": 7,
   "fallback_used": false,
-  "request_ms": 1095,
+  "request_ms": 895,
   "api_usage_this_request": {
-    "calls": 19,
+    "calls": 10,
     "by_endpoint": {
       "/fixtures": 1,
-      "/odds": 9,
-      "/predictions": 9
+      "/odds": 9
     },
-    "prediction_cache_hits": 0,
+    "prediction_cache_hits": 9,
     "odds_cache_hits": 0
   },
   "api_rate_limit": {
     "daily_limit": 75000,
-    "daily_remaining": 74311,
+    "daily_remaining": 74298,
     "minute_limit": 450,
-    "minute_remaining": 434
+    "minute_remaining": 440
   },
   "partial_api_errors": [],
   "ranked_matches": [
     {
       "fixture_id": "1651179",
       "kickoff_dublin": "2026-12-23T11:30:00+00:00",
-      "minutes_to_kickoff": 52.5,
+      "minutes_to_kickoff": 43.7,
       "timing_priority": "fixed_target_block",
       "league": "Azadegan League",
       "country": "Iran",
@@ -282,7 +281,7 @@
     {
       "fixture_id": "1651181",
       "kickoff_dublin": "2026-12-23T11:45:00+00:00",
-      "minutes_to_kickoff": 67.5,
+      "minutes_to_kickoff": 58.7,
       "timing_priority": "fixed_target_block",
       "league": "Azadegan League",
       "country": "Iran",
@@ -305,17 +304,17 @@
         "prob_away": "10%"
       },
       "live_odds": {
-        "bookmaker": "1xBet",
-        "odd_home": 2.01,
+        "bookmaker": "Marathonbet",
+        "odd_home": 1.96,
         "odd_draw": 2.66,
-        "odd_away": 4.22,
+        "odd_away": 4.25,
         "odd_ou_1_5_over": 1.83,
-        "odd_ou_2_5_over": 3.91,
-        "odd_ou_2_5_under": 1.19,
-        "odd_ou_3_5_over": null,
-        "odd_ou_3_5_under": null,
-        "odd_btts_yes": 2.98,
-        "odd_btts_no": 1.32,
+        "odd_ou_2_5_over": 3.5,
+        "odd_ou_2_5_under": 1.22,
+        "odd_ou_3_5_over": 7.5,
+        "odd_ou_3_5_under": 1.03,
+        "odd_btts_yes": 2.83,
+        "odd_btts_no": 1.34,
         "odd_ht_home_team_o05": null,
         "odd_ht_away_team_o05": null
       },
@@ -334,24 +333,31 @@
         {
           "market": "Over 2.5",
           "probability": 0.3568,
-          "odd": 3.91,
-          "implied_probability": 0.2558,
-          "edge": 0.101
+          "odd": 3.5,
+          "implied_probability": 0.2857,
+          "edge": 0.0711
         },
         {
           "market": "BTTS YES",
           "probability": 0.4175,
-          "odd": 2.98,
-          "implied_probability": 0.3356,
-          "edge": 0.0819
+          "odd": 2.83,
+          "implied_probability": 0.3534,
+          "edge": 0.0641
+        },
+        {
+          "market": "Over 3.5",
+          "probability": 0.1659,
+          "odd": 7.5,
+          "implied_probability": 0.1333,
+          "edge": 0.0326
         }
       ],
       "best_value_market": {
         "market": "Over 2.5",
         "probability": 0.3568,
-        "odd": 3.91,
-        "implied_probability": 0.2558,
-        "edge": 0.101
+        "odd": 3.5,
+        "implied_probability": 0.2857,
+        "edge": 0.0711
       },
       "oddalerts": {
         "enabled": true,
@@ -370,38 +376,6 @@
       },
       "consensus_markets": [
         {
-          "market": "Over 2.5",
-          "pb_probability": 0.3568,
-          "oddalerts_probability": null,
-          "consensus_probability": 0.3568,
-          "model_gap": null,
-          "agreement": "single_source",
-          "odd": 3.91,
-          "implied_probability": 0.2558,
-          "pb_edge": 0.101,
-          "oddalerts_edge": null,
-          "consensus_edge": 0.101,
-          "consensus_ev": 0.3951,
-          "tag": "NO_CONFIRMED_VALUE",
-          "recommended": false
-        },
-        {
-          "market": "BTTS YES",
-          "pb_probability": 0.4175,
-          "oddalerts_probability": null,
-          "consensus_probability": 0.4175,
-          "model_gap": null,
-          "agreement": "single_source",
-          "odd": 2.98,
-          "implied_probability": 0.3356,
-          "pb_edge": 0.0819,
-          "oddalerts_edge": null,
-          "consensus_edge": 0.0819,
-          "consensus_ev": 0.2441,
-          "tag": "NO_CONFIRMED_VALUE",
-          "recommended": false
-        },
-        {
           "market": "Over 1.5",
           "pb_probability": 0.6265,
           "oddalerts_probability": null,
@@ -418,18 +392,50 @@
           "recommended": false
         },
         {
+          "market": "Over 2.5",
+          "pb_probability": 0.3568,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.3568,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 3.5,
+          "implied_probability": 0.2857,
+          "pb_edge": 0.0711,
+          "oddalerts_edge": null,
+          "consensus_edge": 0.0711,
+          "consensus_ev": 0.2488,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "BTTS YES",
+          "pb_probability": 0.4175,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.4175,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 2.83,
+          "implied_probability": 0.3534,
+          "pb_edge": 0.0641,
+          "oddalerts_edge": null,
+          "consensus_edge": 0.0641,
+          "consensus_ev": 0.1815,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
           "market": "Over 3.5",
           "pb_probability": 0.1659,
           "oddalerts_probability": null,
           "consensus_probability": 0.1659,
           "model_gap": null,
           "agreement": "single_source",
-          "odd": null,
-          "implied_probability": null,
-          "pb_edge": null,
+          "odd": 7.5,
+          "implied_probability": 0.1333,
+          "pb_edge": 0.0326,
           "oddalerts_edge": null,
-          "consensus_edge": null,
-          "consensus_ev": null,
+          "consensus_edge": 0.0326,
+          "consensus_ev": 0.2442,
           "tag": "NO_CONFIRMED_VALUE",
           "recommended": false
         }
@@ -437,7 +443,7 @@
       "best_consensus_market": null,
       "model_disagreement": false,
       "oddalerts_rank_adjustment": 0.0,
-      "rank_score": 11.6,
+      "rank_score": 9.61,
       "actionable_candidate": true,
       "live_enrichment": "odds+prediction",
       "independent_stats": null,
@@ -447,7 +453,7 @@
     {
       "fixture_id": "1649622",
       "kickoff_dublin": "2026-12-23T11:45:00+00:00",
-      "minutes_to_kickoff": 67.5,
+      "minutes_to_kickoff": 58.7,
       "timing_priority": "fixed_target_block",
       "league": "Persian Gulf Pro League",
       "country": "Iran",
@@ -584,7 +590,7 @@
       "best_consensus_market": null,
       "model_disagreement": false,
       "oddalerts_rank_adjustment": 0.0,
-      "rank_score": 8.03,
+      "rank_score": 9.03,
       "actionable_candidate": true,
       "live_enrichment": "odds+prediction",
       "independent_stats": null,
@@ -594,7 +600,7 @@
     {
       "fixture_id": "1651180",
       "kickoff_dublin": "2026-12-23T11:30:00+00:00",
-      "minutes_to_kickoff": 52.5,
+      "minutes_to_kickoff": 43.7,
       "timing_priority": "fixed_target_block",
       "league": "Azadegan League",
       "country": "Iran",
@@ -766,7 +772,7 @@
     {
       "fixture_id": "1649620",
       "kickoff_dublin": "2026-12-23T11:30:00+00:00",
-      "minutes_to_kickoff": 52.5,
+      "minutes_to_kickoff": 43.7,
       "timing_priority": "fixed_target_block",
       "league": "Persian Gulf Pro League",
       "country": "Iran",
@@ -938,7 +944,7 @@
     {
       "fixture_id": "1598119",
       "kickoff_dublin": "2026-12-23T11:00:00+00:00",
-      "minutes_to_kickoff": 22.5,
+      "minutes_to_kickoff": 13.7,
       "timing_priority": "fixed_target_block",
       "league": "Thai League 1",
       "country": "Thailand",
@@ -1082,7 +1088,7 @@
     {
       "fixture_id": "1598120",
       "kickoff_dublin": "2026-12-23T11:30:00+00:00",
-      "minutes_to_kickoff": 52.5,
+      "minutes_to_kickoff": 43.7,
       "timing_priority": "fixed_target_block",
       "league": "Thai League 1",
       "country": "Thailand",
@@ -1226,7 +1232,7 @@
     {
       "fixture_id": "1649623",
       "kickoff_dublin": "2026-12-23T11:30:00+00:00",
-      "minutes_to_kickoff": 52.5,
+      "minutes_to_kickoff": 43.7,
       "timing_priority": "fixed_target_block",
       "league": "Persian Gulf Pro League",
       "country": "Iran",
@@ -1371,7 +1377,7 @@
     {
       "fixture_id": "1649624",
       "kickoff_dublin": "2026-12-23T11:30:00+00:00",
-      "minutes_to_kickoff": 52.5,
+      "minutes_to_kickoff": 43.7,
       "timing_priority": "fixed_target_block",
       "league": "Persian Gulf Pro League",
       "country": "Iran",
@@ -1518,7 +1524,7 @@
     {
       "fixture_id": "1598119",
       "kickoff_dublin": "2026-12-23T11:00:00+00:00",
-      "minutes_to_kickoff": 22.5,
+      "minutes_to_kickoff": 13.7,
       "timing_priority": "fixed_target_block",
       "league": "Thai League 1",
       "country": "Thailand",
@@ -1662,7 +1668,7 @@
     {
       "fixture_id": "1629467",
       "kickoff_dublin": "2026-12-23T11:00:00+00:00",
-      "minutes_to_kickoff": 22.5,
+      "minutes_to_kickoff": 13.7,
       "timing_priority": "fixed_target_block",
       "league": "U19 league",
       "country": "Turkey",
@@ -1702,7 +1708,7 @@
     {
       "fixture_id": "1598120",
       "kickoff_dublin": "2026-12-23T11:30:00+00:00",
-      "minutes_to_kickoff": 52.5,
+      "minutes_to_kickoff": 43.7,
       "timing_priority": "fixed_target_block",
       "league": "Thai League 1",
       "country": "Thailand",
@@ -1846,7 +1852,7 @@
     {
       "fixture_id": "1649620",
       "kickoff_dublin": "2026-12-23T11:30:00+00:00",
-      "minutes_to_kickoff": 52.5,
+      "minutes_to_kickoff": 43.7,
       "timing_priority": "fixed_target_block",
       "league": "Persian Gulf Pro League",
       "country": "Iran",
@@ -2018,7 +2024,7 @@
     {
       "fixture_id": "1649623",
       "kickoff_dublin": "2026-12-23T11:30:00+00:00",
-      "minutes_to_kickoff": 52.5,
+      "minutes_to_kickoff": 43.7,
       "timing_priority": "fixed_target_block",
       "league": "Persian Gulf Pro League",
       "country": "Iran",
@@ -2163,7 +2169,7 @@
     {
       "fixture_id": "1649624",
       "kickoff_dublin": "2026-12-23T11:30:00+00:00",
-      "minutes_to_kickoff": 52.5,
+      "minutes_to_kickoff": 43.7,
       "timing_priority": "fixed_target_block",
       "league": "Persian Gulf Pro League",
       "country": "Iran",
@@ -2308,7 +2314,7 @@
     {
       "fixture_id": "1651179",
       "kickoff_dublin": "2026-12-23T11:30:00+00:00",
-      "minutes_to_kickoff": 52.5,
+      "minutes_to_kickoff": 43.7,
       "timing_priority": "fixed_target_block",
       "league": "Azadegan League",
       "country": "Iran",
@@ -2480,7 +2486,7 @@
     {
       "fixture_id": "1651180",
       "kickoff_dublin": "2026-12-23T11:30:00+00:00",
-      "minutes_to_kickoff": 52.5,
+      "minutes_to_kickoff": 43.7,
       "timing_priority": "fixed_target_block",
       "league": "Azadegan League",
       "country": "Iran",
@@ -2652,7 +2658,7 @@
     {
       "fixture_id": "1649622",
       "kickoff_dublin": "2026-12-23T11:45:00+00:00",
-      "minutes_to_kickoff": 67.5,
+      "minutes_to_kickoff": 58.7,
       "timing_priority": "fixed_target_block",
       "league": "Persian Gulf Pro League",
       "country": "Iran",
@@ -2789,7 +2795,7 @@
       "best_consensus_market": null,
       "model_disagreement": false,
       "oddalerts_rank_adjustment": 0.0,
-      "rank_score": 8.03,
+      "rank_score": 9.03,
       "actionable_candidate": true,
       "live_enrichment": "odds+prediction",
       "independent_stats": null,
@@ -2799,7 +2805,7 @@
     {
       "fixture_id": "1651181",
       "kickoff_dublin": "2026-12-23T11:45:00+00:00",
-      "minutes_to_kickoff": 67.5,
+      "minutes_to_kickoff": 58.7,
       "timing_priority": "fixed_target_block",
       "league": "Azadegan League",
       "country": "Iran",
@@ -2822,17 +2828,17 @@
         "prob_away": "10%"
       },
       "live_odds": {
-        "bookmaker": "1xBet",
-        "odd_home": 2.01,
+        "bookmaker": "Marathonbet",
+        "odd_home": 1.96,
         "odd_draw": 2.66,
-        "odd_away": 4.22,
+        "odd_away": 4.25,
         "odd_ou_1_5_over": 1.83,
-        "odd_ou_2_5_over": 3.91,
-        "odd_ou_2_5_under": 1.19,
-        "odd_ou_3_5_over": null,
-        "odd_ou_3_5_under": null,
-        "odd_btts_yes": 2.98,
-        "odd_btts_no": 1.32,
+        "odd_ou_2_5_over": 3.5,
+        "odd_ou_2_5_under": 1.22,
+        "odd_ou_3_5_over": 7.5,
+        "odd_ou_3_5_under": 1.03,
+        "odd_btts_yes": 2.83,
+        "odd_btts_no": 1.34,
         "odd_ht_home_team_o05": null,
         "odd_ht_away_team_o05": null
       },
@@ -2851,24 +2857,31 @@
         {
           "market": "Over 2.5",
           "probability": 0.3568,
-          "odd": 3.91,
-          "implied_probability": 0.2558,
-          "edge": 0.101
+          "odd": 3.5,
+          "implied_probability": 0.2857,
+          "edge": 0.0711
         },
         {
           "market": "BTTS YES",
           "probability": 0.4175,
-          "odd": 2.98,
-          "implied_probability": 0.3356,
-          "edge": 0.0819
+          "odd": 2.83,
+          "implied_probability": 0.3534,
+          "edge": 0.0641
+        },
+        {
+          "market": "Over 3.5",
+          "probability": 0.1659,
+          "odd": 7.5,
+          "implied_probability": 0.1333,
+          "edge": 0.0326
         }
       ],
       "best_value_market": {
         "market": "Over 2.5",
         "probability": 0.3568,
-        "odd": 3.91,
-        "implied_probability": 0.2558,
-        "edge": 0.101
+        "odd": 3.5,
+        "implied_probability": 0.2857,
+        "edge": 0.0711
       },
       "oddalerts": {
         "enabled": true,
@@ -2887,38 +2900,6 @@
       },
       "consensus_markets": [
         {
-          "market": "Over 2.5",
-          "pb_probability": 0.3568,
-          "oddalerts_probability": null,
-          "consensus_probability": 0.3568,
-          "model_gap": null,
-          "agreement": "single_source",
-          "odd": 3.91,
-          "implied_probability": 0.2558,
-          "pb_edge": 0.101,
-          "oddalerts_edge": null,
-          "consensus_edge": 0.101,
-          "consensus_ev": 0.3951,
-          "tag": "NO_CONFIRMED_VALUE",
-          "recommended": false
-        },
-        {
-          "market": "BTTS YES",
-          "pb_probability": 0.4175,
-          "oddalerts_probability": null,
-          "consensus_probability": 0.4175,
-          "model_gap": null,
-          "agreement": "single_source",
-          "odd": 2.98,
-          "implied_probability": 0.3356,
-          "pb_edge": 0.0819,
-          "oddalerts_edge": null,
-          "consensus_edge": 0.0819,
-          "consensus_ev": 0.2441,
-          "tag": "NO_CONFIRMED_VALUE",
-          "recommended": false
-        },
-        {
           "market": "Over 1.5",
           "pb_probability": 0.6265,
           "oddalerts_probability": null,
@@ -2935,18 +2916,50 @@
           "recommended": false
         },
         {
+          "market": "Over 2.5",
+          "pb_probability": 0.3568,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.3568,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 3.5,
+          "implied_probability": 0.2857,
+          "pb_edge": 0.0711,
+          "oddalerts_edge": null,
+          "consensus_edge": 0.0711,
+          "consensus_ev": 0.2488,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "BTTS YES",
+          "pb_probability": 0.4175,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.4175,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 2.83,
+          "implied_probability": 0.3534,
+          "pb_edge": 0.0641,
+          "oddalerts_edge": null,
+          "consensus_edge": 0.0641,
+          "consensus_ev": 0.1815,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
           "market": "Over 3.5",
           "pb_probability": 0.1659,
           "oddalerts_probability": null,
           "consensus_probability": 0.1659,
           "model_gap": null,
           "agreement": "single_source",
-          "odd": null,
-          "implied_probability": null,
-          "pb_edge": null,
+          "odd": 7.5,
+          "implied_probability": 0.1333,
+          "pb_edge": 0.0326,
           "oddalerts_edge": null,
-          "consensus_edge": null,
-          "consensus_ev": null,
+          "consensus_edge": 0.0326,
+          "consensus_ev": 0.2442,
           "tag": "NO_CONFIRMED_VALUE",
           "recommended": false
         }
@@ -2954,7 +2967,7 @@
       "best_consensus_market": null,
       "model_disagreement": false,
       "oddalerts_rank_adjustment": 0.0,
-      "rank_score": 11.6,
+      "rank_score": 9.61,
       "actionable_candidate": true,
       "live_enrichment": "odds+prediction",
       "independent_stats": null,
@@ -2968,7 +2981,7 @@
   "data_warning": null,
   "render_cache": {
     "state": "refreshed",
-    "generated_at_dublin": "2026-12-23T10:37:27.762060+00:00",
+    "generated_at_dublin": "2026-12-23T10:46:16.091291+00:00",
     "refresh_error": null
   },
   "public_feed": {

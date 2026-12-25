@@ -1,7 +1,7 @@
 {
   "ok": true,
   "source": "API-Football live + PronosticiBomba Supabase + OddAlerts public pages",
-  "generated_at_dublin": "2026-12-25T15:00:05.844888+00:00",
+  "generated_at_dublin": "2026-12-25T15:05:07.893345+00:00",
   "match_date": "2026-12-25",
   "selection_window": "fixed_next_hour_00_45",
   "target_block_start_dublin": "2026-12-25T16:00:00+00:00",
@@ -10,8 +10,8 @@
   "block_verified": true,
   "fixtures_today_total": 85,
   "fixtures_target_date_total": 85,
-  "fixtures_in_next_75m": 5,
-  "relevant_fixtures_in_next_75m": 3,
+  "fixtures_in_next_75m": 6,
+  "relevant_fixtures_in_next_75m": 4,
   "fixtures_in_target_block": 3,
   "relevant_fixtures_in_target_block": 1,
   "excluded_in_target_block": 2,
@@ -54,19 +54,19 @@
     "ai": {
       "ok": false,
       "status_code": null,
-      "cache_hit": true,
+      "cache_hit": false,
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.oddalerts.com/ai-football-predictions"
     },
     "value": {
       "ok": false,
       "status_code": null,
-      "cache_hit": true,
+      "cache_hit": false,
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.oddalerts.com/value-bets"
     },
     "corner_trend": {
       "ok": false,
       "status_code": null,
-      "cache_hit": true,
+      "cache_hit": false,
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.oddalerts.com/trends/over-8-corners"
     }
   },
@@ -88,29 +88,28 @@
   "live_predictions_requested": 1,
   "pb_state_metrics_available": 1,
   "fallback_used": false,
-  "request_ms": 475,
+  "request_ms": 622,
   "api_usage_this_request": {
-    "calls": 3,
+    "calls": 2,
     "by_endpoint": {
       "/fixtures": 1,
-      "/odds": 1,
-      "/predictions": 1
+      "/odds": 1
     },
-    "prediction_cache_hits": 0,
+    "prediction_cache_hits": 1,
     "odds_cache_hits": 0
   },
   "api_rate_limit": {
     "daily_limit": 75000,
-    "daily_remaining": 73622,
+    "daily_remaining": 73620,
     "minute_limit": 450,
-    "minute_remaining": 447
+    "minute_remaining": 448
   },
   "partial_api_errors": [],
   "ranked_matches": [
     {
       "fixture_id": "1634520",
       "kickoff_dublin": "2026-12-25T16:20:00+00:00",
-      "minutes_to_kickoff": 79.9,
+      "minutes_to_kickoff": 74.9,
       "timing_priority": "fixed_target_block",
       "league": "Division 2",
       "country": "Saudi-Arabia",
@@ -256,7 +255,7 @@
     {
       "fixture_id": "1649331",
       "kickoff_dublin": "2026-12-25T16:00:00+00:00",
-      "minutes_to_kickoff": 59.9,
+      "minutes_to_kickoff": 54.9,
       "timing_priority": "fixed_target_block",
       "league": "Premier League",
       "country": "Libya",
@@ -296,7 +295,7 @@
     {
       "fixture_id": "1657502",
       "kickoff_dublin": "2026-12-25T16:00:00+00:00",
-      "minutes_to_kickoff": 59.9,
+      "minutes_to_kickoff": 54.9,
       "timing_priority": "fixed_target_block",
       "league": "Botola Pro",
       "country": "Morocco",
@@ -336,7 +335,7 @@
     {
       "fixture_id": "1634520",
       "kickoff_dublin": "2026-12-25T16:20:00+00:00",
-      "minutes_to_kickoff": 79.9,
+      "minutes_to_kickoff": 74.9,
       "timing_priority": "fixed_target_block",
       "league": "Division 2",
       "country": "Saudi-Arabia",
@@ -484,7 +483,7 @@
   "data_warning": null,
   "render_cache": {
     "state": "refreshed",
-    "generated_at_dublin": "2026-12-25T15:00:05.844888+00:00",
+    "generated_at_dublin": "2026-12-25T15:05:07.893345+00:00",
     "refresh_error": null
   },
   "public_feed": {

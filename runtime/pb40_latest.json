@@ -1,7 +1,7 @@
 {
   "ok": true,
   "source": "API-Football live + PronosticiBomba Supabase + OddAlerts public pages",
-  "generated_at_dublin": "2026-12-26T07:33:33.711761+00:00",
+  "generated_at_dublin": "2026-12-26T07:47:15.617853+00:00",
   "match_date": "2026-12-26",
   "selection_window": "fixed_next_hour_00_45",
   "target_block_start_dublin": "2026-12-26T08:00:00+00:00",
@@ -86,29 +86,28 @@
   "live_predictions_requested": 7,
   "pb_state_metrics_available": 7,
   "fallback_used": false,
-  "request_ms": 1371,
+  "request_ms": 1164,
   "api_usage_this_request": {
-    "calls": 15,
+    "calls": 8,
     "by_endpoint": {
       "/fixtures": 1,
-      "/odds": 7,
-      "/predictions": 7
+      "/odds": 7
     },
-    "prediction_cache_hits": 0,
+    "prediction_cache_hits": 7,
     "odds_cache_hits": 0
   },
   "api_rate_limit": {
     "daily_limit": 75000,
-    "daily_remaining": 73220,
+    "daily_remaining": 73201,
     "minute_limit": 450,
-    "minute_remaining": 448
+    "minute_remaining": 443
   },
   "partial_api_errors": [],
   "ranked_matches": [
     {
       "fixture_id": "1640154",
       "kickoff_dublin": "2026-12-26T08:30:00+00:00",
-      "minutes_to_kickoff": 56.4,
+      "minutes_to_kickoff": 42.7,
       "timing_priority": "fixed_target_block",
       "league": "Premier League",
       "country": "Bangladesh",
@@ -280,7 +279,7 @@
     {
       "fixture_id": "1640151",
       "kickoff_dublin": "2026-12-26T08:30:00+00:00",
-      "minutes_to_kickoff": 56.4,
+      "minutes_to_kickoff": 42.7,
       "timing_priority": "fixed_target_block",
       "league": "Premier League",
       "country": "Bangladesh",
@@ -450,9 +449,142 @@
       "data_status": "complete"
     },
     {
+      "fixture_id": "1593726",
+      "kickoff_dublin": "2026-12-26T08:40:00+00:00",
+      "minutes_to_kickoff": 52.7,
+      "timing_priority": "fixed_target_block",
+      "league": "A-League",
+      "country": "Australia",
+      "round": "Regular Season - 10",
+      "home": "Western Sydney Wanderers",
+      "away": "Newcastle Jets",
+      "venue": "CommBank Stadium",
+      "referee": "Alireza Faghani",
+      "exclusion_reason": "",
+      "api_prediction": {},
+      "live_odds": {
+        "bookmaker": "Bet365",
+        "odd_home": 1.75,
+        "odd_draw": 4.33,
+        "odd_away": 3.8,
+        "odd_ou_1_5_over": 1.08,
+        "odd_ou_2_5_over": 1.33,
+        "odd_ou_2_5_under": 3.25,
+        "odd_ou_3_5_over": 1.8,
+        "odd_ou_3_5_under": 1.95,
+        "odd_btts_yes": 1.36,
+        "odd_btts_no": 3.0,
+        "odd_ht_home_team_o05": null,
+        "odd_ht_away_team_o05": null
+      },
+      "pb_metrics": {
+        "lambda_home": 1.945,
+        "lambda_away": 1.61,
+        "lambda_total": 3.555,
+        "p_over_1_5": 0.8698,
+        "p_over_2_5": 0.6892,
+        "p_over_3_5": 0.4752,
+        "p_btts_yes": 0.6857
+      },
+      "pb_picks": [],
+      "pb_raw_available": true,
+      "value_markets": [],
+      "best_value_market": null,
+      "oddalerts": {
+        "enabled": true,
+        "ai": {
+          "matched": false,
+          "match_confidence": 0.0
+        },
+        "public_value_bet": {
+          "matched": false,
+          "match_confidence": 0.0
+        },
+        "corner_trend": {
+          "matched": false,
+          "match_confidence": 0.0
+        }
+      },
+      "consensus_markets": [
+        {
+          "market": "BTTS YES",
+          "pb_probability": 0.6857,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.6857,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 1.36,
+          "implied_probability": 0.7353,
+          "pb_edge": -0.0496,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.0496,
+          "consensus_ev": -0.0674,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "Over 1.5",
+          "pb_probability": 0.8698,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.8698,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 1.08,
+          "implied_probability": 0.9259,
+          "pb_edge": -0.0561,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.0561,
+          "consensus_ev": -0.0606,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "Over 2.5",
+          "pb_probability": 0.6892,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.6892,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 1.33,
+          "implied_probability": 0.7519,
+          "pb_edge": -0.0627,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.0627,
+          "consensus_ev": -0.0834,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        },
+        {
+          "market": "Over 3.5",
+          "pb_probability": 0.4752,
+          "oddalerts_probability": null,
+          "consensus_probability": 0.4752,
+          "model_gap": null,
+          "agreement": "single_source",
+          "odd": 1.8,
+          "implied_probability": 0.5556,
+          "pb_edge": -0.0804,
+          "oddalerts_edge": null,
+          "consensus_edge": -0.0804,
+          "consensus_ev": -0.1446,
+          "tag": "NO_CONFIRMED_VALUE",
+          "recommended": false
+        }
+      ],
+      "best_consensus_market": null,
+      "model_disagreement": false,
+      "oddalerts_rank_adjustment": 0.0,
+      "rank_score": 3.155,
+      "actionable_candidate": false,
+      "live_enrichment": "odds+prediction",
+      "independent_stats": null,
+      "pb_metrics_source": "pb_raw",
+      "data_status": "complete"
+    },
+    {
       "fixture_id": "1622898",
       "kickoff_dublin": "2026-12-26T08:30:00+00:00",
-      "minutes_to_kickoff": 56.4,
+      "minutes_to_kickoff": 42.7,
       "timing_priority": "fixed_target_block",
       "league": "Liga 1",
       "country": "Indonesia",
@@ -596,7 +728,7 @@
     {
       "fixture_id": "1622899",
       "kickoff_dublin": "2026-12-26T08:30:00+00:00",
-      "minutes_to_kickoff": 56.4,
+      "minutes_to_kickoff": 42.7,
       "timing_priority": "fixed_target_block",
       "league": "Liga 1",
       "country": "Indonesia",
@@ -729,7 +861,7 @@
     {
       "fixture_id": "1610688",
       "kickoff_dublin": "2026-12-26T08:30:00+00:00",
-      "minutes_to_kickoff": 56.4,
+      "minutes_to_kickoff": 42.7,
       "timing_priority": "fixed_target_block",
       "league": "C-League",
       "country": "Cambodia",
@@ -860,142 +992,9 @@
       "data_status": "complete"
     },
     {
-      "fixture_id": "1593726",
-      "kickoff_dublin": "2026-12-26T08:40:00+00:00",
-      "minutes_to_kickoff": 66.4,
-      "timing_priority": "fixed_target_block",
-      "league": "A-League",
-      "country": "Australia",
-      "round": "Regular Season - 10",
-      "home": "Western Sydney Wanderers",
-      "away": "Newcastle Jets",
-      "venue": "CommBank Stadium",
-      "referee": "Alireza Faghani",
-      "exclusion_reason": "",
-      "api_prediction": {},
-      "live_odds": {
-        "bookmaker": "Bet365",
-        "odd_home": 1.75,
-        "odd_draw": 4.33,
-        "odd_away": 3.8,
-        "odd_ou_1_5_over": 1.08,
-        "odd_ou_2_5_over": 1.33,
-        "odd_ou_2_5_under": 3.25,
-        "odd_ou_3_5_over": 1.8,
-        "odd_ou_3_5_under": 1.95,
-        "odd_btts_yes": 1.36,
-        "odd_btts_no": 3.0,
-        "odd_ht_home_team_o05": null,
-        "odd_ht_away_team_o05": null
-      },
-      "pb_metrics": {
-        "lambda_home": 1.945,
-        "lambda_away": 1.61,
-        "lambda_total": 3.555,
-        "p_over_1_5": 0.8698,
-        "p_over_2_5": 0.6892,
-        "p_over_3_5": 0.4752,
-        "p_btts_yes": 0.6857
-      },
-      "pb_picks": [],
-      "pb_raw_available": true,
-      "value_markets": [],
-      "best_value_market": null,
-      "oddalerts": {
-        "enabled": true,
-        "ai": {
-          "matched": false,
-          "match_confidence": 0.0
-        },
-        "public_value_bet": {
-          "matched": false,
-          "match_confidence": 0.0
-        },
-        "corner_trend": {
-          "matched": false,
-          "match_confidence": 0.0
-        }
-      },
-      "consensus_markets": [
-        {
-          "market": "BTTS YES",
-          "pb_probability": 0.6857,
-          "oddalerts_probability": null,
-          "consensus_probability": 0.6857,
-          "model_gap": null,
-          "agreement": "single_source",
-          "odd": 1.36,
-          "implied_probability": 0.7353,
-          "pb_edge": -0.0496,
-          "oddalerts_edge": null,
-          "consensus_edge": -0.0496,
-          "consensus_ev": -0.0674,
-          "tag": "NO_CONFIRMED_VALUE",
-          "recommended": false
-        },
-        {
-          "market": "Over 1.5",
-          "pb_probability": 0.8698,
-          "oddalerts_probability": null,
-          "consensus_probability": 0.8698,
-          "model_gap": null,
-          "agreement": "single_source",
-          "odd": 1.08,
-          "implied_probability": 0.9259,
-          "pb_edge": -0.0561,
-          "oddalerts_edge": null,
-          "consensus_edge": -0.0561,
-          "consensus_ev": -0.0606,
-          "tag": "NO_CONFIRMED_VALUE",
-          "recommended": false
-        },
-        {
-          "market": "Over 2.5",
-          "pb_probability": 0.6892,
-          "oddalerts_probability": null,
-          "consensus_probability": 0.6892,
-          "model_gap": null,
-          "agreement": "single_source",
-          "odd": 1.33,
-          "implied_probability": 0.7519,
-          "pb_edge": -0.0627,
-          "oddalerts_edge": null,
-          "consensus_edge": -0.0627,
-          "consensus_ev": -0.0834,
-          "tag": "NO_CONFIRMED_VALUE",
-          "recommended": false
-        },
-        {
-          "market": "Over 3.5",
-          "pb_probability": 0.4752,
-          "oddalerts_probability": null,
-          "consensus_probability": 0.4752,
-          "model_gap": null,
-          "agreement": "single_source",
-          "odd": 1.8,
-          "implied_probability": 0.5556,
-          "pb_edge": -0.0804,
-          "oddalerts_edge": null,
-          "consensus_edge": -0.0804,
-          "consensus_ev": -0.1446,
-          "tag": "NO_CONFIRMED_VALUE",
-          "recommended": false
-        }
-      ],
-      "best_consensus_market": null,
-      "model_disagreement": false,
-      "oddalerts_rank_adjustment": 0.0,
-      "rank_score": 2.155,
-      "actionable_candidate": false,
-      "live_enrichment": "odds+prediction",
-      "independent_stats": null,
-      "pb_metrics_source": "pb_raw",
-      "data_status": "complete"
-    },
-    {
       "fixture_id": "1640152",
       "kickoff_dublin": "2026-12-26T08:30:00+00:00",
-      "minutes_to_kickoff": 56.4,
+      "minutes_to_kickoff": 42.7,
       "timing_priority": "fixed_target_block",
       "league": "Premier League",
       "country": "Bangladesh",
@@ -1141,7 +1140,7 @@
     {
       "fixture_id": "1610688",
       "kickoff_dublin": "2026-12-26T08:30:00+00:00",
-      "minutes_to_kickoff": 56.4,
+      "minutes_to_kickoff": 42.7,
       "timing_priority": "fixed_target_block",
       "league": "C-League",
       "country": "Cambodia",
@@ -1274,7 +1273,7 @@
     {
       "fixture_id": "1622898",
       "kickoff_dublin": "2026-12-26T08:30:00+00:00",
-      "minutes_to_kickoff": 56.4,
+      "minutes_to_kickoff": 42.7,
       "timing_priority": "fixed_target_block",
       "league": "Liga 1",
       "country": "Indonesia",
@@ -1418,7 +1417,7 @@
     {
       "fixture_id": "1622899",
       "kickoff_dublin": "2026-12-26T08:30:00+00:00",
-      "minutes_to_kickoff": 56.4,
+      "minutes_to_kickoff": 42.7,
       "timing_priority": "fixed_target_block",
       "league": "Liga 1",
       "country": "Indonesia",
@@ -1551,7 +1550,7 @@
     {
       "fixture_id": "1640151",
       "kickoff_dublin": "2026-12-26T08:30:00+00:00",
-      "minutes_to_kickoff": 56.4,
+      "minutes_to_kickoff": 42.7,
       "timing_priority": "fixed_target_block",
       "league": "Premier League",
       "country": "Bangladesh",
@@ -1723,7 +1722,7 @@
     {
       "fixture_id": "1640152",
       "kickoff_dublin": "2026-12-26T08:30:00+00:00",
-      "minutes_to_kickoff": 56.4,
+      "minutes_to_kickoff": 42.7,
       "timing_priority": "fixed_target_block",
       "league": "Premier League",
       "country": "Bangladesh",
@@ -1867,7 +1866,7 @@
     {
       "fixture_id": "1640154",
       "kickoff_dublin": "2026-12-26T08:30:00+00:00",
-      "minutes_to_kickoff": 56.4,
+      "minutes_to_kickoff": 42.7,
       "timing_priority": "fixed_target_block",
       "league": "Premier League",
       "country": "Bangladesh",
@@ -2039,7 +2038,7 @@
     {
       "fixture_id": "1593726",
       "kickoff_dublin": "2026-12-26T08:40:00+00:00",
-      "minutes_to_kickoff": 66.4,
+      "minutes_to_kickoff": 52.7,
       "timing_priority": "fixed_target_block",
       "league": "A-League",
       "country": "Australia",
@@ -2162,7 +2161,7 @@
       "best_consensus_market": null,
       "model_disagreement": false,
       "oddalerts_rank_adjustment": 0.0,
-      "rank_score": 2.155,
+      "rank_score": 3.155,
       "actionable_candidate": false,
       "live_enrichment": "odds+prediction",
       "independent_stats": null,
@@ -2176,7 +2175,7 @@
   "data_warning": null,
   "render_cache": {
     "state": "refreshed",
-    "generated_at_dublin": "2026-12-26T07:33:33.711761+00:00",
+    "generated_at_dublin": "2026-12-26T07:47:15.617853+00:00",
     "refresh_error": null
   },
   "public_feed": {

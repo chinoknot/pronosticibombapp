@@ -1,16 +1,16 @@
 {
   "ok": true,
   "source": "API-Football live + PronosticiBomba Supabase + OddAlerts public pages",
-  "generated_at_dublin": "2026-12-26T22:28:37.183823+00:00",
-  "match_date": "2026-12-26",
+  "generated_at_dublin": "2026-12-27T01:49:30.896886+00:00",
+  "match_date": "2026-12-27",
   "selection_window": "fixed_next_hour_00_45",
-  "fixtures_today_total": 311,
-  "fixtures_in_next_75m": 0,
-  "relevant_fixtures_in_next_75m": 0,
-  "fixtures_analyzed_before_ranking": 0,
+  "fixtures_today_total": 134,
+  "fixtures_in_next_75m": 1,
+  "relevant_fixtures_in_next_75m": 1,
+  "fixtures_analyzed_before_ranking": 1,
   "analysis_truncated": false,
-  "actionable_candidates_found": 0,
-  "matches_returned": 0,
+  "actionable_candidates_found": 1,
+  "matches_returned": 1,
   "max_is_return_limit_only": true,
   "partial_api_errors": [],
   "public_feed": {
@@ -19,7 +19,149 @@
     "source_url": "Render /pb40?max=30",
     "canonical": false
   },
-  "top_actionable": [],
+  "top_actionable": [
+    {
+      "fixture_id": "1657471",
+      "kickoff_dublin": "2026-12-27T02:00:00+00:00",
+      "minutes_to_kickoff": 10.5,
+      "timing_priority": "fixed_target_block",
+      "league": "Primera División",
+      "country": "Costa-Rica",
+      "home": "CS Cartagines",
+      "away": "LD Alajuelense",
+      "bookmaker": "Bet365",
+      "live_odds": {
+        "bookmaker": "Bet365",
+        "odd_home": 2.1,
+        "odd_draw": 3.2,
+        "odd_away": 3.2,
+        "odd_ou_1_5_over": 1.44,
+        "odd_ou_2_5_over": 2.35,
+        "odd_ou_2_5_under": 1.57,
+        "odd_ou_3_5_over": 4.5,
+        "odd_ou_3_5_under": 1.18,
+        "odd_btts_yes": 2.1,
+        "odd_btts_no": 1.67,
+        "odd_ht_home_team_o05": null,
+        "odd_ht_away_team_o05": null
+      },
+      "best_value_market": {
+        "market": "Over 2.5",
+        "probability": 0.521,
+        "odd": 2.35,
+        "implied_probability": 0.4255,
+        "edge": 0.0955
+      },
+      "value_markets": [
+        {
+          "market": "Over 2.5",
+          "probability": 0.521,
+          "odd": 2.35,
+          "implied_probability": 0.4255,
+          "edge": 0.0955
+        },
+        {
+          "market": "Over 3.5",
+          "probability": 0.2992,
+          "odd": 4.5,
+          "implied_probability": 0.2222,
+          "edge": 0.077
+        },
+        {
+          "market": "BTTS YES",
+          "probability": 0.544,
+          "odd": 2.1,
+          "implied_probability": 0.4762,
+          "edge": 0.0678
+        }
+      ],
+      "pb_metrics": {
+        "lambda_home": 1.6329,
+        "lambda_away": 1.1271,
+        "lambda_total": 2.76,
+        "p_over_1_5": 0.762,
+        "p_over_2_5": 0.521,
+        "p_over_3_5": 0.2992,
+        "p_btts_yes": 0.544
+      },
+      "pb_raw_available": true,
+      "pb_picks": [],
+      "rank_score": 14.41,
+      "actionable_candidate": true,
+      "selection_reason": "Positive model edge >= 2%"
+    }
+  ],
   "technical_fallbacks": [],
-  "all_ranked": []
+  "all_ranked": [
+    {
+      "fixture_id": "1657471",
+      "kickoff_dublin": "2026-12-27T02:00:00+00:00",
+      "minutes_to_kickoff": 10.5,
+      "timing_priority": "fixed_target_block",
+      "league": "Primera División",
+      "country": "Costa-Rica",
+      "home": "CS Cartagines",
+      "away": "LD Alajuelense",
+      "bookmaker": "Bet365",
+      "live_odds": {
+        "bookmaker": "Bet365",
+        "odd_home": 2.1,
+        "odd_draw": 3.2,
+        "odd_away": 3.2,
+        "odd_ou_1_5_over": 1.44,
+        "odd_ou_2_5_over": 2.35,
+        "odd_ou_2_5_under": 1.57,
+        "odd_ou_3_5_over": 4.5,
+        "odd_ou_3_5_under": 1.18,
+        "odd_btts_yes": 2.1,
+        "odd_btts_no": 1.67,
+        "odd_ht_home_team_o05": null,
+        "odd_ht_away_team_o05": null
+      },
+      "best_value_market": {
+        "market": "Over 2.5",
+        "probability": 0.521,
+        "odd": 2.35,
+        "implied_probability": 0.4255,
+        "edge": 0.0955
+      },
+      "value_markets": [
+        {
+          "market": "Over 2.5",
+          "probability": 0.521,
+          "odd": 2.35,
+          "implied_probability": 0.4255,
+          "edge": 0.0955
+        },
+        {
+          "market": "Over 3.5",
+          "probability": 0.2992,
+          "odd": 4.5,
+          "implied_probability": 0.2222,
+          "edge": 0.077
+        },
+        {
+          "market": "BTTS YES",
+          "probability": 0.544,
+          "odd": 2.1,
+          "implied_probability": 0.4762,
+          "edge": 0.0678
+        }
+      ],
+      "pb_metrics": {
+        "lambda_home": 1.6329,
+        "lambda_away": 1.1271,
+        "lambda_total": 2.76,
+        "p_over_1_5": 0.762,
+        "p_over_2_5": 0.521,
+        "p_over_3_5": 0.2992,
+        "p_btts_yes": 0.544
+      },
+      "pb_raw_available": true,
+      "pb_picks": [],
+      "rank_score": 14.41,
+      "actionable_candidate": true,
+      "selection_reason": "Positive model edge >= 2%"
+    }
+  ]
 }

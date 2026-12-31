@@ -1,95 +1,125 @@
 {
   "ok": true,
   "source": "API-Football live + PronosticiBomba Supabase + OddAlerts public pages",
-  "generated_at_dublin": "2026-12-31T07:09:58.953059+00:00",
+  "generated_at_dublin": "2026-12-31T11:23:18.104356+00:00",
   "match_date": "2026-12-31",
   "selection_window": "fixed_next_hour_00_45",
-  "target_block_start_dublin": "2026-12-31T08:00:00+00:00",
-  "target_block_end_dublin": "2026-12-31T08:45:00+00:00",
-  "target_block_matches": 1,
+  "target_block_start_dublin": "2026-12-31T12:00:00+00:00",
+  "target_block_end_dublin": "2026-12-31T12:45:00+00:00",
+  "target_block_matches": 8,
   "block_verified": true,
-  "fixtures_today_total": 51,
-  "fixtures_target_date_total": 51,
-  "fixtures_in_next_75m": 1,
-  "relevant_fixtures_in_next_75m": 1,
-  "fixtures_in_target_block": 1,
-  "relevant_fixtures_in_target_block": 1,
-  "excluded_in_target_block": 0,
-  "excluded_breakdown": {},
-  "fixtures_analyzed_before_ranking": 1,
+  "fixtures_today_total": 54,
+  "fixtures_target_date_total": 54,
+  "fixtures_in_next_75m": 6,
+  "relevant_fixtures_in_next_75m": 4,
+  "fixtures_in_target_block": 8,
+  "relevant_fixtures_in_target_block": 6,
+  "excluded_in_target_block": 2,
+  "excluded_breakdown": {
+    "friendly": 1,
+    "africa": 1
+  },
+  "fixtures_analyzed_before_ranking": 6,
   "analysis_truncated": false,
   "analysis_hard_cap": 1000,
-  "technical_coverage_count": 1,
-  "odds_coverage_count": 1,
-  "actionable_candidates_found": 0,
-  "matches_returned": 1,
+  "technical_coverage_count": 6,
+  "odds_coverage_count": 6,
+  "actionable_candidates_found": 6,
+  "matches_returned": 8,
   "max_is_return_limit_only": true,
   "max_return_limit": 1000,
   "partial_api_errors": [],
   "api_rate_limit": {
     "daily_limit": 75000,
-    "daily_remaining": 74478,
+    "daily_remaining": 74370,
     "minute_limit": 450,
-    "minute_remaining": 448
+    "minute_remaining": 439
   },
   "public_feed": {
     "repository": "chinoknot/pronosticibombapp",
     "refreshed_by": "pb40-public-feed-1000-block-fresh",
     "source_url": "Render /pb40?max=1000&force=1",
-    "target_block_start_dublin": "2026-12-31T08:00:00+00:00",
-    "target_block_end_dublin": "2026-12-31T08:45:00+00:00",
-    "target_block_matches": 1,
-    "relevant_fixtures_in_target_block": 1,
+    "target_block_start_dublin": "2026-12-31T12:00:00+00:00",
+    "target_block_end_dublin": "2026-12-31T12:45:00+00:00",
+    "target_block_matches": 8,
+    "relevant_fixtures_in_target_block": 6,
     "block_verified": true,
     "fallback_used": false,
     "freshness_limit_seconds": 480,
     "complete_block_required": true
   },
-  "top_actionable": [],
-  "technical_fallbacks": [
+  "top_actionable": [
     {
-      "fixture_id": "1593732",
-      "kickoff_dublin": "2026-12-31T08:00:00+00:00",
-      "minutes_to_kickoff": 50.0,
+      "fixture_id": "1649651",
+      "kickoff_dublin": "2026-12-31T12:00:00+00:00",
+      "minutes_to_kickoff": 36.7,
       "timing_priority": "fixed_target_block",
-      "league": "A-League",
-      "country": "Australia",
-      "home": "Central Coast Mariners",
-      "away": "Melbourne City",
+      "league": "League",
+      "country": "Jordan",
+      "home": "Doqarah",
+      "away": "Al Ramtha",
       "bookmaker": "Bet365",
       "live_odds": {
         "bookmaker": "Bet365",
         "odd_home": 5.25,
-        "odd_draw": 4.0,
-        "odd_away": 1.62,
-        "odd_ou_1_5_over": 1.17,
-        "odd_ou_2_5_over": 1.57,
-        "odd_ou_2_5_under": 2.25,
-        "odd_ou_3_5_over": 2.25,
-        "odd_ou_3_5_under": 1.57,
-        "odd_btts_yes": 1.57,
-        "odd_btts_no": 2.25,
+        "odd_draw": 3.5,
+        "odd_away": 1.57,
+        "odd_ou_1_5_over": 1.3,
+        "odd_ou_2_5_over": 2.05,
+        "odd_ou_2_5_under": 1.75,
+        "odd_ou_3_5_over": 3.5,
+        "odd_ou_3_5_under": 1.28,
+        "odd_btts_yes": 1.91,
+        "odd_btts_no": 1.8,
         "odd_ht_home_team_o05": null,
         "odd_ht_away_team_o05": null
       },
-      "best_value_market": null,
-      "value_markets": [],
+      "best_value_market": {
+        "market": "BTTS YES",
+        "probability": 0.5701,
+        "odd": 1.91,
+        "implied_probability": 0.5236,
+        "edge": 0.0465
+      },
+      "value_markets": [
+        {
+          "market": "BTTS YES",
+          "probability": 0.5701,
+          "odd": 1.91,
+          "implied_probability": 0.5236,
+          "edge": 0.0465
+        },
+        {
+          "market": "Over 2.5",
+          "probability": 0.5339,
+          "odd": 2.05,
+          "implied_probability": 0.4878,
+          "edge": 0.0461
+        },
+        {
+          "market": "Over 3.5",
+          "probability": 0.3112,
+          "odd": 3.5,
+          "implied_probability": 0.2857,
+          "edge": 0.0255
+        }
+      ],
       "pb_metrics": {
-        "lambda_home": 1.42,
-        "lambda_away": 1.235,
-        "lambda_total": 2.655,
-        "p_over_1_5": 0.7431,
-        "p_over_2_5": 0.4953,
-        "p_over_3_5": 0.276,
-        "p_btts_yes": 0.5378
+        "lambda_home": 1.386,
+        "lambda_away": 1.428,
+        "lambda_total": 2.814,
+        "p_over_1_5": 0.7713,
+        "p_over_2_5": 0.5339,
+        "p_over_3_5": 0.3112,
+        "p_btts_yes": 0.5701
       },
       "api_prediction": {
-        "pred_winner_name": "Melbourne City",
+        "pred_winner_name": "Al Ramtha",
         "pred_winner_comment": "Win or draw",
         "win_or_draw": true,
         "under_over": null,
-        "advice": "Double chance : draw or Melbourne City",
-        "goals_home": "-1.5",
+        "advice": "Double chance : draw or Al Ramtha",
+        "goals_home": "-2.5",
         "goals_away": "-2.5",
         "prob_home": "10%",
         "prob_draw": "45%",
@@ -97,58 +127,549 @@
       },
       "pb_raw_available": true,
       "pb_picks": [],
-      "rank_score": 2.755,
-      "actionable_candidate": false,
-      "selection_reason": "No positive value market",
+      "rank_score": 7.564,
+      "actionable_candidate": true,
+      "selection_reason": "Positive model edge >= 2%",
+      "exclusion_reason": "",
+      "live_enrichment": "odds+prediction"
+    },
+    {
+      "fixture_id": "1576052",
+      "kickoff_dublin": "2026-12-31T12:30:00+00:00",
+      "minutes_to_kickoff": 66.7,
+      "timing_priority": "fixed_target_block",
+      "league": "Premier League",
+      "country": "Wales",
+      "home": "Cardiff MET",
+      "away": "Barry Town",
+      "bookmaker": "Bet365",
+      "live_odds": {
+        "bookmaker": "Bet365",
+        "odd_home": 1.85,
+        "odd_draw": 3.5,
+        "odd_away": 3.5,
+        "odd_ou_1_5_over": 1.2,
+        "odd_ou_2_5_over": 1.7,
+        "odd_ou_2_5_under": 2.1,
+        "odd_ou_3_5_over": 2.62,
+        "odd_ou_3_5_under": 1.44,
+        "odd_btts_yes": 1.67,
+        "odd_btts_no": 2.1,
+        "odd_ht_home_team_o05": null,
+        "odd_ht_away_team_o05": null
+      },
+      "best_value_market": {
+        "market": "Over 2.5",
+        "probability": 0.7126,
+        "odd": 1.7,
+        "implied_probability": 0.5882,
+        "edge": 0.1244
+      },
+      "value_markets": [
+        {
+          "market": "Over 2.5",
+          "probability": 0.7126,
+          "odd": 1.7,
+          "implied_probability": 0.5882,
+          "edge": 0.1244
+        },
+        {
+          "market": "Over 3.5",
+          "probability": 0.5035,
+          "odd": 2.62,
+          "implied_probability": 0.3817,
+          "edge": 0.1218
+        },
+        {
+          "market": "BTTS YES",
+          "probability": 0.7087,
+          "odd": 1.67,
+          "implied_probability": 0.5988,
+          "edge": 0.1099
+        }
+      ],
+      "pb_metrics": {
+        "lambda_home": 1.8471,
+        "lambda_away": 1.8414,
+        "lambda_total": 3.6886,
+        "p_over_1_5": 0.8827,
+        "p_over_2_5": 0.7126,
+        "p_over_3_5": 0.5035,
+        "p_btts_yes": 0.7087
+      },
+      "api_prediction": {
+        "pred_winner_name": "Cardiff MET",
+        "pred_winner_comment": "Win or draw",
+        "win_or_draw": true,
+        "under_over": null,
+        "advice": "Double chance : Cardiff MET or draw",
+        "goals_home": "-3.5",
+        "goals_away": "-2.5",
+        "prob_home": "35%",
+        "prob_draw": "35%",
+        "prob_away": "30%"
+      },
+      "pb_raw_available": true,
+      "pb_picks": [
+        {
+          "category": "OVER25 PATTERNS",
+          "model": "GOALS_MARKET_BLEND_O25",
+          "pick": "Over 2.5 goals",
+          "odd": 1.7,
+          "score": -0.01
+        }
+      ],
+      "rank_score": 29.229,
+      "actionable_candidate": true,
+      "selection_reason": "PB editorial pick",
+      "exclusion_reason": "",
+      "live_enrichment": "odds+prediction"
+    },
+    {
+      "fixture_id": "1576054",
+      "kickoff_dublin": "2026-12-31T12:30:00+00:00",
+      "minutes_to_kickoff": 66.7,
+      "timing_priority": "fixed_target_block",
+      "league": "Premier League",
+      "country": "Wales",
+      "home": "Airbus UK",
+      "away": "GAP Connah S Quay FC",
+      "bookmaker": "Bet365",
+      "live_odds": {
+        "bookmaker": "Bet365",
+        "odd_home": 4.0,
+        "odd_draw": 3.6,
+        "odd_away": 1.7,
+        "odd_ou_1_5_over": 1.22,
+        "odd_ou_2_5_over": 1.75,
+        "odd_ou_2_5_under": 2.05,
+        "odd_ou_3_5_over": 2.75,
+        "odd_ou_3_5_under": 1.4,
+        "odd_btts_yes": 1.73,
+        "odd_btts_no": 2.0,
+        "odd_ht_home_team_o05": null,
+        "odd_ht_away_team_o05": null
+      },
+      "best_value_market": {
+        "market": "BTTS YES",
+        "probability": 0.6402,
+        "odd": 1.73,
+        "implied_probability": 0.578,
+        "edge": 0.0622
+      },
+      "value_markets": [
+        {
+          "market": "BTTS YES",
+          "probability": 0.6402,
+          "odd": 1.73,
+          "implied_probability": 0.578,
+          "edge": 0.0622
+        },
+        {
+          "market": "Over 2.5",
+          "probability": 0.6251,
+          "odd": 1.75,
+          "implied_probability": 0.5714,
+          "edge": 0.0537
+        },
+        {
+          "market": "Over 3.5",
+          "probability": 0.4029,
+          "odd": 2.75,
+          "implied_probability": 0.3636,
+          "edge": 0.0393
+        }
+      ],
+      "pb_metrics": {
+        "lambda_home": 1.6686,
+        "lambda_away": 1.5557,
+        "lambda_total": 3.2243,
+        "p_over_1_5": 0.8319,
+        "p_over_2_5": 0.6251,
+        "p_over_3_5": 0.4029,
+        "p_btts_yes": 0.6402
+      },
+      "api_prediction": {
+        "pred_winner_name": "GAP Connah S Quay FC",
+        "pred_winner_comment": "Win or draw",
+        "win_or_draw": true,
+        "under_over": null,
+        "advice": "Double chance : draw or GAP Connah S Quay FC",
+        "goals_home": "-2.5",
+        "goals_away": "-2.5",
+        "prob_home": "10%",
+        "prob_draw": "45%",
+        "prob_away": "45%"
+      },
+      "pb_raw_available": true,
+      "pb_picks": [],
+      "rank_score": 8.544,
+      "actionable_candidate": true,
+      "selection_reason": "Positive model edge >= 2%",
+      "exclusion_reason": "",
+      "live_enrichment": "odds+prediction"
+    },
+    {
+      "fixture_id": "1576059",
+      "kickoff_dublin": "2026-12-31T12:30:00+00:00",
+      "minutes_to_kickoff": 66.7,
+      "timing_priority": "fixed_target_block",
+      "league": "Premier League",
+      "country": "Wales",
+      "home": "The New Saints",
+      "away": "Holywell",
+      "bookmaker": "Bet365",
+      "live_odds": {
+        "bookmaker": "Bet365",
+        "odd_home": 1.01,
+        "odd_draw": 29.0,
+        "odd_away": 41.0,
+        "odd_ou_1_5_over": 1.02,
+        "odd_ou_2_5_over": 1.1,
+        "odd_ou_2_5_under": 6.5,
+        "odd_ou_3_5_over": 1.25,
+        "odd_ou_3_5_under": 3.75,
+        "odd_btts_yes": 4.0,
+        "odd_btts_no": 1.22,
+        "odd_ht_home_team_o05": null,
+        "odd_ht_away_team_o05": null
+      },
+      "best_value_market": {
+        "market": "BTTS YES",
+        "probability": 0.5234,
+        "odd": 4.0,
+        "implied_probability": 0.25,
+        "edge": 0.2734
+      },
+      "value_markets": [
+        {
+          "market": "BTTS YES",
+          "probability": 0.5234,
+          "odd": 4.0,
+          "implied_probability": 0.25,
+          "edge": 0.2734
+        }
+      ],
+      "pb_metrics": {
+        "lambda_home": 2.9186,
+        "lambda_away": 0.8057,
+        "lambda_total": 3.7243,
+        "p_over_1_5": 0.886,
+        "p_over_2_5": 0.7187,
+        "p_over_3_5": 0.5109,
+        "p_btts_yes": 0.5234
+      },
+      "api_prediction": {
+        "pred_winner_name": "The New Saints",
+        "pred_winner_comment": null,
+        "win_or_draw": false,
+        "under_over": "+1.5",
+        "advice": "Combo Winner : The New Saints and +1.5 goals",
+        "goals_home": "-6.5",
+        "goals_away": "-1.5",
+        "prob_home": "50%",
+        "prob_draw": "50%",
+        "prob_away": "0%"
+      },
+      "pb_raw_available": true,
+      "pb_picks": [
+        {
+          "category": "OVER_UNDER_TIPS",
+          "model": "GOALS_MARKET_BLEND_O35",
+          "pick": "Over 3.5 goals",
+          "odd": 1.25,
+          "score": -0.038
+        }
+      ],
+      "rank_score": 44.164,
+      "actionable_candidate": true,
+      "selection_reason": "PB editorial pick",
+      "exclusion_reason": "",
+      "live_enrichment": "odds+prediction"
+    },
+    {
+      "fixture_id": "1604115",
+      "kickoff_dublin": "2026-12-31T12:40:00+00:00",
+      "minutes_to_kickoff": 76.7,
+      "timing_priority": "fixed_target_block",
+      "league": "Division 1",
+      "country": "Saudi-Arabia",
+      "home": "Damac",
+      "away": "Al Jabalain",
+      "bookmaker": "Bet365",
+      "live_odds": {
+        "bookmaker": "Bet365",
+        "odd_home": 2.8,
+        "odd_draw": 3.1,
+        "odd_away": 2.25,
+        "odd_ou_1_5_over": 1.36,
+        "odd_ou_2_5_over": 2.1,
+        "odd_ou_2_5_under": 1.7,
+        "odd_ou_3_5_over": 4.1,
+        "odd_ou_3_5_under": 1.25,
+        "odd_btts_yes": 2.05,
+        "odd_btts_no": 1.7,
+        "odd_ht_home_team_o05": null,
+        "odd_ht_away_team_o05": null
+      },
+      "best_value_market": {
+        "market": "BTTS YES",
+        "probability": 0.5915,
+        "odd": 2.05,
+        "implied_probability": 0.4878,
+        "edge": 0.1037
+      },
+      "value_markets": [
+        {
+          "market": "BTTS YES",
+          "probability": 0.5915,
+          "odd": 2.05,
+          "implied_probability": 0.4878,
+          "edge": 0.1037
+        },
+        {
+          "market": "Over 3.5",
+          "probability": 0.3386,
+          "odd": 4.1,
+          "implied_probability": 0.2439,
+          "edge": 0.0947
+        },
+        {
+          "market": "Over 2.5",
+          "probability": 0.5625,
+          "odd": 2.1,
+          "implied_probability": 0.4762,
+          "edge": 0.0863
+        }
+      ],
+      "pb_metrics": {
+        "lambda_home": 1.53,
+        "lambda_away": 1.4067,
+        "lambda_total": 2.9367,
+        "p_over_1_5": 0.7912,
+        "p_over_2_5": 0.5625,
+        "p_over_3_5": 0.3386,
+        "p_btts_yes": 0.5915
+      },
+      "api_prediction": {
+        "pred_winner_name": "Al Jabalain",
+        "pred_winner_comment": "Win or draw",
+        "win_or_draw": true,
+        "under_over": null,
+        "advice": "Double chance : draw or Al Jabalain",
+        "goals_home": "-2.5",
+        "goals_away": "-2.5",
+        "prob_home": "10%",
+        "prob_draw": "45%",
+        "prob_away": "45%"
+      },
+      "pb_raw_available": true,
+      "pb_picks": [],
+      "rank_score": 12.407,
+      "actionable_candidate": true,
+      "selection_reason": "Positive model edge >= 2%",
+      "exclusion_reason": "",
+      "live_enrichment": "odds+prediction"
+    },
+    {
+      "fixture_id": "1667376",
+      "kickoff_dublin": "2026-12-31T12:45:00+00:00",
+      "minutes_to_kickoff": 81.7,
+      "timing_priority": "fixed_target_block",
+      "league": "Professional League",
+      "country": "Oman",
+      "home": "Sur",
+      "away": "Dhofar",
+      "bookmaker": "Bet365",
+      "live_odds": {
+        "bookmaker": "Bet365",
+        "odd_home": 2.8,
+        "odd_draw": 3.1,
+        "odd_away": 2.3,
+        "odd_ou_1_5_over": 1.33,
+        "odd_ou_2_5_over": 2.1,
+        "odd_ou_2_5_under": 1.7,
+        "odd_ou_3_5_over": 3.75,
+        "odd_ou_3_5_under": 1.25,
+        "odd_btts_yes": 1.8,
+        "odd_btts_no": 1.91,
+        "odd_ht_home_team_o05": null,
+        "odd_ht_away_team_o05": null
+      },
+      "best_value_market": {
+        "market": "Over 2.5",
+        "probability": 0.5156,
+        "odd": 2.1,
+        "implied_probability": 0.4762,
+        "edge": 0.0394
+      },
+      "value_markets": [
+        {
+          "market": "Over 2.5",
+          "probability": 0.5156,
+          "odd": 2.1,
+          "implied_probability": 0.4762,
+          "edge": 0.0394
+        },
+        {
+          "market": "Over 3.5",
+          "probability": 0.2943,
+          "odd": 3.75,
+          "implied_probability": 0.2667,
+          "edge": 0.0276
+        }
+      ],
+      "pb_metrics": {
+        "lambda_home": 1.3178,
+        "lambda_away": 1.42,
+        "lambda_total": 2.7378,
+        "p_over_1_5": 0.7581,
+        "p_over_2_5": 0.5156,
+        "p_over_3_5": 0.2943,
+        "p_btts_yes": 0.5553
+      },
+      "api_prediction": {
+        "pred_winner_name": "Sur",
+        "pred_winner_comment": "Win or draw",
+        "win_or_draw": true,
+        "under_over": null,
+        "advice": "Double chance : Sur or draw",
+        "goals_home": "-1.5",
+        "goals_away": "-2.5",
+        "prob_home": "35%",
+        "prob_draw": "35%",
+        "prob_away": "30%"
+      },
+      "pb_raw_available": true,
+      "pb_picks": [],
+      "rank_score": 5.778,
+      "actionable_candidate": true,
+      "selection_reason": "Positive model edge >= 2%",
       "exclusion_reason": "",
       "live_enrichment": "odds+prediction"
     }
   ],
-  "excluded_matches": [],
+  "technical_fallbacks": [],
+  "excluded_matches": [
+    {
+      "fixture_id": "1667370",
+      "kickoff_dublin": "2026-12-31T12:00:00+00:00",
+      "minutes_to_kickoff": 36.7,
+      "timing_priority": "fixed_target_block",
+      "league": "Friendlies",
+      "country": "World",
+      "home": "Iraq U20",
+      "away": "Iran U20",
+      "bookmaker": "",
+      "live_odds": {},
+      "best_value_market": null,
+      "value_markets": [],
+      "pb_metrics": {},
+      "api_prediction": {},
+      "pb_raw_available": false,
+      "pb_picks": [],
+      "rank_score": 0.0,
+      "actionable_candidate": false,
+      "selection_reason": "No bookmaker odds",
+      "exclusion_reason": "friendly",
+      "live_enrichment": "not_requested"
+    },
+    {
+      "fixture_id": "1594964",
+      "kickoff_dublin": "2026-12-31T12:30:00+00:00",
+      "minutes_to_kickoff": 66.7,
+      "timing_priority": "fixed_target_block",
+      "league": "Second League",
+      "country": "Egypt",
+      "home": "Team",
+      "away": "Dayrout",
+      "bookmaker": "",
+      "live_odds": {},
+      "best_value_market": null,
+      "value_markets": [],
+      "pb_metrics": {},
+      "api_prediction": {},
+      "pb_raw_available": false,
+      "pb_picks": [],
+      "rank_score": 0.0,
+      "actionable_candidate": false,
+      "selection_reason": "No bookmaker odds",
+      "exclusion_reason": "africa",
+      "live_enrichment": "not_requested"
+    }
+  ],
   "all_ranked": [
     {
-      "fixture_id": "1593732",
-      "kickoff_dublin": "2026-12-31T08:00:00+00:00",
-      "minutes_to_kickoff": 50.0,
+      "fixture_id": "1649651",
+      "kickoff_dublin": "2026-12-31T12:00:00+00:00",
+      "minutes_to_kickoff": 36.7,
       "timing_priority": "fixed_target_block",
-      "league": "A-League",
-      "country": "Australia",
-      "home": "Central Coast Mariners",
-      "away": "Melbourne City",
+      "league": "League",
+      "country": "Jordan",
+      "home": "Doqarah",
+      "away": "Al Ramtha",
       "bookmaker": "Bet365",
       "live_odds": {
         "bookmaker": "Bet365",
         "odd_home": 5.25,
-        "odd_draw": 4.0,
-        "odd_away": 1.62,
-        "odd_ou_1_5_over": 1.17,
-        "odd_ou_2_5_over": 1.57,
-        "odd_ou_2_5_under": 2.25,
-        "odd_ou_3_5_over": 2.25,
-        "odd_ou_3_5_under": 1.57,
-        "odd_btts_yes": 1.57,
-        "odd_btts_no": 2.25,
+        "odd_draw": 3.5,
+        "odd_away": 1.57,
+        "odd_ou_1_5_over": 1.3,
+        "odd_ou_2_5_over": 2.05,
+        "odd_ou_2_5_under": 1.75,
+        "odd_ou_3_5_over": 3.5,
+        "odd_ou_3_5_under": 1.28,
+        "odd_btts_yes": 1.91,
+        "odd_btts_no": 1.8,
         "odd_ht_home_team_o05": null,
         "odd_ht_away_team_o05": null
       },
-      "best_value_market": null,
-      "value_markets": [],
+      "best_value_market": {
+        "market": "BTTS YES",
+        "probability": 0.5701,
+        "odd": 1.91,
+        "implied_probability": 0.5236,
+        "edge": 0.0465
+      },
+      "value_markets": [
+        {
+          "market": "BTTS YES",
+          "probability": 0.5701,
+          "odd": 1.91,
+          "implied_probability": 0.5236,
+          "edge": 0.0465
+        },
+        {
+          "market": "Over 2.5",
+          "probability": 0.5339,
+          "odd": 2.05,
+          "implied_probability": 0.4878,
+          "edge": 0.0461
+        },
+        {
+          "market": "Over 3.5",
+          "probability": 0.3112,
+          "odd": 3.5,
+          "implied_probability": 0.2857,
+          "edge": 0.0255
+        }
+      ],
       "pb_metrics": {
-        "lambda_home": 1.42,
-        "lambda_away": 1.235,
-        "lambda_total": 2.655,
-        "p_over_1_5": 0.7431,
-        "p_over_2_5": 0.4953,
-        "p_over_3_5": 0.276,
-        "p_btts_yes": 0.5378
+        "lambda_home": 1.386,
+        "lambda_away": 1.428,
+        "lambda_total": 2.814,
+        "p_over_1_5": 0.7713,
+        "p_over_2_5": 0.5339,
+        "p_over_3_5": 0.3112,
+        "p_btts_yes": 0.5701
       },
       "api_prediction": {
-        "pred_winner_name": "Melbourne City",
+        "pred_winner_name": "Al Ramtha",
         "pred_winner_comment": "Win or draw",
         "win_or_draw": true,
         "under_over": null,
-        "advice": "Double chance : draw or Melbourne City",
-        "goals_home": "-1.5",
+        "advice": "Double chance : draw or Al Ramtha",
+        "goals_home": "-2.5",
         "goals_away": "-2.5",
         "prob_home": "10%",
         "prob_draw": "45%",
@@ -156,9 +677,470 @@
       },
       "pb_raw_available": true,
       "pb_picks": [],
-      "rank_score": 2.755,
+      "rank_score": 7.564,
+      "actionable_candidate": true,
+      "selection_reason": "Positive model edge >= 2%",
+      "exclusion_reason": "",
+      "live_enrichment": "odds+prediction"
+    },
+    {
+      "fixture_id": "1667370",
+      "kickoff_dublin": "2026-12-31T12:00:00+00:00",
+      "minutes_to_kickoff": 36.7,
+      "timing_priority": "fixed_target_block",
+      "league": "Friendlies",
+      "country": "World",
+      "home": "Iraq U20",
+      "away": "Iran U20",
+      "bookmaker": "",
+      "live_odds": {},
+      "best_value_market": null,
+      "value_markets": [],
+      "pb_metrics": {},
+      "api_prediction": {},
+      "pb_raw_available": false,
+      "pb_picks": [],
+      "rank_score": 0.0,
       "actionable_candidate": false,
-      "selection_reason": "No positive value market",
+      "selection_reason": "No bookmaker odds",
+      "exclusion_reason": "friendly",
+      "live_enrichment": "not_requested"
+    },
+    {
+      "fixture_id": "1576052",
+      "kickoff_dublin": "2026-12-31T12:30:00+00:00",
+      "minutes_to_kickoff": 66.7,
+      "timing_priority": "fixed_target_block",
+      "league": "Premier League",
+      "country": "Wales",
+      "home": "Cardiff MET",
+      "away": "Barry Town",
+      "bookmaker": "Bet365",
+      "live_odds": {
+        "bookmaker": "Bet365",
+        "odd_home": 1.85,
+        "odd_draw": 3.5,
+        "odd_away": 3.5,
+        "odd_ou_1_5_over": 1.2,
+        "odd_ou_2_5_over": 1.7,
+        "odd_ou_2_5_under": 2.1,
+        "odd_ou_3_5_over": 2.62,
+        "odd_ou_3_5_under": 1.44,
+        "odd_btts_yes": 1.67,
+        "odd_btts_no": 2.1,
+        "odd_ht_home_team_o05": null,
+        "odd_ht_away_team_o05": null
+      },
+      "best_value_market": {
+        "market": "Over 2.5",
+        "probability": 0.7126,
+        "odd": 1.7,
+        "implied_probability": 0.5882,
+        "edge": 0.1244
+      },
+      "value_markets": [
+        {
+          "market": "Over 2.5",
+          "probability": 0.7126,
+          "odd": 1.7,
+          "implied_probability": 0.5882,
+          "edge": 0.1244
+        },
+        {
+          "market": "Over 3.5",
+          "probability": 0.5035,
+          "odd": 2.62,
+          "implied_probability": 0.3817,
+          "edge": 0.1218
+        },
+        {
+          "market": "BTTS YES",
+          "probability": 0.7087,
+          "odd": 1.67,
+          "implied_probability": 0.5988,
+          "edge": 0.1099
+        }
+      ],
+      "pb_metrics": {
+        "lambda_home": 1.8471,
+        "lambda_away": 1.8414,
+        "lambda_total": 3.6886,
+        "p_over_1_5": 0.8827,
+        "p_over_2_5": 0.7126,
+        "p_over_3_5": 0.5035,
+        "p_btts_yes": 0.7087
+      },
+      "api_prediction": {
+        "pred_winner_name": "Cardiff MET",
+        "pred_winner_comment": "Win or draw",
+        "win_or_draw": true,
+        "under_over": null,
+        "advice": "Double chance : Cardiff MET or draw",
+        "goals_home": "-3.5",
+        "goals_away": "-2.5",
+        "prob_home": "35%",
+        "prob_draw": "35%",
+        "prob_away": "30%"
+      },
+      "pb_raw_available": true,
+      "pb_picks": [
+        {
+          "category": "OVER25 PATTERNS",
+          "model": "GOALS_MARKET_BLEND_O25",
+          "pick": "Over 2.5 goals",
+          "odd": 1.7,
+          "score": -0.01
+        }
+      ],
+      "rank_score": 29.229,
+      "actionable_candidate": true,
+      "selection_reason": "PB editorial pick",
+      "exclusion_reason": "",
+      "live_enrichment": "odds+prediction"
+    },
+    {
+      "fixture_id": "1576054",
+      "kickoff_dublin": "2026-12-31T12:30:00+00:00",
+      "minutes_to_kickoff": 66.7,
+      "timing_priority": "fixed_target_block",
+      "league": "Premier League",
+      "country": "Wales",
+      "home": "Airbus UK",
+      "away": "GAP Connah S Quay FC",
+      "bookmaker": "Bet365",
+      "live_odds": {
+        "bookmaker": "Bet365",
+        "odd_home": 4.0,
+        "odd_draw": 3.6,
+        "odd_away": 1.7,
+        "odd_ou_1_5_over": 1.22,
+        "odd_ou_2_5_over": 1.75,
+        "odd_ou_2_5_under": 2.05,
+        "odd_ou_3_5_over": 2.75,
+        "odd_ou_3_5_under": 1.4,
+        "odd_btts_yes": 1.73,
+        "odd_btts_no": 2.0,
+        "odd_ht_home_team_o05": null,
+        "odd_ht_away_team_o05": null
+      },
+      "best_value_market": {
+        "market": "BTTS YES",
+        "probability": 0.6402,
+        "odd": 1.73,
+        "implied_probability": 0.578,
+        "edge": 0.0622
+      },
+      "value_markets": [
+        {
+          "market": "BTTS YES",
+          "probability": 0.6402,
+          "odd": 1.73,
+          "implied_probability": 0.578,
+          "edge": 0.0622
+        },
+        {
+          "market": "Over 2.5",
+          "probability": 0.6251,
+          "odd": 1.75,
+          "implied_probability": 0.5714,
+          "edge": 0.0537
+        },
+        {
+          "market": "Over 3.5",
+          "probability": 0.4029,
+          "odd": 2.75,
+          "implied_probability": 0.3636,
+          "edge": 0.0393
+        }
+      ],
+      "pb_metrics": {
+        "lambda_home": 1.6686,
+        "lambda_away": 1.5557,
+        "lambda_total": 3.2243,
+        "p_over_1_5": 0.8319,
+        "p_over_2_5": 0.6251,
+        "p_over_3_5": 0.4029,
+        "p_btts_yes": 0.6402
+      },
+      "api_prediction": {
+        "pred_winner_name": "GAP Connah S Quay FC",
+        "pred_winner_comment": "Win or draw",
+        "win_or_draw": true,
+        "under_over": null,
+        "advice": "Double chance : draw or GAP Connah S Quay FC",
+        "goals_home": "-2.5",
+        "goals_away": "-2.5",
+        "prob_home": "10%",
+        "prob_draw": "45%",
+        "prob_away": "45%"
+      },
+      "pb_raw_available": true,
+      "pb_picks": [],
+      "rank_score": 8.544,
+      "actionable_candidate": true,
+      "selection_reason": "Positive model edge >= 2%",
+      "exclusion_reason": "",
+      "live_enrichment": "odds+prediction"
+    },
+    {
+      "fixture_id": "1576059",
+      "kickoff_dublin": "2026-12-31T12:30:00+00:00",
+      "minutes_to_kickoff": 66.7,
+      "timing_priority": "fixed_target_block",
+      "league": "Premier League",
+      "country": "Wales",
+      "home": "The New Saints",
+      "away": "Holywell",
+      "bookmaker": "Bet365",
+      "live_odds": {
+        "bookmaker": "Bet365",
+        "odd_home": 1.01,
+        "odd_draw": 29.0,
+        "odd_away": 41.0,
+        "odd_ou_1_5_over": 1.02,
+        "odd_ou_2_5_over": 1.1,
+        "odd_ou_2_5_under": 6.5,
+        "odd_ou_3_5_over": 1.25,
+        "odd_ou_3_5_under": 3.75,
+        "odd_btts_yes": 4.0,
+        "odd_btts_no": 1.22,
+        "odd_ht_home_team_o05": null,
+        "odd_ht_away_team_o05": null
+      },
+      "best_value_market": {
+        "market": "BTTS YES",
+        "probability": 0.5234,
+        "odd": 4.0,
+        "implied_probability": 0.25,
+        "edge": 0.2734
+      },
+      "value_markets": [
+        {
+          "market": "BTTS YES",
+          "probability": 0.5234,
+          "odd": 4.0,
+          "implied_probability": 0.25,
+          "edge": 0.2734
+        }
+      ],
+      "pb_metrics": {
+        "lambda_home": 2.9186,
+        "lambda_away": 0.8057,
+        "lambda_total": 3.7243,
+        "p_over_1_5": 0.886,
+        "p_over_2_5": 0.7187,
+        "p_over_3_5": 0.5109,
+        "p_btts_yes": 0.5234
+      },
+      "api_prediction": {
+        "pred_winner_name": "The New Saints",
+        "pred_winner_comment": null,
+        "win_or_draw": false,
+        "under_over": "+1.5",
+        "advice": "Combo Winner : The New Saints and +1.5 goals",
+        "goals_home": "-6.5",
+        "goals_away": "-1.5",
+        "prob_home": "50%",
+        "prob_draw": "50%",
+        "prob_away": "0%"
+      },
+      "pb_raw_available": true,
+      "pb_picks": [
+        {
+          "category": "OVER_UNDER_TIPS",
+          "model": "GOALS_MARKET_BLEND_O35",
+          "pick": "Over 3.5 goals",
+          "odd": 1.25,
+          "score": -0.038
+        }
+      ],
+      "rank_score": 44.164,
+      "actionable_candidate": true,
+      "selection_reason": "PB editorial pick",
+      "exclusion_reason": "",
+      "live_enrichment": "odds+prediction"
+    },
+    {
+      "fixture_id": "1594964",
+      "kickoff_dublin": "2026-12-31T12:30:00+00:00",
+      "minutes_to_kickoff": 66.7,
+      "timing_priority": "fixed_target_block",
+      "league": "Second League",
+      "country": "Egypt",
+      "home": "Team",
+      "away": "Dayrout",
+      "bookmaker": "",
+      "live_odds": {},
+      "best_value_market": null,
+      "value_markets": [],
+      "pb_metrics": {},
+      "api_prediction": {},
+      "pb_raw_available": false,
+      "pb_picks": [],
+      "rank_score": 0.0,
+      "actionable_candidate": false,
+      "selection_reason": "No bookmaker odds",
+      "exclusion_reason": "africa",
+      "live_enrichment": "not_requested"
+    },
+    {
+      "fixture_id": "1604115",
+      "kickoff_dublin": "2026-12-31T12:40:00+00:00",
+      "minutes_to_kickoff": 76.7,
+      "timing_priority": "fixed_target_block",
+      "league": "Division 1",
+      "country": "Saudi-Arabia",
+      "home": "Damac",
+      "away": "Al Jabalain",
+      "bookmaker": "Bet365",
+      "live_odds": {
+        "bookmaker": "Bet365",
+        "odd_home": 2.8,
+        "odd_draw": 3.1,
+        "odd_away": 2.25,
+        "odd_ou_1_5_over": 1.36,
+        "odd_ou_2_5_over": 2.1,
+        "odd_ou_2_5_under": 1.7,
+        "odd_ou_3_5_over": 4.1,
+        "odd_ou_3_5_under": 1.25,
+        "odd_btts_yes": 2.05,
+        "odd_btts_no": 1.7,
+        "odd_ht_home_team_o05": null,
+        "odd_ht_away_team_o05": null
+      },
+      "best_value_market": {
+        "market": "BTTS YES",
+        "probability": 0.5915,
+        "odd": 2.05,
+        "implied_probability": 0.4878,
+        "edge": 0.1037
+      },
+      "value_markets": [
+        {
+          "market": "BTTS YES",
+          "probability": 0.5915,
+          "odd": 2.05,
+          "implied_probability": 0.4878,
+          "edge": 0.1037
+        },
+        {
+          "market": "Over 3.5",
+          "probability": 0.3386,
+          "odd": 4.1,
+          "implied_probability": 0.2439,
+          "edge": 0.0947
+        },
+        {
+          "market": "Over 2.5",
+          "probability": 0.5625,
+          "odd": 2.1,
+          "implied_probability": 0.4762,
+          "edge": 0.0863
+        }
+      ],
+      "pb_metrics": {
+        "lambda_home": 1.53,
+        "lambda_away": 1.4067,
+        "lambda_total": 2.9367,
+        "p_over_1_5": 0.7912,
+        "p_over_2_5": 0.5625,
+        "p_over_3_5": 0.3386,
+        "p_btts_yes": 0.5915
+      },
+      "api_prediction": {
+        "pred_winner_name": "Al Jabalain",
+        "pred_winner_comment": "Win or draw",
+        "win_or_draw": true,
+        "under_over": null,
+        "advice": "Double chance : draw or Al Jabalain",
+        "goals_home": "-2.5",
+        "goals_away": "-2.5",
+        "prob_home": "10%",
+        "prob_draw": "45%",
+        "prob_away": "45%"
+      },
+      "pb_raw_available": true,
+      "pb_picks": [],
+      "rank_score": 12.407,
+      "actionable_candidate": true,
+      "selection_reason": "Positive model edge >= 2%",
+      "exclusion_reason": "",
+      "live_enrichment": "odds+prediction"
+    },
+    {
+      "fixture_id": "1667376",
+      "kickoff_dublin": "2026-12-31T12:45:00+00:00",
+      "minutes_to_kickoff": 81.7,
+      "timing_priority": "fixed_target_block",
+      "league": "Professional League",
+      "country": "Oman",
+      "home": "Sur",
+      "away": "Dhofar",
+      "bookmaker": "Bet365",
+      "live_odds": {
+        "bookmaker": "Bet365",
+        "odd_home": 2.8,
+        "odd_draw": 3.1,
+        "odd_away": 2.3,
+        "odd_ou_1_5_over": 1.33,
+        "odd_ou_2_5_over": 2.1,
+        "odd_ou_2_5_under": 1.7,
+        "odd_ou_3_5_over": 3.75,
+        "odd_ou_3_5_under": 1.25,
+        "odd_btts_yes": 1.8,
+        "odd_btts_no": 1.91,
+        "odd_ht_home_team_o05": null,
+        "odd_ht_away_team_o05": null
+      },
+      "best_value_market": {
+        "market": "Over 2.5",
+        "probability": 0.5156,
+        "odd": 2.1,
+        "implied_probability": 0.4762,
+        "edge": 0.0394
+      },
+      "value_markets": [
+        {
+          "market": "Over 2.5",
+          "probability": 0.5156,
+          "odd": 2.1,
+          "implied_probability": 0.4762,
+          "edge": 0.0394
+        },
+        {
+          "market": "Over 3.5",
+          "probability": 0.2943,
+          "odd": 3.75,
+          "implied_probability": 0.2667,
+          "edge": 0.0276
+        }
+      ],
+      "pb_metrics": {
+        "lambda_home": 1.3178,
+        "lambda_away": 1.42,
+        "lambda_total": 2.7378,
+        "p_over_1_5": 0.7581,
+        "p_over_2_5": 0.5156,
+        "p_over_3_5": 0.2943,
+        "p_btts_yes": 0.5553
+      },
+      "api_prediction": {
+        "pred_winner_name": "Sur",
+        "pred_winner_comment": "Win or draw",
+        "win_or_draw": true,
+        "under_over": null,
+        "advice": "Double chance : Sur or draw",
+        "goals_home": "-1.5",
+        "goals_away": "-2.5",
+        "prob_home": "35%",
+        "prob_draw": "35%",
+        "prob_away": "30%"
+      },
+      "pb_raw_available": true,
+      "pb_picks": [],
+      "rank_score": 5.778,
+      "actionable_candidate": true,
+      "selection_reason": "Positive model edge >= 2%",
       "exclusion_reason": "",
       "live_enrichment": "odds+prediction"
     }
